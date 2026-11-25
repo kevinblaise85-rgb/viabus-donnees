@@ -40,6 +40,9 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Eindhoven](Eindhoven/) | NL | 71 | 80 | 35 | 12 | 2026-11-18 |
 | [Madrid](Madrid/) | ES | 189 | 43 | 120 | 12 | 2026-11-18 |
 | [Valence](Valence/) | ES | 499 | 69 | 41 | 12 | 2026-11-18 |
+| [Barcelone](Barcelone/) | ES | 198 | 34 | 87 | 12 | 2026-11-25 |
+| [Séville](Seville/) | ES | 62 | 30 | 45 | 12 | 2026-11-25 |
+| [Bilbao](Bilbao/) | ES | 24 | 13 | 27 | 10 | 2026-11-25 |
 | [Berlin](Berlin/) | DE | 383 | 80 | 120 | 12 | 2026-11-18 |
 | [Hambourg](Hambourg/) | DE | 763 | 80 | 120 | 12 | 2026-11-18 |
 | [Munich](Munich/) | DE | 322 | 80 | 120 | 12 | 2026-11-18 |
@@ -50,9 +53,16 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Bâle](Bale/) | CH | 127 | 44 | 27 | 12 | 2026-11-18 |
 | [Berne](Berne/) | CH | 40 | 44 | 7 | 12 | 2026-11-18 |
 | [Lausanne](Lausanne/) | CH | 93 | 7 | 11 | 12 | 2026-11-18 |
+| [Anvers](Anvers/) | BE | 79 | 80 | 79 | 12 | 2026-11-25 |
+| [Gand](Gand/) | BE | 273 | 80 | 71 | 12 | 2026-11-25 |
+| [Bruxelles](Bruxelles/) | BE | 114 | 70 | 120 | 12 | 2026-11-25 |
+| [Londres](Londres/) | GB | 577 | 80 | 120 | 12 | 2026-11-25 |
+| [Manchester](Manchester/) | GB | 404 | 80 | 120 | 12 | 2026-11-25 |
+| [Birmingham](Birmingham/) | GB | 620 | 80 | 120 | 12 | 2026-11-25 |
+| [Liverpool](Liverpool/) | GB | 72 | 32 | 104 | 12 | 2026-11-25 |
+| [Leeds](Leeds/) | GB | 60 | 42 | 87 | 12 | 2026-11-25 |
 
 Jeu non officiel, sans lien avec ces réseaux. Aucun logo ni marque d'opérateur.
-
 ## Licences
 
 Chaque dossier porte la licence de sa source (détails dans son `LISEZMOI.md`) :
