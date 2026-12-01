@@ -61,6 +61,17 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Birmingham](Birmingham/) | GB | 620 | 80 | 120 | 12 | 2026-11-25 |
 | [Liverpool](Liverpool/) | GB | 72 | 32 | 104 | 12 | 2026-11-25 |
 | [Leeds](Leeds/) | GB | 60 | 42 | 87 | 12 | 2026-11-25 |
+| [Rome](Rome/) | IT | 61 | 51 | 120 | 12 | 2026-12-01 |
+| [Dublin](Dublin/) | IE | 875 | 71 | 120 | 12 | 2026-12-01 |
+| [Cork](Cork/) | IE | 239 | 32 | 18 | 12 | 2026-12-01 |
+| [Galway](Galway/) | IE | 89 | 12 | 12 | 5 | 2026-12-01 |
+| [Porto](Porto/) | PT | 66 | 10 | 38 | 12 | 2026-12-01 |
+| [Vienne](Vienne/) | AT | 76 | 80 | 108 | 12 | 2026-12-01 |
+| [Helsinki](Helsinki/) | FI | 100 | 57 | 120 | 12 | 2026-12-01 |
+| [Prague](Prague/) | CZ | 128 | 80 | 120 | 12 | 2026-12-01 |
+| [Budapest](Budapest/) | HU | 76 | 80 | 95 | 12 | 2026-12-01 |
+| [Oslo](Oslo/) | NO | 244 | 80 | 48 | 12 | 2026-12-01 |
+| [Bergen](Bergen/) | NO | 160 | 80 | 17 | 12 | 2026-12-01 |
 
 Jeu non officiel, sans lien avec ces réseaux. Aucun logo ni marque d'opérateur.
 ## Licences
