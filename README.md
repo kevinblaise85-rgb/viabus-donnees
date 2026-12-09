@@ -62,15 +62,35 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Liverpool](Liverpool/) | GB | 72 | 32 | 104 | 12 | 2026-11-25 |
 | [Leeds](Leeds/) | GB | 60 | 42 | 87 | 12 | 2026-11-25 |
 | [Rome](Rome/) | IT | 61 | 51 | 120 | 12 | 2026-12-01 |
+| [Milan](Milan/) | IT | 581 | 80 | 120 | 12 | 2026-12-09 |
+| [Bologne](Bologne/) | IT | 144 | 43 | 120 | 12 | 2026-12-09 |
+| [Florence](Florence/) | IT | 70 | 61 | 53 | 12 | 2026-12-09 |
 | [Dublin](Dublin/) | IE | 875 | 71 | 120 | 12 | 2026-12-01 |
 | [Cork](Cork/) | IE | 239 | 32 | 18 | 12 | 2026-12-01 |
+| [Limerick](Limerick/) | IE | 191 | 23 | 10 | 7 | 2026-12-09 |
 | [Galway](Galway/) | IE | 89 | 12 | 12 | 5 | 2026-12-01 |
 | [Porto](Porto/) | PT | 66 | 10 | 38 | 12 | 2026-12-01 |
+| [Lisbonne](Lisbonne/) | PT | 18 | 12 | 78 | 12 | 2026-12-09 |
+| [Braga](Braga/) | PT | 72 | 7 | 10 | 12 | 2026-12-09 |
+| [Coimbra](Coimbra/) | PT | 140 | 9 | 7 | 10 | 2026-12-09 |
 | [Vienne](Vienne/) | AT | 76 | 80 | 108 | 12 | 2026-12-01 |
+| [Linz](Linz/) | AT | 33 | 46 | 16 | 12 | 2026-12-09 |
+| [Graz](Graz/) | AT | 103 | 27 | 24 | 12 | 2026-12-09 |
+| [Innsbruck](Innsbruck/) | AT | 15 | 16 | 7 | 12 | 2026-12-09 |
 | [Helsinki](Helsinki/) | FI | 100 | 57 | 120 | 12 | 2026-12-01 |
+| [Tampere](Tampere/) | FI | 61 | 80 | 60 | 12 | 2026-12-09 |
+| [Turku](Turku/) | FI | 40 | 26 | 120 | 12 | 2026-12-09 |
+| [Oulu](Oulu/) | FI | 47 | 30 | 35 | 6 | 2026-12-09 |
 | [Prague](Prague/) | CZ | 128 | 80 | 120 | 12 | 2026-12-01 |
+| [Brno](Brno/) | CZ | 63 | 41 | 49 | 12 | 2026-12-09 |
+| [Plzeň](Plzen/) | CZ | 28 | 30 | 13 | 6 | 2026-12-09 |
+| [České Budějovice](CeskeBudejovice/) | CZ | 40 | 70 | 6 | 8 | 2026-12-09 |
 | [Budapest](Budapest/) | HU | 76 | 80 | 95 | 12 | 2026-12-01 |
+| [Győr](Gyor/) | HU | 27 | 58 | 7 | 6 | 2026-12-09 |
+| [Szeged](Szeged/) | HU | 32 | 38 | 9 | 9 | 2026-12-09 |
+| [Pécs](Pecs/) | HU | 8 | 23 | 14 | 10 | 2026-12-09 |
 | [Oslo](Oslo/) | NO | 244 | 80 | 48 | 12 | 2026-12-01 |
+| [Trondheim](Trondheim/) | NO | 28 | 34 | 7 | 12 | 2026-12-09 |
 | [Bergen](Bergen/) | NO | 160 | 80 | 17 | 12 | 2026-12-01 |
 
 Jeu non officiel, sans lien avec ces réseaux. Aucun logo ni marque d'opérateur.
