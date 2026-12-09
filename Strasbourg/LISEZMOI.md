@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau CTS (Eur
 - **Source** : CTS - Compagnie des Transports Strasbourgeois, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/donnees-theoriques-gtfs-et-temps-reel-siri-lite-du-reseau-cts
 - **Licence de la source** : Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
-- **Contenu** : 40 lignes de bus, 543 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 41 lignes de bus, 543 arrêts regroupés
 
 ## Licence de cette base
 

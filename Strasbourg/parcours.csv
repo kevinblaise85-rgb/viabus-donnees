@@ -1,39 +1,39 @@
 ligne,sens,destination,part,longueur_m,position,arret
-02,0,Jardin des 2 Rives,100,12484,1,q:LNGAR_01
-02,0,Jardin des 2 Rives,100,12484,2,q:MAALE_01
-02,0,Jardin des 2 Rives,100,12484,3,q:TOURA_01
-02,0,Jardin des 2 Rives,100,12484,4,q:RUECK_01
-02,0,Jardin des 2 Rives,100,12484,5,q:SPORT_01
-02,0,Jardin des 2 Rives,100,12484,6,q:AVENI_01
-02,0,Jardin des 2 Rives,100,12484,7,q:BLAES_01
-02,0,Jardin des 2 Rives,100,12484,8,q:GLIES_01
-02,0,Jardin des 2 Rives,100,12484,9,q:BRUCH_01
-02,0,Jardin des 2 Rives,100,12484,10,q:NICIG_01
-02,0,Jardin des 2 Rives,100,12484,11,q:CAMPI_01
-02,0,Jardin des 2 Rives,100,12484,12,q:MOVER_02
-02,0,Jardin des 2 Rives,100,12484,13,q:LASA_02
-02,0,Jardin des 2 Rives,100,12484,14,q:LAITE_01
-02,0,Jardin des 2 Rives,100,12484,15,q:PTBLA_01
-02,0,Jardin des 2 Rives,100,12484,16,q:GACEN_24
-02,0,Jardin des 2 Rives,100,12484,17,q:WILSO_02
-02,0,Jardin des 2 Rives,100,12484,18,q:TRAVA_01
-02,0,Jardin des 2 Rives,100,12484,19,q:PLPIE_01
-02,0,Jardin des 2 Rives,100,12484,20,q:PHALS_01
-02,0,Jardin des 2 Rives,100,12484,21,q:CLEME_01
-02,0,Jardin des 2 Rives,100,12484,22,q:LYKLE_01
-02,0,Jardin des 2 Rives,100,12484,23,q:BETHS_01
-02,0,Jardin des 2 Rives,100,12484,24,q:DORDO_01
-02,0,Jardin des 2 Rives,100,12484,25,q:TAULE_01
-02,0,Jardin des 2 Rives,100,12484,26,q:STMAU_01
-02,0,Jardin des 2 Rives,100,12484,27,q:MARNE_01
-02,0,Jardin des 2 Rives,100,12484,28,q:OBSER_05
-02,0,Jardin des 2 Rives,100,12484,29,q:PLISL_01
-02,0,Jardin des 2 Rives,100,12484,30,q:DUNKE_01
-02,0,Jardin des 2 Rives,100,12484,31,q:CAPIE_01
-02,0,Jardin des 2 Rives,100,12484,32,q:COOPE_01
-02,0,Jardin des 2 Rives,100,12484,33,q:PRRHI_03
-02,0,Jardin des 2 Rives,100,12484,34,q:CICEQ_01
-02,0,Jardin des 2 Rives,100,12484,35,q:JARIV_01
+02,0,Jardin des 2 Rives,99,12484,1,q:LNGAR_01
+02,0,Jardin des 2 Rives,99,12484,2,q:MAALE_01
+02,0,Jardin des 2 Rives,99,12484,3,q:TOURA_01
+02,0,Jardin des 2 Rives,99,12484,4,q:RUECK_01
+02,0,Jardin des 2 Rives,99,12484,5,q:SPORT_01
+02,0,Jardin des 2 Rives,99,12484,6,q:AVENI_01
+02,0,Jardin des 2 Rives,99,12484,7,q:BLAES_01
+02,0,Jardin des 2 Rives,99,12484,8,q:GLIES_01
+02,0,Jardin des 2 Rives,99,12484,9,q:BRUCH_01
+02,0,Jardin des 2 Rives,99,12484,10,q:NICIG_01
+02,0,Jardin des 2 Rives,99,12484,11,q:CAMPI_01
+02,0,Jardin des 2 Rives,99,12484,12,q:MOVER_02
+02,0,Jardin des 2 Rives,99,12484,13,q:LASA_02
+02,0,Jardin des 2 Rives,99,12484,14,q:LAITE_01
+02,0,Jardin des 2 Rives,99,12484,15,q:PTBLA_01
+02,0,Jardin des 2 Rives,99,12484,16,q:GACEN_24
+02,0,Jardin des 2 Rives,99,12484,17,q:WILSO_02
+02,0,Jardin des 2 Rives,99,12484,18,q:TRAVA_01
+02,0,Jardin des 2 Rives,99,12484,19,q:PLPIE_01
+02,0,Jardin des 2 Rives,99,12484,20,q:PHALS_01
+02,0,Jardin des 2 Rives,99,12484,21,q:CLEME_01
+02,0,Jardin des 2 Rives,99,12484,22,q:LYKLE_01
+02,0,Jardin des 2 Rives,99,12484,23,q:BETHS_01
+02,0,Jardin des 2 Rives,99,12484,24,q:DORDO_01
+02,0,Jardin des 2 Rives,99,12484,25,q:TAULE_01
+02,0,Jardin des 2 Rives,99,12484,26,q:STMAU_01
+02,0,Jardin des 2 Rives,99,12484,27,q:MARNE_01
+02,0,Jardin des 2 Rives,99,12484,28,q:OBSER_05
+02,0,Jardin des 2 Rives,99,12484,29,q:PLISL_01
+02,0,Jardin des 2 Rives,99,12484,30,q:DUNKE_01
+02,0,Jardin des 2 Rives,99,12484,31,q:CAPIE_01
+02,0,Jardin des 2 Rives,99,12484,32,q:COOPE_01
+02,0,Jardin des 2 Rives,99,12484,33,q:PRRHI_03
+02,0,Jardin des 2 Rives,99,12484,34,q:CICEQ_01
+02,0,Jardin des 2 Rives,99,12484,35,q:JARIV_01
 02,1,Lingolsheim Gare,100,12154,1,q:JARIV_01
 02,1,Lingolsheim Gare,100,12154,2,q:CICEQ_01
 02,1,Lingolsheim Gare,100,12154,3,q:PRRHI_03
@@ -68,48 +68,48 @@ ligne,sens,destination,part,longueur_m,position,arret
 02,1,Lingolsheim Gare,100,12154,32,q:TOURA_01
 02,1,Lingolsheim Gare,100,12154,33,q:MAALE_01
 02,1,Lingolsheim Gare,100,12154,34,q:LNGAR_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,1,q:GACEN_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,2,q:WILSO_02
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,3,q:TRAVA_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,4,q:PLPIE_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,5,q:PAFET_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,6,q:VOOBE_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,7,q:LAMEY_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,8,q:POVOS_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,9,q:BRUNI_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,10,q:GALLI_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,11,q:STGUI_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,12,q:ZURIC_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,13,q:AULIZ_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,14,q:PTHOP_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,15,q:POSAN_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,16,q:STTHO_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,17,q:HOAPF_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,18,q:MAARM_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,19,q:OBLYO_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,20,q:PTBLA_01
-10,0,Gare Centrale via Gallia/Musée Art Mod.,100,5881,21,q:GACEN_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,1,q:GACEN_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,2,q:PTBLA_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,3,q:OBLYO_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,4,q:MAARM_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,5,q:HOAPF_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,6,q:STTHO_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,7,q:POSAN_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,8,q:PTHOP_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,9,q:AULIZ_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,10,q:ZURIC_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,11,q:STGUI_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,12,q:GALLI_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,13,q:BRUNI_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,14,q:POVOS_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,15,q:LAMEY_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,16,q:VOOBE_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,17,q:PAFET_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,18,q:PLPIE_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,19,q:TRAVA_01
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,20,q:WILSO_02
-10,1,Gare Centrale via Musée Art Mod./Gallia,100,5881,21,q:GACEN_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,1,q:GACEN_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,2,q:WILSO_02
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,3,q:TRAVA_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,4,q:PLPIE_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,5,q:PAFET_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,6,q:VOOBE_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,7,q:LAMEY_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,8,q:POVOS_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,9,q:BRUNI_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,10,q:GALLI_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,11,q:STGUI_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,12,q:ZURIC_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,13,q:AULIZ_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,14,q:PTHOP_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,15,q:POSAN_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,16,q:STTHO_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,17,q:HOAPF_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,18,q:MAARM_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,19,q:OBLYO_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,20,q:PTBLA_01
+10,0,Gare Centrale via Gallia/Musée Art Mod.,79,5881,21,q:GACEN_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,1,q:GACEN_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,2,q:PTBLA_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,3,q:OBLYO_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,4,q:MAARM_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,5,q:HOAPF_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,6,q:STTHO_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,7,q:POSAN_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,8,q:PTHOP_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,9,q:AULIZ_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,10,q:ZURIC_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,11,q:STGUI_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,12,q:GALLI_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,13,q:BRUNI_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,14,q:POVOS_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,15,q:LAMEY_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,16,q:VOOBE_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,17,q:PAFET_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,18,q:PLPIE_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,19,q:TRAVA_01
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,20,q:WILSO_02
+10,1,Gare Centrale via Musée Art Mod./Gallia,77,5881,21,q:GACEN_01
 12,0,Lingolsheim Alouettes,100,5780,1,q:ENOUE_01
 12,0,Lingolsheim Alouettes,100,5780,2,q:ANFOR_01
 12,0,Lingolsheim Alouettes,100,5780,3,q:ENCEN_01
@@ -139,44 +139,44 @@ ligne,sens,destination,part,longueur_m,position,arret
 12,1,Entzheim Ouest,100,5948,13,q:ENCEN_01
 12,1,Entzheim Ouest,100,5948,14,q:ANFOR_01
 12,1,Entzheim Ouest,100,5948,15,q:ENOUE_01
-15,0,Boecklin,80,5510,1,q:REPUB_01
-15,0,Boecklin,80,5510,2,q:LIBER_01
-15,0,Boecklin,80,5510,3,q:BRUNI_01
-15,0,Boecklin,80,5510,4,q:GOLBE_01
-15,0,Boecklin,80,5510,5,q:TAULE_01
-15,0,Boecklin,80,5510,6,q:VERDN_01
-15,0,Boecklin,80,5510,7,q:WAGNE_01
-15,0,Boecklin,80,5510,8,q:YPRES_01
-15,0,Boecklin,80,5510,9,q:COQUI_01
-15,0,Boecklin,80,5510,10,q:QUQUI_01
-15,0,Boecklin,80,5510,11,q:CAHAU_01
-15,0,Boecklin,80,5510,12,q:BREME_01
-15,0,Boecklin,80,5510,13,q:LAMPR_01
-15,0,Boecklin,80,5510,14,q:BOISF_01
-15,0,Boecklin,80,5510,15,q:STFRA_01
-15,0,Boecklin,80,5510,16,q:MELAN_01
-15,0,Boecklin,80,5510,17,q:ROEGL_01
-15,0,Boecklin,80,5510,18,q:SCHOT_01
-15,0,Boecklin,80,5510,19,q:BOECK_01
-15,1,République,80,5510,1,q:BOECK_01
-15,1,République,80,5510,2,q:SCHOT_01
-15,1,République,80,5510,3,q:ROEGL_01
-15,1,République,80,5510,4,q:MELAN_01
-15,1,République,80,5510,5,q:STFRA_01
-15,1,République,80,5510,6,q:BOISF_01
-15,1,République,80,5510,7,q:LAMPR_01
-15,1,République,80,5510,8,q:BREME_01
-15,1,République,80,5510,9,q:CAHAU_01
-15,1,République,80,5510,10,q:QUQUI_01
-15,1,République,80,5510,11,q:COQUI_01
-15,1,République,80,5510,12,q:YPRES_01
-15,1,République,80,5510,13,q:WAGNE_01
-15,1,République,80,5510,14,q:VERDN_01
-15,1,République,80,5510,15,q:TAULE_01
-15,1,République,80,5510,16,q:GOLBE_01
-15,1,République,80,5510,17,q:BRUNI_01
-15,1,République,80,5510,18,q:LIBER_01
-15,1,République,80,5510,19,q:REPUB_01
+15,0,Boecklin,94,5510,1,q:REPUB_01
+15,0,Boecklin,94,5510,2,q:LIBER_01
+15,0,Boecklin,94,5510,3,q:BRUNI_01
+15,0,Boecklin,94,5510,4,q:GOLBE_01
+15,0,Boecklin,94,5510,5,q:TAULE_01
+15,0,Boecklin,94,5510,6,q:VERDN_01
+15,0,Boecklin,94,5510,7,q:WAGNE_01
+15,0,Boecklin,94,5510,8,q:YPRES_01
+15,0,Boecklin,94,5510,9,q:COQUI_01
+15,0,Boecklin,94,5510,10,q:QUQUI_01
+15,0,Boecklin,94,5510,11,q:CAHAU_01
+15,0,Boecklin,94,5510,12,q:BREME_01
+15,0,Boecklin,94,5510,13,q:LAMPR_01
+15,0,Boecklin,94,5510,14,q:BOISF_01
+15,0,Boecklin,94,5510,15,q:STFRA_01
+15,0,Boecklin,94,5510,16,q:MELAN_01
+15,0,Boecklin,94,5510,17,q:ROEGL_01
+15,0,Boecklin,94,5510,18,q:SCHOT_01
+15,0,Boecklin,94,5510,19,q:BOECK_01
+15,1,République,94,5510,1,q:BOECK_01
+15,1,République,94,5510,2,q:SCHOT_01
+15,1,République,94,5510,3,q:ROEGL_01
+15,1,République,94,5510,4,q:MELAN_01
+15,1,République,94,5510,5,q:STFRA_01
+15,1,République,94,5510,6,q:BOISF_01
+15,1,République,94,5510,7,q:LAMPR_01
+15,1,République,94,5510,8,q:BREME_01
+15,1,République,94,5510,9,q:CAHAU_01
+15,1,République,94,5510,10,q:QUQUI_01
+15,1,République,94,5510,11,q:COQUI_01
+15,1,République,94,5510,12,q:YPRES_01
+15,1,République,94,5510,13,q:WAGNE_01
+15,1,République,94,5510,14,q:VERDN_01
+15,1,République,94,5510,15,q:TAULE_01
+15,1,République,94,5510,16,q:GOLBE_01
+15,1,République,94,5510,17,q:BRUNI_01
+15,1,République,94,5510,18,q:LIBER_01
+15,1,République,94,5510,19,q:REPUB_01
 17,0,Mittelhausbergen Mittelberg,100,5016,1,q:ROTON_05
 17,0,Mittelhausbergen Mittelberg,100,5016,2,q:STFLO_03
 17,0,Mittelhausbergen Mittelberg,100,5016,3,q:JACOB_01
@@ -335,52 +335,54 @@ ligne,sens,destination,part,longueur_m,position,arret
 31,1,Ampère,100,7997,21,q:MUSAU_01
 31,1,Ampère,100,7997,22,q:PLWAT_01
 31,1,Ampère,100,7997,23,q:AMPER_01
-40,0,Unterelsau,88,9089,1,q:NEHGA_01
-40,0,Unterelsau,88,9089,2,q:STIGN_01
-40,0,Unterelsau,88,9089,3,q:FARIE_01
-40,0,Unterelsau,88,9089,4,q:JESUI_03
-40,0,Unterelsau,88,9089,5,q:POSCH_03
-40,0,Unterelsau,88,9089,6,q:GLAUB_01
-40,0,Unterelsau,88,9089,7,q:ROREU_01
-40,0,Unterelsau,88,9089,8,q:ABEPE_01
-40,0,Unterelsau,88,9089,9,q:CISUD_01
-40,0,Unterelsau,88,9089,10,q:WEEBE_01
-40,0,Unterelsau,88,9089,11,q:BOURG_01
-40,0,Unterelsau,88,9089,12,q:ILDFR_03
-40,0,Unterelsau,88,9089,13,q:FRCOM_01
-40,0,Unterelsau,88,9089,14,q:PFIST_01
-40,0,Unterelsau,88,9089,15,q:LYCOU_01
-40,0,Unterelsau,88,9089,16,q:LEFEB_01
-40,0,Unterelsau,88,9089,17,q:PLBOU_01
-40,0,Unterelsau,88,9089,18,q:FEDER_01
-40,0,Unterelsau,88,9089,19,q:DOUBS_01
-40,0,Unterelsau,88,9089,20,q:ELSAU_03
-40,0,Unterelsau,88,9089,21,q:MSCHO_01
-40,0,Unterelsau,88,9089,22,q:MIANG_02
-40,0,Unterelsau,88,9089,23,q:TITIE_02
-40,0,Unterelsau,88,9089,24,q:UNELS_01
-40,1,Neuhof Ganzau,87,8161,1,q:UNELS_01
-40,1,Neuhof Ganzau,87,8161,2,q:TITIE_02
-40,1,Neuhof Ganzau,87,8161,3,q:ELSAU_03
-40,1,Neuhof Ganzau,87,8161,4,q:DOUBS_01
-40,1,Neuhof Ganzau,87,8161,5,q:FEDER_01
-40,1,Neuhof Ganzau,87,8161,6,q:PLBOU_01
-40,1,Neuhof Ganzau,87,8161,7,q:LEFEB_01
-40,1,Neuhof Ganzau,87,8161,8,q:LYCOU_01
-40,1,Neuhof Ganzau,87,8161,9,q:PFIST_01
-40,1,Neuhof Ganzau,87,8161,10,q:FRCOM_01
-40,1,Neuhof Ganzau,87,8161,11,q:ILDFR_03
-40,1,Neuhof Ganzau,87,8161,12,q:BOURG_01
-40,1,Neuhof Ganzau,87,8161,13,q:WEEBE_01
-40,1,Neuhof Ganzau,87,8161,14,q:CISUD_01
-40,1,Neuhof Ganzau,87,8161,15,q:ABEPE_01
-40,1,Neuhof Ganzau,87,8161,16,q:ROREU_01
-40,1,Neuhof Ganzau,87,8161,17,q:GLAUB_01
-40,1,Neuhof Ganzau,87,8161,18,q:POSCH_03
-40,1,Neuhof Ganzau,87,8161,19,q:JESUI_03
-40,1,Neuhof Ganzau,87,8161,20,q:FARIE_01
-40,1,Neuhof Ganzau,87,8161,21,q:STIGN_01
-40,1,Neuhof Ganzau,87,8161,22,q:NEHGA_01
+40,0,Unterelsau,88,9051,1,q:NEHGA_01
+40,0,Unterelsau,88,9051,2,q:STIGN_01
+40,0,Unterelsau,88,9051,3,q:FARIE_01
+40,0,Unterelsau,88,9051,4,q:JESUI_03
+40,0,Unterelsau,88,9051,5,q:POSCH_03
+40,0,Unterelsau,88,9051,6,q:GLAUB_01
+40,0,Unterelsau,88,9051,7,q:ROREU_01
+40,0,Unterelsau,88,9051,8,q:ABEPE_01
+40,0,Unterelsau,88,9051,9,q:CISUD_01
+40,0,Unterelsau,88,9051,10,q:WEEBE_01
+40,0,Unterelsau,88,9051,11,q:BOURG_01
+40,0,Unterelsau,88,9051,12,q:ILDFR_03
+40,0,Unterelsau,88,9051,13,q:FRCOM_01
+40,0,Unterelsau,88,9051,14,q:PFIST_01
+40,0,Unterelsau,88,9051,15,q:LYCOU_01
+40,0,Unterelsau,88,9051,16,q:LEFEB_01
+40,0,Unterelsau,88,9051,17,q:PLBOU_01
+40,0,Unterelsau,88,9051,18,q:FEDER_01
+40,0,Unterelsau,88,9051,19,q:DOUBS_01
+40,0,Unterelsau,88,9051,20,q:ELSAU_03
+40,0,Unterelsau,88,9051,21,q:MSCHO_01
+40,0,Unterelsau,88,9051,22,q:MIANG_01
+40,0,Unterelsau,88,9051,23,q:TITIE_01
+40,0,Unterelsau,88,9051,24,q:UNELS_01
+40,1,Retour,79,9051,1,q:UNELS_01
+40,1,Retour,79,9051,2,q:TITIE_01
+40,1,Retour,79,9051,3,q:MIANG_01
+40,1,Retour,79,9051,4,q:MSCHO_01
+40,1,Retour,79,9051,5,q:ELSAU_03
+40,1,Retour,79,9051,6,q:DOUBS_01
+40,1,Retour,79,9051,7,q:FEDER_01
+40,1,Retour,79,9051,8,q:PLBOU_01
+40,1,Retour,79,9051,9,q:LEFEB_01
+40,1,Retour,79,9051,10,q:LYCOU_01
+40,1,Retour,79,9051,11,q:PFIST_01
+40,1,Retour,79,9051,12,q:FRCOM_01
+40,1,Retour,79,9051,13,q:ILDFR_03
+40,1,Retour,79,9051,14,q:BOURG_01
+40,1,Retour,79,9051,15,q:WEEBE_01
+40,1,Retour,79,9051,16,q:CISUD_01
+40,1,Retour,79,9051,17,q:ABEPE_01
+40,1,Retour,79,9051,18,q:ROREU_01
+40,1,Retour,79,9051,19,q:GLAUB_01
+40,1,Retour,79,9051,20,q:POSCH_03
+40,1,Retour,79,9051,21,q:JESUI_03
+40,1,Retour,79,9051,22,q:FARIE_01
+40,1,Retour,79,9051,23,q:STIGN_01
+40,1,Retour,79,9051,24,q:NEHGA_01
 42,0,Entzheim Gare,50,4556,1,q:ENOUE_01
 42,0,Entzheim Gare,50,4556,2,q:ANFOR_01
 42,0,Entzheim Gare,50,4556,3,q:ENCEN_01
@@ -573,65 +575,65 @@ ligne,sens,destination,part,longueur_m,position,arret
 62,0,Lipsheim Centre,92,9660,19,q:LIGAR_06
 62,0,Lipsheim Centre,92,9660,20,q:LIEST_01
 62,0,Lipsheim Centre,92,9660,21,q:LICEN_01
-62,1,Geispolsheim Gare,96,9615,1,q:LICEN_01
-62,1,Geispolsheim Gare,96,9615,2,q:LIEST_01
-62,1,Geispolsheim Gare,96,9615,3,q:LIGAR_06
-62,1,Geispolsheim Gare,96,9615,4,q:FEMAI_03
-62,1,Geispolsheim Gare,96,9615,5,q:DELAT_01
-62,1,Geispolsheim Gare,96,9615,6,q:RUETA_03
-62,1,Geispolsheim Gare,96,9615,7,q:COLIL_02
-62,1,Geispolsheim Gare,96,9615,8,q:ELISA_02
-62,1,Geispolsheim Gare,96,9615,9,q:POPEA_01
-62,1,Geispolsheim Gare,96,9615,10,q:DIGUE_01
-62,1,Geispolsheim Gare,96,9615,11,q:ILGRA_01
-62,1,Geispolsheim Gare,96,9615,12,q:COILL_01
-62,1,Geispolsheim Gare,96,9615,13,q:ILMAI_01
-62,1,Geispolsheim Gare,96,9615,14,q:LAACH_01
-62,1,Geispolsheim Gare,96,9615,15,q:LAVIG_01
-62,1,Geispolsheim Gare,96,9615,16,q:GRGAR_03
-62,1,Geispolsheim Gare,96,9615,17,q:RUFOR_03
-62,1,Geispolsheim Gare,96,9615,18,q:FOLEF_01
-62,1,Geispolsheim Gare,96,9615,19,q:GECEN_03
-62,1,Geispolsheim Gare,96,9615,20,q:URBAN_01
-62,1,Geispolsheim Gare,96,9615,21,q:GEGAR_07
-63,0,Lipsheim Gare,73,9163,1,q:CAILL_03
-63,0,Lipsheim Gare,73,9163,2,q:POAPI_01
-63,0,Lipsheim Gare,73,9163,3,q:TOSTI_01
-63,0,Lipsheim Gare,73,9163,4,q:ILPAI_01
-63,0,Lipsheim Gare,73,9163,5,q:WALDH_01
-63,0,Lipsheim Gare,73,9163,6,q:SCHEI_01
-63,0,Lipsheim Gare,73,9163,7,q:FUMAR_01
-63,0,Lipsheim Gare,73,9163,8,q:HETZL_01
-63,0,Lipsheim Gare,73,9163,9,q:PULVE_01
-63,0,Lipsheim Gare,73,9163,10,q:GRUND_01
-63,0,Lipsheim Gare,73,9163,11,q:DNIED_01
-63,0,Lipsheim Gare,73,9163,12,q:HIESE_01
-63,0,Lipsheim Gare,73,9163,13,q:DEGAU_01
-63,0,Lipsheim Gare,73,9163,14,q:OHEGL_01
-63,0,Lipsheim Gare,73,9163,15,q:CRCHA_01
-63,0,Lipsheim Gare,73,9163,16,q:ALSCH_01
-63,0,Lipsheim Gare,73,9163,17,q:CESPO_01
-63,0,Lipsheim Gare,73,9163,18,q:FEMAI_03
-63,0,Lipsheim Gare,73,9163,19,q:LIGAR_06
-63,1,Campus Illkirch,80,9163,1,q:LIGAR_06
-63,1,Campus Illkirch,80,9163,2,q:FEMAI_03
-63,1,Campus Illkirch,80,9163,3,q:CESPO_01
-63,1,Campus Illkirch,80,9163,4,q:ALSCH_01
-63,1,Campus Illkirch,80,9163,5,q:CRCHA_01
-63,1,Campus Illkirch,80,9163,6,q:OHEGL_01
-63,1,Campus Illkirch,80,9163,7,q:DEGAU_01
-63,1,Campus Illkirch,80,9163,8,q:HIESE_01
-63,1,Campus Illkirch,80,9163,9,q:DNIED_01
-63,1,Campus Illkirch,80,9163,10,q:GRUND_01
-63,1,Campus Illkirch,80,9163,11,q:PULVE_01
-63,1,Campus Illkirch,80,9163,12,q:HETZL_01
-63,1,Campus Illkirch,80,9163,13,q:FUMAR_01
-63,1,Campus Illkirch,80,9163,14,q:SCHEI_01
-63,1,Campus Illkirch,80,9163,15,q:WALDH_01
-63,1,Campus Illkirch,80,9163,16,q:ILPAI_01
-63,1,Campus Illkirch,80,9163,17,q:TOSTI_01
-63,1,Campus Illkirch,80,9163,18,q:POAPI_01
-63,1,Campus Illkirch,80,9163,19,q:CAILL_03
+62,1,Geispolsheim Gare,95,9615,1,q:LICEN_01
+62,1,Geispolsheim Gare,95,9615,2,q:LIEST_01
+62,1,Geispolsheim Gare,95,9615,3,q:LIGAR_06
+62,1,Geispolsheim Gare,95,9615,4,q:FEMAI_03
+62,1,Geispolsheim Gare,95,9615,5,q:DELAT_01
+62,1,Geispolsheim Gare,95,9615,6,q:RUETA_03
+62,1,Geispolsheim Gare,95,9615,7,q:COLIL_02
+62,1,Geispolsheim Gare,95,9615,8,q:ELISA_02
+62,1,Geispolsheim Gare,95,9615,9,q:POPEA_01
+62,1,Geispolsheim Gare,95,9615,10,q:DIGUE_01
+62,1,Geispolsheim Gare,95,9615,11,q:ILGRA_01
+62,1,Geispolsheim Gare,95,9615,12,q:COILL_01
+62,1,Geispolsheim Gare,95,9615,13,q:ILMAI_01
+62,1,Geispolsheim Gare,95,9615,14,q:LAACH_01
+62,1,Geispolsheim Gare,95,9615,15,q:LAVIG_01
+62,1,Geispolsheim Gare,95,9615,16,q:GRGAR_03
+62,1,Geispolsheim Gare,95,9615,17,q:RUFOR_03
+62,1,Geispolsheim Gare,95,9615,18,q:FOLEF_01
+62,1,Geispolsheim Gare,95,9615,19,q:GECEN_03
+62,1,Geispolsheim Gare,95,9615,20,q:URBAN_01
+62,1,Geispolsheim Gare,95,9615,21,q:GEGAR_07
+63,0,Lipsheim Gare,73,9162,1,q:CAILL_03
+63,0,Lipsheim Gare,73,9162,2,q:POAPI_01
+63,0,Lipsheim Gare,73,9162,3,q:TOSTI_01
+63,0,Lipsheim Gare,73,9162,4,q:ILPAI_01
+63,0,Lipsheim Gare,73,9162,5,q:WALDH_01
+63,0,Lipsheim Gare,73,9162,6,q:SCHEI_01
+63,0,Lipsheim Gare,73,9162,7,q:FUMAR_01
+63,0,Lipsheim Gare,73,9162,8,q:HETZL_01
+63,0,Lipsheim Gare,73,9162,9,q:PULVE_01
+63,0,Lipsheim Gare,73,9162,10,q:GRUND_01
+63,0,Lipsheim Gare,73,9162,11,q:DNIED_01
+63,0,Lipsheim Gare,73,9162,12,q:HIESE_01
+63,0,Lipsheim Gare,73,9162,13,q:DEGAU_01
+63,0,Lipsheim Gare,73,9162,14,q:OHEGL_01
+63,0,Lipsheim Gare,73,9162,15,q:CRCHA_01
+63,0,Lipsheim Gare,73,9162,16,q:ALSCH_01
+63,0,Lipsheim Gare,73,9162,17,q:CESPO_01
+63,0,Lipsheim Gare,73,9162,18,q:FEMAI_03
+63,0,Lipsheim Gare,73,9162,19,q:LIGAR_06
+63,1,Campus Illkirch,80,9162,1,q:LIGAR_06
+63,1,Campus Illkirch,80,9162,2,q:FEMAI_03
+63,1,Campus Illkirch,80,9162,3,q:CESPO_01
+63,1,Campus Illkirch,80,9162,4,q:ALSCH_01
+63,1,Campus Illkirch,80,9162,5,q:CRCHA_01
+63,1,Campus Illkirch,80,9162,6,q:OHEGL_01
+63,1,Campus Illkirch,80,9162,7,q:DEGAU_01
+63,1,Campus Illkirch,80,9162,8,q:HIESE_01
+63,1,Campus Illkirch,80,9162,9,q:DNIED_01
+63,1,Campus Illkirch,80,9162,10,q:GRUND_01
+63,1,Campus Illkirch,80,9162,11,q:PULVE_01
+63,1,Campus Illkirch,80,9162,12,q:HETZL_01
+63,1,Campus Illkirch,80,9162,13,q:FUMAR_01
+63,1,Campus Illkirch,80,9162,14,q:SCHEI_01
+63,1,Campus Illkirch,80,9162,15,q:WALDH_01
+63,1,Campus Illkirch,80,9162,16,q:ILPAI_01
+63,1,Campus Illkirch,80,9162,17,q:TOSTI_01
+63,1,Campus Illkirch,80,9162,18,q:POAPI_01
+63,1,Campus Illkirch,80,9162,19,q:CAILL_03
 64,0,Campus d'Illkirch,82,9855,1,q:ALOUT_01
 64,0,Campus d'Illkirch,82,9855,2,q:COGAL_01
 64,0,Campus d'Illkirch,82,9855,3,q:KASTL_01
@@ -833,24 +835,24 @@ ligne,sens,destination,part,longueur_m,position,arret
 71,0,Eckwersheim Hippodrome,100,12754,15,q:ECMAI_01
 71,0,Eckwersheim Hippodrome,100,12754,16,q:ECCIM_01
 71,0,Eckwersheim Hippodrome,100,12754,17,q:ECHIP_01
-71,1,Les Halles,85,13229,1,q:ECHIP_01
-71,1,Les Halles,85,13229,2,q:ECCIM_01
-71,1,Les Halles,85,13229,3,q:ECMAI_01
-71,1,Les Halles,85,13229,4,q:CANAL_01
-71,1,Les Halles,85,13229,5,q:CHEAU_01
-71,1,Les Halles,85,13229,6,q:HOHLL_01
-71,1,Les Halles,85,13229,7,q:TEMPL_01
-71,1,Les Halles,85,13229,8,q:VETIL_01
-71,1,Les Halles,85,13229,9,q:VEMAI_01
-71,1,Les Halles,85,13229,10,q:VEGAR_01
-71,1,Les Halles,85,13229,11,q:POSNC_01
-71,1,Les Halles,85,13229,12,q:VEPER_01
-71,1,Les Halles,85,13229,13,q:ARANS_01
-71,1,Les Halles,85,13229,14,q:ZOCOM_01
-71,1,Les Halles,85,13229,15,q:BOENS_01
-71,1,Les Halles,85,13229,16,q:PLPIE_01
-71,1,Les Halles,85,13229,17,q:LHPPA_11
-71,1,Les Halles,85,13229,18,q:LHMV_01
+71,1,Les Halles,88,13229,1,q:ECHIP_01
+71,1,Les Halles,88,13229,2,q:ECCIM_01
+71,1,Les Halles,88,13229,3,q:ECMAI_01
+71,1,Les Halles,88,13229,4,q:CANAL_01
+71,1,Les Halles,88,13229,5,q:CHEAU_01
+71,1,Les Halles,88,13229,6,q:HOHLL_01
+71,1,Les Halles,88,13229,7,q:TEMPL_01
+71,1,Les Halles,88,13229,8,q:VETIL_01
+71,1,Les Halles,88,13229,9,q:VEMAI_01
+71,1,Les Halles,88,13229,10,q:VEGAR_01
+71,1,Les Halles,88,13229,11,q:POSNC_01
+71,1,Les Halles,88,13229,12,q:VEPER_01
+71,1,Les Halles,88,13229,13,q:ARANS_01
+71,1,Les Halles,88,13229,14,q:ZOCOM_01
+71,1,Les Halles,88,13229,15,q:BOENS_01
+71,1,Les Halles,88,13229,16,q:PLPIE_01
+71,1,Les Halles,88,13229,17,q:LHPPA_11
+71,1,Les Halles,88,13229,18,q:LHMV_01
 72,0,La Wantzenau ZA,100,15006,1,q:REPUB_01
 72,0,La Wantzenau ZA,100,15006,2,q:LIBER_01
 72,0,La Wantzenau ZA,100,15006,3,q:BRUNI_01
@@ -930,18 +932,18 @@ ligne,sens,destination,part,longueur_m,position,arret
 73,0,Lampertheim Alisiers,100,9832,9,q:LAMRI_01
 73,0,Lampertheim Alisiers,100,9832,10,q:LORRA_01
 73,0,Lampertheim Alisiers,100,9832,11,q:LAALI_03
-73,1,Les Halles,85,10313,1,q:LAALI_03
-73,1,Les Halles,85,10313,2,q:LORRA_01
-73,1,Les Halles,85,10313,3,q:LAMRI_01
-73,1,Les Halles,85,10313,4,q:RUMUN_01
-73,1,Les Halles,85,10313,5,q:COLLE_07
-73,1,Les Halles,85,10313,6,q:PETIT_01
-73,1,Les Halles,85,10313,7,q:SAULE_01
-73,1,Les Halles,85,10313,8,q:MUMAI_01
-73,1,Les Halles,85,10313,9,q:ANEMO_01
-73,1,Les Halles,85,10313,10,q:PLPIE_01
-73,1,Les Halles,85,10313,11,q:LHPPA_11
-73,1,Les Halles,85,10313,12,q:LHMV_01
+73,1,Les Halles,88,10313,1,q:LAALI_03
+73,1,Les Halles,88,10313,2,q:LORRA_01
+73,1,Les Halles,88,10313,3,q:LAMRI_01
+73,1,Les Halles,88,10313,4,q:RUMUN_01
+73,1,Les Halles,88,10313,5,q:COLLE_07
+73,1,Les Halles,88,10313,6,q:PETIT_01
+73,1,Les Halles,88,10313,7,q:SAULE_01
+73,1,Les Halles,88,10313,8,q:MUMAI_01
+73,1,Les Halles,88,10313,9,q:ANEMO_01
+73,1,Les Halles,88,10313,10,q:PLPIE_01
+73,1,Les Halles,88,10313,11,q:LHPPA_11
+73,1,Les Halles,88,10313,12,q:LHMV_01
 74,0,Ecoparc Rhénan,41,5964,1,q:HOEGA_02
 74,0,Ecoparc Rhénan,41,5964,2,q:EMAIL_01
 74,0,Ecoparc Rhénan,41,5964,3,q:FOCHH_01
@@ -996,375 +998,373 @@ ligne,sens,destination,part,longueur_m,position,arret
 75,0,Eckwersheim Hippodrome,39,15872,26,q:ECMAI_01
 75,0,Eckwersheim Hippodrome,39,15872,27,q:ECCIM_01
 75,0,Eckwersheim Hippodrome,39,15872,28,q:ECHIP_01
-75,1,Les Halles,34,13544,1,q:VEMAI_01
-75,1,Les Halles,34,13544,2,q:VEGAR_01
-75,1,Les Halles,34,13544,3,q:POSNC_01
-75,1,Les Halles,34,13544,4,q:VEPER_01
-75,1,Les Halles,34,13544,5,q:ARANS_01
-75,1,Les Halles,34,13544,6,q:ZOCOM_01
-75,1,Les Halles,34,13544,7,q:LAEGL_01
-75,1,Les Halles,34,13544,8,q:RUMUN_01
-75,1,Les Halles,34,13544,9,q:COLLE_07
-75,1,Les Halles,34,13544,10,q:PETIT_01
-75,1,Les Halles,34,13544,11,q:BERLI_05
-75,1,Les Halles,34,13544,12,q:MUPAR_01
-75,1,Les Halles,34,13544,13,q:SPESB_01
-75,1,Les Halles,34,13544,14,q:NICEN_01
-75,1,Les Halles,34,13544,15,q:NIMAI_01
-75,1,Les Halles,34,13544,16,q:RUHOE_01
-75,1,Les Halles,34,13544,17,q:NORDD_01
-75,1,Les Halles,34,13544,18,q:ESEUE_03
-75,1,Les Halles,34,13544,19,q:PLPIE_01
-75,1,Les Halles,34,13544,20,q:LHPPA_11
-75,1,Les Halles,34,13544,21,q:LHMV_01
-76,0,Reichstett Rue de Paris,85,9989,1,q:LHPPA_11
-76,0,Reichstett Rue de Paris,85,9989,2,q:WILSO_02
-76,0,Reichstett Rue de Paris,85,9989,3,q:WISSE_01
-76,0,Reichstett Rue de Paris,85,9989,4,q:GEBUR_01
-76,0,Reichstett Rue de Paris,85,9989,5,q:MASEG_01
-76,0,Reichstett Rue de Paris,85,9989,6,q:LERCH_01
-76,0,Reichstett Rue de Paris,85,9989,7,q:VIHUG_01
-76,0,Reichstett Rue de Paris,85,9989,8,q:LASOU_01
-76,0,Reichstett Rue de Paris,85,9989,9,q:GAERT_01
-76,0,Reichstett Rue de Paris,85,9989,10,q:FODES_01
-76,0,Reichstett Rue de Paris,85,9989,11,q:BOUVR_01
-76,0,Reichstett Rue de Paris,85,9989,12,q:SOCEN_01
-76,0,Reichstett Rue de Paris,85,9989,13,q:SOECO_01
-76,0,Reichstett Rue de Paris,85,9989,14,q:DAUPH_01
-76,0,Reichstett Rue de Paris,85,9989,15,q:SOCAN_02
-76,0,Reichstett Rue de Paris,85,9989,16,q:ALOUE_01
-76,0,Reichstett Rue de Paris,85,9989,17,q:HIRON_01
-76,0,Reichstett Rue de Paris,85,9989,18,q:HAYYY_01
-76,0,Reichstett Rue de Paris,85,9989,19,q:REVER_01
-76,0,Reichstett Rue de Paris,85,9989,20,q:REPAR_01
-76,1,Les Halles,85,10128,1,q:REPAR_01
-76,1,Les Halles,85,10128,2,q:REVER_01
-76,1,Les Halles,85,10128,3,q:HAYYY_01
-76,1,Les Halles,85,10128,4,q:HIRON_01
-76,1,Les Halles,85,10128,5,q:ALOUE_01
-76,1,Les Halles,85,10128,6,q:SOCAN_02
-76,1,Les Halles,85,10128,7,q:DAUPH_01
-76,1,Les Halles,85,10128,8,q:SOECO_01
-76,1,Les Halles,85,10128,9,q:SOCEN_01
-76,1,Les Halles,85,10128,10,q:BOUVR_01
-76,1,Les Halles,85,10128,11,q:FODES_01
-76,1,Les Halles,85,10128,12,q:GAERT_01
-76,1,Les Halles,85,10128,13,q:LASOU_01
-76,1,Les Halles,85,10128,14,q:VIHUG_01
-76,1,Les Halles,85,10128,15,q:LERCH_01
-76,1,Les Halles,85,10128,16,q:MASEG_01
-76,1,Les Halles,85,10128,17,q:GEBUR_01
-76,1,Les Halles,85,10128,18,q:WISSE_01
-76,1,Les Halles,85,10128,19,q:WILSO_02
-76,1,Les Halles,85,10128,20,q:FASAV_01
-76,1,Les Halles,85,10128,21,q:LHPPA_11
-C1,0,Robertsau Lamproie,66,12414,1,q:ALOUT_01
-C1,0,Robertsau Lamproie,66,12414,2,q:COGAL_01
-C1,0,Robertsau Lamproie,66,12414,3,q:KASTL_01
-C1,0,Robertsau Lamproie,66,12414,4,q:CIMET_01
-C1,0,Robertsau Lamproie,66,12414,5,q:RUJUI_01
-C1,0,Robertsau Lamproie,66,12414,6,q:LNMAI_01
-C1,0,Robertsau Lamproie,66,12414,7,q:LNCEN_01
-C1,0,Robertsau Lamproie,66,12414,8,q:CIRUS_01
-C1,0,Robertsau Lamproie,66,12414,9,q:PRESS_01
-C1,0,Robertsau Lamproie,66,12414,10,q:TANNE_03
-C1,0,Robertsau Lamproie,66,12414,11,q:MOLKE_01
-C1,0,Robertsau Lamproie,66,12414,12,q:PLOSW_01
-C1,0,Robertsau Lamproie,66,12414,13,q:GLIES_01
-C1,0,Robertsau Lamproie,66,12414,14,q:BRUCH_01
-C1,0,Robertsau Lamproie,66,12414,15,q:NICIG_01
-C1,0,Robertsau Lamproie,66,12414,16,q:CAMPI_01
-C1,0,Robertsau Lamproie,66,12414,17,q:MOVER_02
-C1,0,Robertsau Lamproie,66,12414,18,q:LASA_02
-C1,0,Robertsau Lamproie,66,12414,19,q:LYPAS_01
-C1,0,Robertsau Lamproie,66,12414,20,q:HOCIV_01
-C1,0,Robertsau Lamproie,66,12414,21,q:HOPOL_01
-C1,0,Robertsau Lamproie,66,12414,22,q:ETBOU_03
-C1,0,Robertsau Lamproie,66,12414,23,q:SESOC_03
-C1,0,Robertsau Lamproie,66,12414,24,q:CIADM_01
-C1,0,Robertsau Lamproie,66,12414,25,q:PALER_01
-C1,0,Robertsau Lamproie,66,12414,26,q:ROMEE_01
-C1,0,Robertsau Lamproie,66,12414,27,q:ESPLA_01
-C1,0,Robertsau Lamproie,66,12414,28,q:OBSER_05
-C1,0,Robertsau Lamproie,66,12414,29,q:MARNE_01
-C1,0,Robertsau Lamproie,66,12414,30,q:BRUXE_01
-C1,0,Robertsau Lamproie,66,12414,31,q:YPRES_01
-C1,0,Robertsau Lamproie,66,12414,32,q:COQUI_01
-C1,0,Robertsau Lamproie,66,12414,33,q:QUQUI_01
-C1,0,Robertsau Lamproie,66,12414,34,q:CAHAU_01
-C1,0,Robertsau Lamproie,66,12414,35,q:BREME_01
-C1,0,Robertsau Lamproie,66,12414,36,q:LAMPR_01
-C1,1,Lingolsheim Alouettes,66,12470,1,q:LAMPR_01
-C1,1,Lingolsheim Alouettes,66,12470,2,q:BREME_01
-C1,1,Lingolsheim Alouettes,66,12470,3,q:CAHAU_01
-C1,1,Lingolsheim Alouettes,66,12470,4,q:QUQUI_01
-C1,1,Lingolsheim Alouettes,66,12470,5,q:COQUI_01
-C1,1,Lingolsheim Alouettes,66,12470,6,q:YPRES_01
-C1,1,Lingolsheim Alouettes,66,12470,7,q:BRUXE_01
-C1,1,Lingolsheim Alouettes,66,12470,8,q:MARNE_01
-C1,1,Lingolsheim Alouettes,66,12470,9,q:OBSER_05
-C1,1,Lingolsheim Alouettes,66,12470,10,q:ESPLA_01
-C1,1,Lingolsheim Alouettes,66,12470,11,q:ROMEE_01
-C1,1,Lingolsheim Alouettes,66,12470,12,q:PALER_01
-C1,1,Lingolsheim Alouettes,66,12470,13,q:CIADM_01
-C1,1,Lingolsheim Alouettes,66,12470,14,q:SESOC_03
-C1,1,Lingolsheim Alouettes,66,12470,15,q:ETBOU_03
-C1,1,Lingolsheim Alouettes,66,12470,16,q:HOPOL_01
-C1,1,Lingolsheim Alouettes,66,12470,17,q:HOCIV_01
-C1,1,Lingolsheim Alouettes,66,12470,18,q:LYPAS_01
-C1,1,Lingolsheim Alouettes,66,12470,19,q:LAITE_01
-C1,1,Lingolsheim Alouettes,66,12470,20,q:MOVER_02
-C1,1,Lingolsheim Alouettes,66,12470,21,q:CAMPI_01
-C1,1,Lingolsheim Alouettes,66,12470,22,q:NICIG_01
-C1,1,Lingolsheim Alouettes,66,12470,23,q:BRUCH_01
-C1,1,Lingolsheim Alouettes,66,12470,24,q:GLIES_01
-C1,1,Lingolsheim Alouettes,66,12470,25,q:PLOSW_01
-C1,1,Lingolsheim Alouettes,66,12470,26,q:MOLKE_01
-C1,1,Lingolsheim Alouettes,66,12470,27,q:TANNE_03
-C1,1,Lingolsheim Alouettes,66,12470,28,q:PRESS_01
-C1,1,Lingolsheim Alouettes,66,12470,29,q:CIRUS_01
-C1,1,Lingolsheim Alouettes,66,12470,30,q:LNCEN_01
-C1,1,Lingolsheim Alouettes,66,12470,31,q:LNMAI_01
-C1,1,Lingolsheim Alouettes,66,12470,32,q:RUJUI_01
-C1,1,Lingolsheim Alouettes,66,12470,33,q:CIMET_01
-C1,1,Lingolsheim Alouettes,66,12470,34,q:KASTL_01
-C1,1,Lingolsheim Alouettes,66,12470,35,q:COGAL_01
-C1,1,Lingolsheim Alouettes,66,12470,36,q:ALOUT_01
-C3,0,Hoenheim Gare,100,5062,1,q:LHPPA_11
-C3,0,Hoenheim Gare,100,5062,2,q:FAPIE_02
-C3,0,Hoenheim Gare,100,5062,3,q:PLPIE_01
-C3,0,Hoenheim Gare,100,5062,4,q:STHEL_01
-C3,0,Hoenheim Gare,100,5062,5,q:BARRR_01
-C3,0,Hoenheim Gare,100,5062,6,q:SCHMA_01
-C3,0,Hoenheim Gare,100,5062,7,q:MAROU_01
-C3,0,Hoenheim Gare,100,5062,8,q:RUGAR_01
-C3,0,Hoenheim Gare,100,5062,9,q:CHBLA_01
-C3,0,Hoenheim Gare,100,5062,10,q:PAWOD_01
-C3,0,Hoenheim Gare,100,5062,11,q:HOMAI_01
-C3,0,Hoenheim Gare,100,5062,12,q:FONTA_03
-C3,0,Hoenheim Gare,100,5062,13,q:EMAIL_01
-C3,0,Hoenheim Gare,100,5062,14,q:HOEGA_02
-C3,1,Les Halles Pont de Paris,100,5027,1,q:HOEGA_02
-C3,1,Les Halles Pont de Paris,100,5027,2,q:EMAIL_01
-C3,1,Les Halles Pont de Paris,100,5027,3,q:FONTA_03
-C3,1,Les Halles Pont de Paris,100,5027,4,q:HOMAI_01
-C3,1,Les Halles Pont de Paris,100,5027,5,q:PAWOD_01
-C3,1,Les Halles Pont de Paris,100,5027,6,q:CHBLA_01
-C3,1,Les Halles Pont de Paris,100,5027,7,q:RUGAR_01
-C3,1,Les Halles Pont de Paris,100,5027,8,q:MAROU_01
-C3,1,Les Halles Pont de Paris,100,5027,9,q:SCHMA_01
-C3,1,Les Halles Pont de Paris,100,5027,10,q:BARRR_01
-C3,1,Les Halles Pont de Paris,100,5027,11,q:STHEL_01
-C3,1,Les Halles Pont de Paris,100,5027,12,q:TRAVA_01
-C3,1,Les Halles Pont de Paris,100,5027,13,q:SQHAL_01
-C3,1,Les Halles Pont de Paris,100,5027,14,q:LHPPA_11
-C4,0,Schiltigheim Campus,100,12557,1,q:FOUHR_01
-C4,0,Schiltigheim Campus,100,12557,2,q:ORMES_01
-C4,0,Schiltigheim Campus,100,12557,3,q:ROSEA_01
-C4,0,Schiltigheim Campus,100,12557,4,q:VIGNS_01
-C4,0,Schiltigheim Campus,100,12557,5,q:CHATE_01
-C4,0,Schiltigheim Campus,100,12557,6,q:PAMAL_01
-C4,0,Schiltigheim Campus,100,12557,7,q:ROHME_03
-C4,0,Schiltigheim Campus,100,12557,8,q:ILMAI_01
-C4,0,Schiltigheim Campus,100,12557,9,q:23NOV_01
-C4,0,Schiltigheim Campus,100,12557,10,q:PIGEO_01
-C4,0,Schiltigheim Campus,100,12557,11,q:BALEE_01
-C4,0,Schiltigheim Campus,100,12557,12,q:OSBEL_01
-C4,0,Schiltigheim Campus,100,12557,13,q:OSMAI_01
-C4,0,Schiltigheim Campus,100,12557,14,q:VERMA_05
-C4,0,Schiltigheim Campus,100,12557,15,q:OSHVI_01
-C4,0,Schiltigheim Campus,100,12557,16,q:WIHRE_01
-C4,0,Schiltigheim Campus,100,12557,17,q:MURHO_01
-C4,0,Schiltigheim Campus,100,12557,18,q:ELMER_01
-C4,0,Schiltigheim Campus,100,12557,19,q:PLOSW_01
-C4,0,Schiltigheim Campus,100,12557,20,q:GLIES_01
-C4,0,Schiltigheim Campus,100,12557,21,q:BRUCH_01
-C4,0,Schiltigheim Campus,100,12557,22,q:CREPS_01
-C4,0,Schiltigheim Campus,100,12557,23,q:SCHNK_01
-C4,0,Schiltigheim Campus,100,12557,24,q:COMTE_01
-C4,0,Schiltigheim Campus,100,12557,25,q:GEROL_01
-C4,0,Schiltigheim Campus,100,12557,26,q:HERRA_01
-C4,0,Schiltigheim Campus,100,12557,27,q:DUALS_01
-C4,0,Schiltigheim Campus,100,12557,28,q:MAZEL_05
-C4,0,Schiltigheim Campus,100,12557,29,q:STUTZ_03
-C4,0,Schiltigheim Campus,100,12557,30,q:BERST_01
-C4,0,Schiltigheim Campus,100,12557,31,q:CHMAN_01
-C4,0,Schiltigheim Campus,100,12557,32,q:ALEUR_01
-C4,0,Schiltigheim Campus,100,12557,33,q:IUTPA_02
-C4,0,Schiltigheim Campus,100,12557,34,q:ATHEN_01
-C4,0,Schiltigheim Campus,100,12557,35,q:MADRI_01
-C4,0,Schiltigheim Campus,100,12557,36,q:SCCAM_01
-C4,1,Illkirch Fort Uhrich,100,12549,1,q:SCCAM_01
-C4,1,Illkirch Fort Uhrich,100,12549,2,q:MADRI_01
-C4,1,Illkirch Fort Uhrich,100,12549,3,q:ATHEN_01
-C4,1,Illkirch Fort Uhrich,100,12549,4,q:IUTPA_01
-C4,1,Illkirch Fort Uhrich,100,12549,5,q:ALEUR_01
-C4,1,Illkirch Fort Uhrich,100,12549,6,q:CHMAN_01
-C4,1,Illkirch Fort Uhrich,100,12549,7,q:BERST_01
-C4,1,Illkirch Fort Uhrich,100,12549,8,q:STUTZ_03
-C4,1,Illkirch Fort Uhrich,100,12549,9,q:MAZEL_05
-C4,1,Illkirch Fort Uhrich,100,12549,10,q:DUALS_01
-C4,1,Illkirch Fort Uhrich,100,12549,11,q:HERRA_01
-C4,1,Illkirch Fort Uhrich,100,12549,12,q:GEROL_01
-C4,1,Illkirch Fort Uhrich,100,12549,13,q:COMTE_01
-C4,1,Illkirch Fort Uhrich,100,12549,14,q:SCHNK_01
-C4,1,Illkirch Fort Uhrich,100,12549,15,q:CREPS_01
-C4,1,Illkirch Fort Uhrich,100,12549,16,q:BRUCH_01
-C4,1,Illkirch Fort Uhrich,100,12549,17,q:GLIES_01
-C4,1,Illkirch Fort Uhrich,100,12549,18,q:PLOSW_01
-C4,1,Illkirch Fort Uhrich,100,12549,19,q:ELMER_01
-C4,1,Illkirch Fort Uhrich,100,12549,20,q:MURHO_01
-C4,1,Illkirch Fort Uhrich,100,12549,21,q:WIHRE_01
-C4,1,Illkirch Fort Uhrich,100,12549,22,q:OSHVI_01
-C4,1,Illkirch Fort Uhrich,100,12549,23,q:VERMA_05
-C4,1,Illkirch Fort Uhrich,100,12549,24,q:OSMAI_01
-C4,1,Illkirch Fort Uhrich,100,12549,25,q:OSBEL_01
-C4,1,Illkirch Fort Uhrich,100,12549,26,q:BALEE_01
-C4,1,Illkirch Fort Uhrich,100,12549,27,q:PIGEO_01
-C4,1,Illkirch Fort Uhrich,100,12549,28,q:23NOV_01
-C4,1,Illkirch Fort Uhrich,100,12549,29,q:ILMAI_01
-C4,1,Illkirch Fort Uhrich,100,12549,30,q:ROHME_03
-C4,1,Illkirch Fort Uhrich,100,12549,31,q:PAMAL_01
-C4,1,Illkirch Fort Uhrich,100,12549,32,q:CHATE_01
-C4,1,Illkirch Fort Uhrich,100,12549,33,q:VIGNS_01
-C4,1,Illkirch Fort Uhrich,100,12549,34,q:ROSEA_01
-C4,1,Illkirch Fort Uhrich,100,12549,35,q:ORMES_01
-C4,1,Illkirch Fort Uhrich,100,12549,36,q:FOUHR_01
-C5,0,Schiltigheim Le Marais,100,8594,1,q:KOESU_01
-C5,0,Schiltigheim Le Marais,100,8594,2,q:CEJUL_01
-C5,0,Schiltigheim Le Marais,100,8594,3,q:HOHBE_01
-C5,0,Schiltigheim Le Marais,100,8594,4,q:FORGE_03
-C5,0,Schiltigheim Le Marais,100,8594,5,q:JANET_01
-C5,0,Schiltigheim Le Marais,100,8594,6,q:DANTE_01
-C5,0,Schiltigheim Le Marais,100,8594,7,q:SHAKE_01
-C5,0,Schiltigheim Le Marais,100,8594,8,q:STANT_01
-C5,0,Schiltigheim Le Marais,100,8594,9,q:BERST_01
-C5,0,Schiltigheim Le Marais,100,8594,10,q:CHMAN_01
-C5,0,Schiltigheim Le Marais,100,8594,11,q:HALDE_01
-C5,0,Schiltigheim Le Marais,100,8594,12,q:CRARA_03
-C5,0,Schiltigheim Le Marais,100,8594,13,q:COPEN_01
-C5,0,Schiltigheim Le Marais,100,8594,14,q:STJUN_01
-C5,0,Schiltigheim Le Marais,100,8594,15,q:PAIXX_01
-C5,0,Schiltigheim Le Marais,100,8594,16,q:COLEC_01
-C5,0,Schiltigheim Le Marais,100,8594,17,q:ECRIV_01
-C5,0,Schiltigheim Le Marais,100,8594,18,q:LAMAR_01
-C5,0,Schiltigheim Le Marais,100,8594,19,q:LAUTE_01
-C5,0,Schiltigheim Le Marais,100,8594,20,q:FRIKA_01
-C5,0,Schiltigheim Le Marais,100,8594,21,q:MAROU_01
-C5,0,Schiltigheim Le Marais,100,8594,22,q:BITCH_03
-C5,0,Schiltigheim Le Marais,100,8594,23,q:ZORNN_01
-C5,0,Schiltigheim Le Marais,100,8594,24,q:LEMAR_01
-C5,0,Schiltigheim Le Marais,100,8594,25,q:SCHLE_01
-C5,1,Koenigshoffen Sud,100,8610,1,q:SCHLE_01
-C5,1,Koenigshoffen Sud,100,8610,2,q:LEMAR_01
-C5,1,Koenigshoffen Sud,100,8610,3,q:ZORNN_01
-C5,1,Koenigshoffen Sud,100,8610,4,q:BITCH_03
-C5,1,Koenigshoffen Sud,100,8610,5,q:MAROU_01
-C5,1,Koenigshoffen Sud,100,8610,6,q:FRIKA_01
-C5,1,Koenigshoffen Sud,100,8610,7,q:LAUTE_01
-C5,1,Koenigshoffen Sud,100,8610,8,q:LAMAR_01
-C5,1,Koenigshoffen Sud,100,8610,9,q:ECRIV_01
-C5,1,Koenigshoffen Sud,100,8610,10,q:COLEC_01
-C5,1,Koenigshoffen Sud,100,8610,11,q:PAIXX_01
-C5,1,Koenigshoffen Sud,100,8610,12,q:STJUN_01
-C5,1,Koenigshoffen Sud,100,8610,13,q:COPEN_01
-C5,1,Koenigshoffen Sud,100,8610,14,q:CRARA_03
-C5,1,Koenigshoffen Sud,100,8610,15,q:HALDE_01
-C5,1,Koenigshoffen Sud,100,8610,16,q:CHMAN_01
-C5,1,Koenigshoffen Sud,100,8610,17,q:BERST_01
-C5,1,Koenigshoffen Sud,100,8610,18,q:STANT_01
-C5,1,Koenigshoffen Sud,100,8610,19,q:SHAKE_01
-C5,1,Koenigshoffen Sud,100,8610,20,q:DANTE_01
-C5,1,Koenigshoffen Sud,100,8610,21,q:JANET_01
-C5,1,Koenigshoffen Sud,100,8610,22,q:FORGE_03
-C5,1,Koenigshoffen Sud,100,8610,23,q:HOHBE_01
-C5,1,Koenigshoffen Sud,100,8610,24,q:CEJUL_01
-C5,1,Koenigshoffen Sud,100,8610,25,q:MENTE_02
-C5,1,Koenigshoffen Sud,100,8610,26,q:KOESU_01
-C6,0,Les Halles Pont de Paris,100,5809,1,q:POPHA_01
-C6,0,Les Halles Pont de Paris,100,5809,2,q:CIILL_01
-C6,0,Les Halles Pont de Paris,100,5809,3,q:HECEF_01
-C6,0,Les Halles Pont de Paris,100,5809,4,q:PAPET_01
-C6,0,Les Halles Pont de Paris,100,5809,5,q:CINOR_01
-C6,0,Les Halles Pont de Paris,100,5809,6,q:BAILL_01
-C6,0,Les Halles Pont de Paris,100,5809,7,q:ROEGL_01
-C6,0,Les Halles Pont de Paris,100,5809,8,q:SCHOT_01
-C6,0,Les Halles Pont de Paris,100,5809,9,q:BOECK_01
-C6,0,Les Halles Pont de Paris,100,5809,10,q:DRHOM_03
-C6,0,Les Halles Pont de Paris,100,5809,11,q:COEUR_01
-C6,0,Les Halles Pont de Paris,100,5809,12,q:ORANG_01
-C6,0,Les Halles Pont de Paris,100,5809,13,q:DORDO_01
-C6,0,Les Halles Pont de Paris,100,5809,14,q:CLORA_01
-C6,0,Les Halles Pont de Paris,100,5809,15,q:BRUNI_01
-C6,0,Les Halles Pont de Paris,100,5809,16,q:LIBER_01
-C6,0,Les Halles Pont de Paris,100,5809,17,q:REPUB_01
-C6,0,Les Halles Pont de Paris,100,5809,18,q:TRFON_02
-C6,0,Les Halles Pont de Paris,100,5809,19,q:LHPPA_11
-C6,1,Pont Phario,100,5809,1,q:LHPPA_11
-C6,1,Pont Phario,100,5809,2,q:TRFON_02
-C6,1,Pont Phario,100,5809,3,q:REPUB_01
-C6,1,Pont Phario,100,5809,4,q:LIBER_01
-C6,1,Pont Phario,100,5809,5,q:BRUNI_01
-C6,1,Pont Phario,100,5809,6,q:CLORA_01
-C6,1,Pont Phario,100,5809,7,q:DORDO_01
-C6,1,Pont Phario,100,5809,8,q:ORANG_01
-C6,1,Pont Phario,100,5809,9,q:COEUR_01
-C6,1,Pont Phario,100,5809,10,q:DRHOM_03
-C6,1,Pont Phario,100,5809,11,q:BOECK_01
-C6,1,Pont Phario,100,5809,12,q:SCHOT_01
-C6,1,Pont Phario,100,5809,13,q:ROEGL_01
-C6,1,Pont Phario,100,5809,14,q:BAILL_01
-C6,1,Pont Phario,100,5809,15,q:CINOR_01
-C6,1,Pont Phario,100,5809,16,q:PAPET_01
-C6,1,Pont Phario,100,5809,17,q:HECEF_01
-C6,1,Pont Phario,100,5809,18,q:CIILL_01
-C6,1,Pont Phario,100,5809,19,q:POPHA_01
-C7,0,Baggersee,40,8288,1,q:POAUT_01
-C7,0,Baggersee,40,8288,2,q:ROYAN_01
-C7,0,Baggersee,40,8288,3,q:ROCHF_01
-C7,0,Baggersee,40,8288,4,q:EUROF_06
-C7,0,Baggersee,40,8288,5,q:STNAZ_01
-C7,0,Baggersee,40,8288,6,q:CHERB_01
-C7,0,Baggersee,40,8288,7,q:LAROC_01
-C7,0,Baggersee,40,8288,8,q:BOULO_01
-C7,0,Baggersee,40,8288,9,q:LORIE_01
-C7,0,Baggersee,40,8288,10,q:COREU_02
-C7,0,Baggersee,40,8288,11,q:NELAU_01
-C7,0,Baggersee,40,8288,12,q:KLEBS_01
-C7,0,Baggersee,40,8288,13,q:INGOL_01
-C7,0,Baggersee,40,8288,14,q:KIEFE_01
-C7,0,Baggersee,40,8288,15,q:ROREU_01
-C7,0,Baggersee,40,8288,16,q:ABEPE_01
-C7,0,Baggersee,40,8288,17,q:PROVE_05
-C7,0,Baggersee,40,8288,18,q:CIMEI_03
-C7,0,Baggersee,40,8288,19,q:SCHUL_03
-C7,0,Baggersee,40,8288,20,q:ILDFR_03
-C7,0,Baggersee,40,8288,21,q:BOURG_01
-C7,0,Baggersee,40,8288,22,q:HOHWA_01
-C7,0,Baggersee,40,8288,23,q:BAGGE_01
-C7,1,Port Autonome Sud,40,8288,1,q:BAGGE_01
-C7,1,Port Autonome Sud,40,8288,2,q:HOHWA_01
-C7,1,Port Autonome Sud,40,8288,3,q:BOURG_01
-C7,1,Port Autonome Sud,40,8288,4,q:ILDFR_03
-C7,1,Port Autonome Sud,40,8288,5,q:SCHUL_03
-C7,1,Port Autonome Sud,40,8288,6,q:CIMEI_03
-C7,1,Port Autonome Sud,40,8288,7,q:PROVE_05
-C7,1,Port Autonome Sud,40,8288,8,q:ABEPE_01
-C7,1,Port Autonome Sud,40,8288,9,q:ROREU_01
-C7,1,Port Autonome Sud,40,8288,10,q:KIEFE_01
-C7,1,Port Autonome Sud,40,8288,11,q:INGOL_01
-C7,1,Port Autonome Sud,40,8288,12,q:KLEBS_01
-C7,1,Port Autonome Sud,40,8288,13,q:NELAU_01
-C7,1,Port Autonome Sud,40,8288,14,q:COREU_02
-C7,1,Port Autonome Sud,40,8288,15,q:LORIE_01
-C7,1,Port Autonome Sud,40,8288,16,q:BOULO_01
-C7,1,Port Autonome Sud,40,8288,17,q:LAROC_01
-C7,1,Port Autonome Sud,40,8288,18,q:CHERB_01
-C7,1,Port Autonome Sud,40,8288,19,q:STNAZ_01
-C7,1,Port Autonome Sud,40,8288,20,q:EUROF_06
-C7,1,Port Autonome Sud,40,8288,21,q:ROCHF_01
-C7,1,Port Autonome Sud,40,8288,22,q:ROYAN_01
-C7,1,Port Autonome Sud,40,8288,23,q:POAUT_01
+75,1,Les Halles,35,13544,1,q:VEMAI_01
+75,1,Les Halles,35,13544,2,q:VEGAR_01
+75,1,Les Halles,35,13544,3,q:POSNC_01
+75,1,Les Halles,35,13544,4,q:VEPER_01
+75,1,Les Halles,35,13544,5,q:ARANS_01
+75,1,Les Halles,35,13544,6,q:ZOCOM_01
+75,1,Les Halles,35,13544,7,q:LAEGL_01
+75,1,Les Halles,35,13544,8,q:RUMUN_01
+75,1,Les Halles,35,13544,9,q:COLLE_07
+75,1,Les Halles,35,13544,10,q:PETIT_01
+75,1,Les Halles,35,13544,11,q:BERLI_05
+75,1,Les Halles,35,13544,12,q:MUPAR_01
+75,1,Les Halles,35,13544,13,q:SPESB_01
+75,1,Les Halles,35,13544,14,q:NICEN_01
+75,1,Les Halles,35,13544,15,q:NIMAI_01
+75,1,Les Halles,35,13544,16,q:RUHOE_01
+75,1,Les Halles,35,13544,17,q:NORDD_01
+75,1,Les Halles,35,13544,18,q:ESEUE_03
+75,1,Les Halles,35,13544,19,q:PLPIE_01
+75,1,Les Halles,35,13544,20,q:LHPPA_11
+75,1,Les Halles,35,13544,21,q:LHMV_01
+76,0,Reichstett Rue de Paris,88,9989,1,q:LHPPA_11
+76,0,Reichstett Rue de Paris,88,9989,2,q:WILSO_02
+76,0,Reichstett Rue de Paris,88,9989,3,q:WISSE_01
+76,0,Reichstett Rue de Paris,88,9989,4,q:GEBUR_01
+76,0,Reichstett Rue de Paris,88,9989,5,q:MASEG_01
+76,0,Reichstett Rue de Paris,88,9989,6,q:LERCH_01
+76,0,Reichstett Rue de Paris,88,9989,7,q:VIHUG_01
+76,0,Reichstett Rue de Paris,88,9989,8,q:LASOU_01
+76,0,Reichstett Rue de Paris,88,9989,9,q:GAERT_01
+76,0,Reichstett Rue de Paris,88,9989,10,q:FODES_01
+76,0,Reichstett Rue de Paris,88,9989,11,q:BOUVR_01
+76,0,Reichstett Rue de Paris,88,9989,12,q:SOCEN_01
+76,0,Reichstett Rue de Paris,88,9989,13,q:SOECO_01
+76,0,Reichstett Rue de Paris,88,9989,14,q:DAUPH_01
+76,0,Reichstett Rue de Paris,88,9989,15,q:SOCAN_02
+76,0,Reichstett Rue de Paris,88,9989,16,q:ALOUE_01
+76,0,Reichstett Rue de Paris,88,9989,17,q:HIRON_01
+76,0,Reichstett Rue de Paris,88,9989,18,q:HAYYY_01
+76,0,Reichstett Rue de Paris,88,9989,19,q:REVER_01
+76,0,Reichstett Rue de Paris,88,9989,20,q:REPAR_01
+76,1,Les Halles,88,10128,1,q:REPAR_01
+76,1,Les Halles,88,10128,2,q:REVER_01
+76,1,Les Halles,88,10128,3,q:HAYYY_01
+76,1,Les Halles,88,10128,4,q:HIRON_01
+76,1,Les Halles,88,10128,5,q:ALOUE_01
+76,1,Les Halles,88,10128,6,q:SOCAN_02
+76,1,Les Halles,88,10128,7,q:DAUPH_01
+76,1,Les Halles,88,10128,8,q:SOECO_01
+76,1,Les Halles,88,10128,9,q:SOCEN_01
+76,1,Les Halles,88,10128,10,q:BOUVR_01
+76,1,Les Halles,88,10128,11,q:FODES_01
+76,1,Les Halles,88,10128,12,q:GAERT_01
+76,1,Les Halles,88,10128,13,q:LASOU_01
+76,1,Les Halles,88,10128,14,q:VIHUG_01
+76,1,Les Halles,88,10128,15,q:LERCH_01
+76,1,Les Halles,88,10128,16,q:MASEG_01
+76,1,Les Halles,88,10128,17,q:GEBUR_01
+76,1,Les Halles,88,10128,18,q:WISSE_01
+76,1,Les Halles,88,10128,19,q:WILSO_02
+76,1,Les Halles,88,10128,20,q:FASAV_01
+76,1,Les Halles,88,10128,21,q:LHPPA_11
+C1,0,Robertsau Lamproie,83,12414,1,q:ALOUT_01
+C1,0,Robertsau Lamproie,83,12414,2,q:COGAL_01
+C1,0,Robertsau Lamproie,83,12414,3,q:KASTL_01
+C1,0,Robertsau Lamproie,83,12414,4,q:CIMET_01
+C1,0,Robertsau Lamproie,83,12414,5,q:RUJUI_01
+C1,0,Robertsau Lamproie,83,12414,6,q:LNMAI_01
+C1,0,Robertsau Lamproie,83,12414,7,q:LNCEN_01
+C1,0,Robertsau Lamproie,83,12414,8,q:CIRUS_01
+C1,0,Robertsau Lamproie,83,12414,9,q:PRESS_01
+C1,0,Robertsau Lamproie,83,12414,10,q:TANNE_03
+C1,0,Robertsau Lamproie,83,12414,11,q:MOLKE_01
+C1,0,Robertsau Lamproie,83,12414,12,q:PLOSW_01
+C1,0,Robertsau Lamproie,83,12414,13,q:GLIES_01
+C1,0,Robertsau Lamproie,83,12414,14,q:BRUCH_01
+C1,0,Robertsau Lamproie,83,12414,15,q:NICIG_01
+C1,0,Robertsau Lamproie,83,12414,16,q:CAMPI_01
+C1,0,Robertsau Lamproie,83,12414,17,q:MOVER_02
+C1,0,Robertsau Lamproie,83,12414,18,q:LASA_02
+C1,0,Robertsau Lamproie,83,12414,19,q:LYPAS_01
+C1,0,Robertsau Lamproie,83,12414,20,q:HOCIV_01
+C1,0,Robertsau Lamproie,83,12414,21,q:HOPOL_01
+C1,0,Robertsau Lamproie,83,12414,22,q:ETBOU_03
+C1,0,Robertsau Lamproie,83,12414,23,q:SESOC_03
+C1,0,Robertsau Lamproie,83,12414,24,q:CIADM_01
+C1,0,Robertsau Lamproie,83,12414,25,q:PALER_01
+C1,0,Robertsau Lamproie,83,12414,26,q:ROMEE_01
+C1,0,Robertsau Lamproie,83,12414,27,q:ESPLA_01
+C1,0,Robertsau Lamproie,83,12414,28,q:OBSER_05
+C1,0,Robertsau Lamproie,83,12414,29,q:MARNE_01
+C1,0,Robertsau Lamproie,83,12414,30,q:BRUXE_01
+C1,0,Robertsau Lamproie,83,12414,31,q:YPRES_01
+C1,0,Robertsau Lamproie,83,12414,32,q:COQUI_01
+C1,0,Robertsau Lamproie,83,12414,33,q:QUQUI_01
+C1,0,Robertsau Lamproie,83,12414,34,q:CAHAU_01
+C1,0,Robertsau Lamproie,83,12414,35,q:BREME_01
+C1,0,Robertsau Lamproie,83,12414,36,q:LAMPR_01
+C1,1,Lingolsheim Alouettes,83,12470,1,q:LAMPR_01
+C1,1,Lingolsheim Alouettes,83,12470,2,q:BREME_01
+C1,1,Lingolsheim Alouettes,83,12470,3,q:CAHAU_01
+C1,1,Lingolsheim Alouettes,83,12470,4,q:QUQUI_01
+C1,1,Lingolsheim Alouettes,83,12470,5,q:COQUI_01
+C1,1,Lingolsheim Alouettes,83,12470,6,q:YPRES_01
+C1,1,Lingolsheim Alouettes,83,12470,7,q:BRUXE_01
+C1,1,Lingolsheim Alouettes,83,12470,8,q:MARNE_01
+C1,1,Lingolsheim Alouettes,83,12470,9,q:OBSER_05
+C1,1,Lingolsheim Alouettes,83,12470,10,q:ESPLA_01
+C1,1,Lingolsheim Alouettes,83,12470,11,q:ROMEE_01
+C1,1,Lingolsheim Alouettes,83,12470,12,q:PALER_01
+C1,1,Lingolsheim Alouettes,83,12470,13,q:CIADM_01
+C1,1,Lingolsheim Alouettes,83,12470,14,q:SESOC_03
+C1,1,Lingolsheim Alouettes,83,12470,15,q:ETBOU_03
+C1,1,Lingolsheim Alouettes,83,12470,16,q:HOPOL_01
+C1,1,Lingolsheim Alouettes,83,12470,17,q:HOCIV_01
+C1,1,Lingolsheim Alouettes,83,12470,18,q:LYPAS_01
+C1,1,Lingolsheim Alouettes,83,12470,19,q:LAITE_01
+C1,1,Lingolsheim Alouettes,83,12470,20,q:MOVER_02
+C1,1,Lingolsheim Alouettes,83,12470,21,q:CAMPI_01
+C1,1,Lingolsheim Alouettes,83,12470,22,q:NICIG_01
+C1,1,Lingolsheim Alouettes,83,12470,23,q:BRUCH_01
+C1,1,Lingolsheim Alouettes,83,12470,24,q:GLIES_01
+C1,1,Lingolsheim Alouettes,83,12470,25,q:PLOSW_01
+C1,1,Lingolsheim Alouettes,83,12470,26,q:MOLKE_01
+C1,1,Lingolsheim Alouettes,83,12470,27,q:TANNE_03
+C1,1,Lingolsheim Alouettes,83,12470,28,q:PRESS_01
+C1,1,Lingolsheim Alouettes,83,12470,29,q:CIRUS_01
+C1,1,Lingolsheim Alouettes,83,12470,30,q:LNCEN_01
+C1,1,Lingolsheim Alouettes,83,12470,31,q:LNMAI_01
+C1,1,Lingolsheim Alouettes,83,12470,32,q:RUJUI_01
+C1,1,Lingolsheim Alouettes,83,12470,33,q:CIMET_01
+C1,1,Lingolsheim Alouettes,83,12470,34,q:KASTL_01
+C1,1,Lingolsheim Alouettes,83,12470,35,q:COGAL_01
+C1,1,Lingolsheim Alouettes,83,12470,36,q:ALOUT_01
+C3,0,Hoenheim Gare,88,5062,1,q:LHPPA_11
+C3,0,Hoenheim Gare,88,5062,2,q:FAPIE_02
+C3,0,Hoenheim Gare,88,5062,3,q:PLPIE_01
+C3,0,Hoenheim Gare,88,5062,4,q:STHEL_01
+C3,0,Hoenheim Gare,88,5062,5,q:BARRR_01
+C3,0,Hoenheim Gare,88,5062,6,q:SCHMA_01
+C3,0,Hoenheim Gare,88,5062,7,q:MAROU_01
+C3,0,Hoenheim Gare,88,5062,8,q:RUGAR_01
+C3,0,Hoenheim Gare,88,5062,9,q:CHBLA_01
+C3,0,Hoenheim Gare,88,5062,10,q:PAWOD_01
+C3,0,Hoenheim Gare,88,5062,11,q:HOMAI_01
+C3,0,Hoenheim Gare,88,5062,12,q:FONTA_03
+C3,0,Hoenheim Gare,88,5062,13,q:EMAIL_01
+C3,0,Hoenheim Gare,88,5062,14,q:HOEGA_02
+C3,1,Les Halles Pont de Paris,88,5027,1,q:HOEGA_02
+C3,1,Les Halles Pont de Paris,88,5027,2,q:EMAIL_01
+C3,1,Les Halles Pont de Paris,88,5027,3,q:FONTA_03
+C3,1,Les Halles Pont de Paris,88,5027,4,q:HOMAI_01
+C3,1,Les Halles Pont de Paris,88,5027,5,q:PAWOD_01
+C3,1,Les Halles Pont de Paris,88,5027,6,q:CHBLA_01
+C3,1,Les Halles Pont de Paris,88,5027,7,q:RUGAR_01
+C3,1,Les Halles Pont de Paris,88,5027,8,q:MAROU_01
+C3,1,Les Halles Pont de Paris,88,5027,9,q:SCHMA_01
+C3,1,Les Halles Pont de Paris,88,5027,10,q:BARRR_01
+C3,1,Les Halles Pont de Paris,88,5027,11,q:STHEL_01
+C3,1,Les Halles Pont de Paris,88,5027,12,q:TRAVA_01
+C3,1,Les Halles Pont de Paris,88,5027,13,q:SQHAL_01
+C3,1,Les Halles Pont de Paris,88,5027,14,q:LHPPA_11
+C4,0,Schiltigheim Campus,100,12558,1,q:FOUHR_01
+C4,0,Schiltigheim Campus,100,12558,2,q:ORMES_01
+C4,0,Schiltigheim Campus,100,12558,3,q:ROSEA_01
+C4,0,Schiltigheim Campus,100,12558,4,q:VIGNS_01
+C4,0,Schiltigheim Campus,100,12558,5,q:CHATE_01
+C4,0,Schiltigheim Campus,100,12558,6,q:PAMAL_01
+C4,0,Schiltigheim Campus,100,12558,7,q:ROHME_03
+C4,0,Schiltigheim Campus,100,12558,8,q:ILMAI_01
+C4,0,Schiltigheim Campus,100,12558,9,q:23NOV_01
+C4,0,Schiltigheim Campus,100,12558,10,q:PIGEO_01
+C4,0,Schiltigheim Campus,100,12558,11,q:BALEE_01
+C4,0,Schiltigheim Campus,100,12558,12,q:OSBEL_01
+C4,0,Schiltigheim Campus,100,12558,13,q:OSMAI_01
+C4,0,Schiltigheim Campus,100,12558,14,q:VERMA_05
+C4,0,Schiltigheim Campus,100,12558,15,q:OSHVI_01
+C4,0,Schiltigheim Campus,100,12558,16,q:WIHRE_01
+C4,0,Schiltigheim Campus,100,12558,17,q:MURHO_01
+C4,0,Schiltigheim Campus,100,12558,18,q:ELMER_01
+C4,0,Schiltigheim Campus,100,12558,19,q:PLOSW_01
+C4,0,Schiltigheim Campus,100,12558,20,q:GLIES_01
+C4,0,Schiltigheim Campus,100,12558,21,q:BRUCH_01
+C4,0,Schiltigheim Campus,100,12558,22,q:CREPS_01
+C4,0,Schiltigheim Campus,100,12558,23,q:SCHNK_01
+C4,0,Schiltigheim Campus,100,12558,24,q:COMTE_01
+C4,0,Schiltigheim Campus,100,12558,25,q:GEROL_01
+C4,0,Schiltigheim Campus,100,12558,26,q:HERRA_01
+C4,0,Schiltigheim Campus,100,12558,27,q:DUALS_01
+C4,0,Schiltigheim Campus,100,12558,28,q:MAZEL_05
+C4,0,Schiltigheim Campus,100,12558,29,q:STUTZ_03
+C4,0,Schiltigheim Campus,100,12558,30,q:BERST_01
+C4,0,Schiltigheim Campus,100,12558,31,q:CHMAN_01
+C4,0,Schiltigheim Campus,100,12558,32,q:ALEUR_01
+C4,0,Schiltigheim Campus,100,12558,33,q:IUTPA_02
+C4,0,Schiltigheim Campus,100,12558,34,q:ATHEN_01
+C4,0,Schiltigheim Campus,100,12558,35,q:MADRI_01
+C4,0,Schiltigheim Campus,100,12558,36,q:SCCAM_01
+C4,1,Illkirch Fort Uhrich,100,12550,1,q:SCCAM_01
+C4,1,Illkirch Fort Uhrich,100,12550,2,q:MADRI_01
+C4,1,Illkirch Fort Uhrich,100,12550,3,q:ATHEN_01
+C4,1,Illkirch Fort Uhrich,100,12550,4,q:IUTPA_01
+C4,1,Illkirch Fort Uhrich,100,12550,5,q:ALEUR_01
+C4,1,Illkirch Fort Uhrich,100,12550,6,q:CHMAN_01
+C4,1,Illkirch Fort Uhrich,100,12550,7,q:BERST_01
+C4,1,Illkirch Fort Uhrich,100,12550,8,q:STUTZ_03
+C4,1,Illkirch Fort Uhrich,100,12550,9,q:MAZEL_05
+C4,1,Illkirch Fort Uhrich,100,12550,10,q:DUALS_01
+C4,1,Illkirch Fort Uhrich,100,12550,11,q:HERRA_01
+C4,1,Illkirch Fort Uhrich,100,12550,12,q:GEROL_01
+C4,1,Illkirch Fort Uhrich,100,12550,13,q:COMTE_01
+C4,1,Illkirch Fort Uhrich,100,12550,14,q:SCHNK_01
+C4,1,Illkirch Fort Uhrich,100,12550,15,q:CREPS_01
+C4,1,Illkirch Fort Uhrich,100,12550,16,q:BRUCH_01
+C4,1,Illkirch Fort Uhrich,100,12550,17,q:GLIES_01
+C4,1,Illkirch Fort Uhrich,100,12550,18,q:PLOSW_01
+C4,1,Illkirch Fort Uhrich,100,12550,19,q:ELMER_01
+C4,1,Illkirch Fort Uhrich,100,12550,20,q:MURHO_01
+C4,1,Illkirch Fort Uhrich,100,12550,21,q:WIHRE_01
+C4,1,Illkirch Fort Uhrich,100,12550,22,q:OSHVI_01
+C4,1,Illkirch Fort Uhrich,100,12550,23,q:VERMA_05
+C4,1,Illkirch Fort Uhrich,100,12550,24,q:OSMAI_01
+C4,1,Illkirch Fort Uhrich,100,12550,25,q:OSBEL_01
+C4,1,Illkirch Fort Uhrich,100,12550,26,q:BALEE_01
+C4,1,Illkirch Fort Uhrich,100,12550,27,q:PIGEO_01
+C4,1,Illkirch Fort Uhrich,100,12550,28,q:23NOV_01
+C4,1,Illkirch Fort Uhrich,100,12550,29,q:ILMAI_01
+C4,1,Illkirch Fort Uhrich,100,12550,30,q:ROHME_03
+C4,1,Illkirch Fort Uhrich,100,12550,31,q:PAMAL_01
+C4,1,Illkirch Fort Uhrich,100,12550,32,q:CHATE_01
+C4,1,Illkirch Fort Uhrich,100,12550,33,q:VIGNS_01
+C4,1,Illkirch Fort Uhrich,100,12550,34,q:ROSEA_01
+C4,1,Illkirch Fort Uhrich,100,12550,35,q:ORMES_01
+C4,1,Illkirch Fort Uhrich,100,12550,36,q:FOUHR_01
+C5,0,Schiltigheim Le Marais,100,8611,1,q:KOESU_01
+C5,0,Schiltigheim Le Marais,100,8611,2,q:CEJUL_01
+C5,0,Schiltigheim Le Marais,100,8611,3,q:HOHBE_01
+C5,0,Schiltigheim Le Marais,100,8611,4,q:FORGE_03
+C5,0,Schiltigheim Le Marais,100,8611,5,q:JANET_01
+C5,0,Schiltigheim Le Marais,100,8611,6,q:DANTE_01
+C5,0,Schiltigheim Le Marais,100,8611,7,q:SHAKE_01
+C5,0,Schiltigheim Le Marais,100,8611,8,q:STANT_01
+C5,0,Schiltigheim Le Marais,100,8611,9,q:BERST_01
+C5,0,Schiltigheim Le Marais,100,8611,10,q:CHMAN_01
+C5,0,Schiltigheim Le Marais,100,8611,11,q:HALDE_01
+C5,0,Schiltigheim Le Marais,100,8611,12,q:CRARA_03
+C5,0,Schiltigheim Le Marais,100,8611,13,q:COPEN_01
+C5,0,Schiltigheim Le Marais,100,8611,14,q:STJUN_01
+C5,0,Schiltigheim Le Marais,100,8611,15,q:PAIXX_01
+C5,0,Schiltigheim Le Marais,100,8611,16,q:COLEC_01
+C5,0,Schiltigheim Le Marais,100,8611,17,q:ECRIV_01
+C5,0,Schiltigheim Le Marais,100,8611,18,q:LAMAR_01
+C5,0,Schiltigheim Le Marais,100,8611,19,q:LAUTE_01
+C5,0,Schiltigheim Le Marais,100,8611,20,q:FRIKA_01
+C5,0,Schiltigheim Le Marais,100,8611,21,q:MAROU_01
+C5,0,Schiltigheim Le Marais,100,8611,22,q:BITCH_03
+C5,0,Schiltigheim Le Marais,100,8611,23,q:ZORNN_01
+C5,0,Schiltigheim Le Marais,100,8611,24,q:LEMAR_01
+C5,0,Schiltigheim Le Marais,100,8611,25,q:SCHLE_01
+C5,1,Koenigshoffen Sud,100,8627,1,q:SCHLE_01
+C5,1,Koenigshoffen Sud,100,8627,2,q:LEMAR_01
+C5,1,Koenigshoffen Sud,100,8627,3,q:ZORNN_01
+C5,1,Koenigshoffen Sud,100,8627,4,q:BITCH_03
+C5,1,Koenigshoffen Sud,100,8627,5,q:MAROU_01
+C5,1,Koenigshoffen Sud,100,8627,6,q:FRIKA_01
+C5,1,Koenigshoffen Sud,100,8627,7,q:LAUTE_01
+C5,1,Koenigshoffen Sud,100,8627,8,q:LAMAR_01
+C5,1,Koenigshoffen Sud,100,8627,9,q:ECRIV_01
+C5,1,Koenigshoffen Sud,100,8627,10,q:COLEC_01
+C5,1,Koenigshoffen Sud,100,8627,11,q:PAIXX_01
+C5,1,Koenigshoffen Sud,100,8627,12,q:STJUN_01
+C5,1,Koenigshoffen Sud,100,8627,13,q:COPEN_01
+C5,1,Koenigshoffen Sud,100,8627,14,q:CRARA_03
+C5,1,Koenigshoffen Sud,100,8627,15,q:HALDE_01
+C5,1,Koenigshoffen Sud,100,8627,16,q:CHMAN_01
+C5,1,Koenigshoffen Sud,100,8627,17,q:BERST_01
+C5,1,Koenigshoffen Sud,100,8627,18,q:STANT_01
+C5,1,Koenigshoffen Sud,100,8627,19,q:SHAKE_01
+C5,1,Koenigshoffen Sud,100,8627,20,q:DANTE_01
+C5,1,Koenigshoffen Sud,100,8627,21,q:JANET_01
+C5,1,Koenigshoffen Sud,100,8627,22,q:FORGE_03
+C5,1,Koenigshoffen Sud,100,8627,23,q:HOHBE_01
+C5,1,Koenigshoffen Sud,100,8627,24,q:CEJUL_01
+C5,1,Koenigshoffen Sud,100,8627,25,q:MENTE_02
+C5,1,Koenigshoffen Sud,100,8627,26,q:KOESU_01
+C6,0,Les Halles Pont de Paris,88,5809,1,q:POPHA_01
+C6,0,Les Halles Pont de Paris,88,5809,2,q:CIILL_01
+C6,0,Les Halles Pont de Paris,88,5809,3,q:HECEF_01
+C6,0,Les Halles Pont de Paris,88,5809,4,q:PAPET_01
+C6,0,Les Halles Pont de Paris,88,5809,5,q:CINOR_01
+C6,0,Les Halles Pont de Paris,88,5809,6,q:BAILL_01
+C6,0,Les Halles Pont de Paris,88,5809,7,q:ROEGL_01
+C6,0,Les Halles Pont de Paris,88,5809,8,q:SCHOT_01
+C6,0,Les Halles Pont de Paris,88,5809,9,q:BOECK_01
+C6,0,Les Halles Pont de Paris,88,5809,10,q:DRHOM_03
+C6,0,Les Halles Pont de Paris,88,5809,11,q:COEUR_01
+C6,0,Les Halles Pont de Paris,88,5809,12,q:ORANG_01
+C6,0,Les Halles Pont de Paris,88,5809,13,q:DORDO_01
+C6,0,Les Halles Pont de Paris,88,5809,14,q:CLORA_01
+C6,0,Les Halles Pont de Paris,88,5809,15,q:BRUNI_01
+C6,0,Les Halles Pont de Paris,88,5809,16,q:LIBER_01
+C6,0,Les Halles Pont de Paris,88,5809,17,q:REPUB_01
+C6,0,Les Halles Pont de Paris,88,5809,18,q:TRFON_02
+C6,0,Les Halles Pont de Paris,88,5809,19,q:LHPPA_11
+C6,1,Pont Phario,88,5809,1,q:LHPPA_11
+C6,1,Pont Phario,88,5809,2,q:TRFON_02
+C6,1,Pont Phario,88,5809,3,q:REPUB_01
+C6,1,Pont Phario,88,5809,4,q:LIBER_01
+C6,1,Pont Phario,88,5809,5,q:BRUNI_01
+C6,1,Pont Phario,88,5809,6,q:CLORA_01
+C6,1,Pont Phario,88,5809,7,q:DORDO_01
+C6,1,Pont Phario,88,5809,8,q:ORANG_01
+C6,1,Pont Phario,88,5809,9,q:COEUR_01
+C6,1,Pont Phario,88,5809,10,q:DRHOM_03
+C6,1,Pont Phario,88,5809,11,q:BOECK_01
+C6,1,Pont Phario,88,5809,12,q:SCHOT_01
+C6,1,Pont Phario,88,5809,13,q:ROEGL_01
+C6,1,Pont Phario,88,5809,14,q:BAILL_01
+C6,1,Pont Phario,88,5809,15,q:CINOR_01
+C6,1,Pont Phario,88,5809,16,q:PAPET_01
+C6,1,Pont Phario,88,5809,17,q:HECEF_01
+C6,1,Pont Phario,88,5809,18,q:CIILL_01
+C6,1,Pont Phario,88,5809,19,q:POPHA_01
+C7,0,Baggersee,42,7873,1,q:POAUT_02
+C7,0,Baggersee,42,7873,2,q:ROCHF_01
+C7,0,Baggersee,42,7873,3,q:EUROF_06
+C7,0,Baggersee,42,7873,4,q:STNAZ_01
+C7,0,Baggersee,42,7873,5,q:CHERB_01
+C7,0,Baggersee,42,7873,6,q:LAROC_01
+C7,0,Baggersee,42,7873,7,q:BOULO_01
+C7,0,Baggersee,42,7873,8,q:LORIE_01
+C7,0,Baggersee,42,7873,9,q:COREU_02
+C7,0,Baggersee,42,7873,10,q:NELAU_01
+C7,0,Baggersee,42,7873,11,q:KLEBS_01
+C7,0,Baggersee,42,7873,12,q:INGOL_01
+C7,0,Baggersee,42,7873,13,q:KIEFE_01
+C7,0,Baggersee,42,7873,14,q:ROREU_01
+C7,0,Baggersee,42,7873,15,q:ABEPE_01
+C7,0,Baggersee,42,7873,16,q:PROVE_05
+C7,0,Baggersee,42,7873,17,q:CIMEI_03
+C7,0,Baggersee,42,7873,18,q:SCHUL_03
+C7,0,Baggersee,42,7873,19,q:ILDFR_03
+C7,0,Baggersee,42,7873,20,q:BOURG_01
+C7,0,Baggersee,42,7873,21,q:HOHWA_01
+C7,0,Baggersee,42,7873,22,q:BAGGE_01
+C7,1,Port Autonome Sud,41,7873,1,q:BAGGE_01
+C7,1,Port Autonome Sud,41,7873,2,q:HOHWA_01
+C7,1,Port Autonome Sud,41,7873,3,q:BOURG_01
+C7,1,Port Autonome Sud,41,7873,4,q:ILDFR_03
+C7,1,Port Autonome Sud,41,7873,5,q:SCHUL_03
+C7,1,Port Autonome Sud,41,7873,6,q:CIMEI_03
+C7,1,Port Autonome Sud,41,7873,7,q:PROVE_05
+C7,1,Port Autonome Sud,41,7873,8,q:ABEPE_01
+C7,1,Port Autonome Sud,41,7873,9,q:ROREU_01
+C7,1,Port Autonome Sud,41,7873,10,q:KIEFE_01
+C7,1,Port Autonome Sud,41,7873,11,q:INGOL_01
+C7,1,Port Autonome Sud,41,7873,12,q:KLEBS_01
+C7,1,Port Autonome Sud,41,7873,13,q:NELAU_01
+C7,1,Port Autonome Sud,41,7873,14,q:COREU_02
+C7,1,Port Autonome Sud,41,7873,15,q:LORIE_01
+C7,1,Port Autonome Sud,41,7873,16,q:BOULO_01
+C7,1,Port Autonome Sud,41,7873,17,q:LAROC_01
+C7,1,Port Autonome Sud,41,7873,18,q:CHERB_01
+C7,1,Port Autonome Sud,41,7873,19,q:STNAZ_01
+C7,1,Port Autonome Sud,41,7873,20,q:EUROF_06
+C7,1,Port Autonome Sud,41,7873,21,q:ROCHF_01
+C7,1,Port Autonome Sud,41,7873,22,q:POAUT_02
 C8,0,Neuhof Stockfeld,93,6208,1,q:POSAN_01
 C8,0,Neuhof Stockfeld,93,6208,2,q:PTHOP_01
 C8,0,Neuhof Stockfeld,93,6208,3,q:ETBOU_03
@@ -1403,57 +1403,57 @@ C8,1,Pont Saint-Nicolas,97,6335,16,q:ETPOL_01
 C8,1,Pont Saint-Nicolas,97,6335,17,q:ETBOU_03
 C8,1,Pont Saint-Nicolas,97,6335,18,q:PTHOP_01
 C8,1,Pont Saint-Nicolas,97,6335,19,q:POSAN_01
-C9,0,Hoenheim Gare,54,9047,1,q:LHPPA_11
-C9,0,Hoenheim Gare,54,9047,2,q:WILSO_02
-C9,0,Hoenheim Gare,54,9047,3,q:WISSE_01
-C9,0,Hoenheim Gare,54,9047,4,q:STHEL_01
-C9,0,Hoenheim Gare,54,9047,5,q:EMBRA_01
-C9,0,Hoenheim Gare,54,9047,6,q:MOSER_01
-C9,0,Hoenheim Gare,54,9047,7,q:TREPI_01
-C9,0,Hoenheim Gare,54,9047,8,q:ECRIV_01
-C9,0,Hoenheim Gare,54,9047,9,q:POINC_01
-C9,0,Hoenheim Gare,54,9047,10,q:MASEG_01
-C9,0,Hoenheim Gare,54,9047,11,q:LERCH_01
-C9,0,Hoenheim Gare,54,9047,12,q:VIHUG_01
-C9,0,Hoenheim Gare,54,9047,13,q:LASOU_01
-C9,0,Hoenheim Gare,54,9047,14,q:GAERT_01
-C9,0,Hoenheim Gare,54,9047,15,q:FODES_01
-C9,0,Hoenheim Gare,54,9047,16,q:BOUVR_01
-C9,0,Hoenheim Gare,54,9047,17,q:SOCEN_01
-C9,0,Hoenheim Gare,54,9047,18,q:SOECO_01
-C9,0,Hoenheim Gare,54,9047,19,q:DAUPH_01
-C9,0,Hoenheim Gare,54,9047,20,q:SOCAN_02
-C9,0,Hoenheim Gare,54,9047,21,q:RADOR_01
-C9,0,Hoenheim Gare,54,9047,22,q:MOZAR_01
-C9,0,Hoenheim Gare,54,9047,23,q:FOCHH_01
-C9,0,Hoenheim Gare,54,9047,24,q:EMAIL_01
-C9,0,Hoenheim Gare,54,9047,25,q:HOEGA_02
-C9,1,Les Halles Pont de Paris,55,9186,1,q:HOEGA_02
-C9,1,Les Halles Pont de Paris,55,9186,2,q:EMAIL_01
-C9,1,Les Halles Pont de Paris,55,9186,3,q:FOCHH_01
-C9,1,Les Halles Pont de Paris,55,9186,4,q:MOZAR_01
-C9,1,Les Halles Pont de Paris,55,9186,5,q:RADOR_01
-C9,1,Les Halles Pont de Paris,55,9186,6,q:SOCAN_02
-C9,1,Les Halles Pont de Paris,55,9186,7,q:DAUPH_01
-C9,1,Les Halles Pont de Paris,55,9186,8,q:SOECO_01
-C9,1,Les Halles Pont de Paris,55,9186,9,q:SOCEN_01
-C9,1,Les Halles Pont de Paris,55,9186,10,q:BOUVR_01
-C9,1,Les Halles Pont de Paris,55,9186,11,q:FODES_01
-C9,1,Les Halles Pont de Paris,55,9186,12,q:GAERT_01
-C9,1,Les Halles Pont de Paris,55,9186,13,q:LASOU_01
-C9,1,Les Halles Pont de Paris,55,9186,14,q:VIHUG_01
-C9,1,Les Halles Pont de Paris,55,9186,15,q:LERCH_01
-C9,1,Les Halles Pont de Paris,55,9186,16,q:MASEG_01
-C9,1,Les Halles Pont de Paris,55,9186,17,q:POINC_01
-C9,1,Les Halles Pont de Paris,55,9186,18,q:ECRIV_01
-C9,1,Les Halles Pont de Paris,55,9186,19,q:TREPI_01
-C9,1,Les Halles Pont de Paris,55,9186,20,q:MOSER_01
-C9,1,Les Halles Pont de Paris,55,9186,21,q:EMBRA_01
-C9,1,Les Halles Pont de Paris,55,9186,22,q:STHEL_01
-C9,1,Les Halles Pont de Paris,55,9186,23,q:WISSE_01
-C9,1,Les Halles Pont de Paris,55,9186,24,q:WILSO_02
-C9,1,Les Halles Pont de Paris,55,9186,25,q:FASAV_01
-C9,1,Les Halles Pont de Paris,55,9186,26,q:LHPPA_11
+C9,0,Hoenheim Gare,48,9047,1,q:LHPPA_11
+C9,0,Hoenheim Gare,48,9047,2,q:WILSO_02
+C9,0,Hoenheim Gare,48,9047,3,q:WISSE_01
+C9,0,Hoenheim Gare,48,9047,4,q:STHEL_01
+C9,0,Hoenheim Gare,48,9047,5,q:EMBRA_01
+C9,0,Hoenheim Gare,48,9047,6,q:MOSER_01
+C9,0,Hoenheim Gare,48,9047,7,q:TREPI_01
+C9,0,Hoenheim Gare,48,9047,8,q:ECRIV_01
+C9,0,Hoenheim Gare,48,9047,9,q:POINC_01
+C9,0,Hoenheim Gare,48,9047,10,q:MASEG_01
+C9,0,Hoenheim Gare,48,9047,11,q:LERCH_01
+C9,0,Hoenheim Gare,48,9047,12,q:VIHUG_01
+C9,0,Hoenheim Gare,48,9047,13,q:LASOU_01
+C9,0,Hoenheim Gare,48,9047,14,q:GAERT_01
+C9,0,Hoenheim Gare,48,9047,15,q:FODES_01
+C9,0,Hoenheim Gare,48,9047,16,q:BOUVR_01
+C9,0,Hoenheim Gare,48,9047,17,q:SOCEN_01
+C9,0,Hoenheim Gare,48,9047,18,q:SOECO_01
+C9,0,Hoenheim Gare,48,9047,19,q:DAUPH_01
+C9,0,Hoenheim Gare,48,9047,20,q:SOCAN_02
+C9,0,Hoenheim Gare,48,9047,21,q:RADOR_01
+C9,0,Hoenheim Gare,48,9047,22,q:MOZAR_01
+C9,0,Hoenheim Gare,48,9047,23,q:FOCHH_01
+C9,0,Hoenheim Gare,48,9047,24,q:EMAIL_01
+C9,0,Hoenheim Gare,48,9047,25,q:HOEGA_02
+C9,1,Les Halles Pont de Paris,48,9186,1,q:HOEGA_02
+C9,1,Les Halles Pont de Paris,48,9186,2,q:EMAIL_01
+C9,1,Les Halles Pont de Paris,48,9186,3,q:FOCHH_01
+C9,1,Les Halles Pont de Paris,48,9186,4,q:MOZAR_01
+C9,1,Les Halles Pont de Paris,48,9186,5,q:RADOR_01
+C9,1,Les Halles Pont de Paris,48,9186,6,q:SOCAN_02
+C9,1,Les Halles Pont de Paris,48,9186,7,q:DAUPH_01
+C9,1,Les Halles Pont de Paris,48,9186,8,q:SOECO_01
+C9,1,Les Halles Pont de Paris,48,9186,9,q:SOCEN_01
+C9,1,Les Halles Pont de Paris,48,9186,10,q:BOUVR_01
+C9,1,Les Halles Pont de Paris,48,9186,11,q:FODES_01
+C9,1,Les Halles Pont de Paris,48,9186,12,q:GAERT_01
+C9,1,Les Halles Pont de Paris,48,9186,13,q:LASOU_01
+C9,1,Les Halles Pont de Paris,48,9186,14,q:VIHUG_01
+C9,1,Les Halles Pont de Paris,48,9186,15,q:LERCH_01
+C9,1,Les Halles Pont de Paris,48,9186,16,q:MASEG_01
+C9,1,Les Halles Pont de Paris,48,9186,17,q:POINC_01
+C9,1,Les Halles Pont de Paris,48,9186,18,q:ECRIV_01
+C9,1,Les Halles Pont de Paris,48,9186,19,q:TREPI_01
+C9,1,Les Halles Pont de Paris,48,9186,20,q:MOSER_01
+C9,1,Les Halles Pont de Paris,48,9186,21,q:EMBRA_01
+C9,1,Les Halles Pont de Paris,48,9186,22,q:STHEL_01
+C9,1,Les Halles Pont de Paris,48,9186,23,q:WISSE_01
+C9,1,Les Halles Pont de Paris,48,9186,24,q:WILSO_02
+C9,1,Les Halles Pont de Paris,48,9186,25,q:FASAV_01
+C9,1,Les Halles Pont de Paris,48,9186,26,q:LHPPA_11
 G,0,Espace Européen de l'Entreprise,83,10017,1,q:ROTTE_01
 G,0,Espace Européen de l'Entreprise,83,10017,2,q:STVAU_01
 G,0,Espace Européen de l'Entreprise,83,10017,3,q:PACIT_01
@@ -1699,3 +1699,7 @@ N3,1,Matthieu Zell,100,14370,31,q:SHAKE_01
 N3,1,Matthieu Zell,100,14370,32,q:STANT_01
 N3,1,Matthieu Zell,100,14370,33,q:STUTZ_03
 N3,1,Matthieu Zell,100,14370,34,q:MAZEL_05
+NZ,0,Hôtel d'Alsace - Petite France,100,4096,1,q:ZENIT_01
+NZ,0,Hôtel d'Alsace - Petite France,100,4096,2,q:HOAPF_01
+NZ,1,Zénith,100,4096,1,q:HOAPF_01
+NZ,1,Zénith,100,4096,2,q:ZENIT_01

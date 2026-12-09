@@ -5,7 +5,7 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau RTM (Mé
 - **Source** : RTM / Métropole Aix-Marseille-Provence, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/reseaux-de-transports-en-commun-de-la-metropole-daix-marseille-provence-et-des-bouches-du-rhone
 - **Licence de la source** : Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
+- **Extraction** : 2026-12-08
 - **Contenu** : 115 lignes de bus, 1285 arrêts regroupés
 
 ## Licence de cette base

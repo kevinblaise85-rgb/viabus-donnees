@@ -9,17 +9,17 @@ Lignes tirées des horaires officiels publiés sur transport.data.gouv.fr ; fond
 
 | Ville | Lignes | Arrêts | Licence | Source |
 |---|---|---|---|---|
-| [Lille](Lille/) | 154 | 1519 | Licence Ouverte 2.0 (Etalab) | ilévia / Métropole Européenne de Lille, via transport.data.gouv.fr |
-| [Rennes](Rennes/) | 153 | 829 | ODbL (Open Database License) | STAR / Rennes Métropole, via transport.data.gouv.fr |
-| [Toulouse](Toulouse/) | 119 | 1815 | ODbL (Open Database License) | Tisséo / Toulouse Métropole, via transport.data.gouv.fr |
+| [Lille](Lille/) | 155 | 1522 | Licence Ouverte 2.0 (Etalab) | ilévia / Métropole Européenne de Lille, via transport.data.gouv.fr |
+| [Rennes](Rennes/) | 151 | 828 | ODbL (Open Database License) | STAR / Rennes Métropole, via transport.data.gouv.fr |
+| [Toulouse](Toulouse/) | 121 | 1820 | ODbL (Open Database License) | Tisséo / Toulouse Métropole, via transport.data.gouv.fr |
 | [Marseille](Marseille/) | 115 | 1285 | Licence Ouverte 2.0 (Etalab) | RTM / Métropole Aix-Marseille-Provence, via transport.data.gouv.fr |
-| [Bordeaux](Bordeaux/) | 119 | 1991 | Licence Ouverte (Etalab) | TBM / Bordeaux Métropole, via transport.data.gouv.fr |
-| [Nantes](Nantes/) | 90 | 1029 | Licence Ouverte 2.0 (Etalab) | Naolib / Nantes Métropole, via transport.data.gouv.fr |
-| [Strasbourg](Strasbourg/) | 40 | 543 | Licence Ouverte 2.0 (Etalab) | CTS - Compagnie des Transports Strasbourgeois, via transport.data.gouv.fr |
-| [Nice](Nice/) | 103 | 1582 | Licence Ouverte 2.0 (Etalab) | Lignes d'Azur / Métropole Nice Côte d'Azur, via transport.data.gouv.fr |
-| [Montpellier](Montpellier/) | 39 | 601 | ODbL (Open Database License) | TaM / Montpellier Méditerranée Métropole, via transport.data.gouv.fr |
-| [Grenoble](Grenoble/) | 124 | 965 | ODbL (Open Database License) | TAG / SMMAG (Syndicat Mixte des Mobilités de l'Aire Grenobloise), via transport.data.gouv.fr |
-| [Paris](Paris/) | 111 | 1537 | Licence Mobilités | Île-de-France Mobilités, via transport.data.gouv.fr |
+| [Bordeaux](Bordeaux/) | 119 | 1983 | Licence Ouverte (Etalab) | TBM / Bordeaux Métropole, via transport.data.gouv.fr |
+| [Nantes](Nantes/) | 90 | 1028 | Licence Ouverte 2.0 (Etalab) | Naolib / Nantes Métropole, via transport.data.gouv.fr |
+| [Strasbourg](Strasbourg/) | 41 | 543 | Licence Ouverte 2.0 (Etalab) | CTS - Compagnie des Transports Strasbourgeois, via transport.data.gouv.fr |
+| [Nice](Nice/) | 103 | 1597 | Licence Ouverte 2.0 (Etalab) | Lignes d'Azur / Métropole Nice Côte d'Azur, via transport.data.gouv.fr |
+| [Montpellier](Montpellier/) | 40 | 609 | ODbL (Open Database License) | TaM / Montpellier Méditerranée Métropole, via transport.data.gouv.fr |
+| [Grenoble](Grenoble/) | 126 | 968 | ODbL (Open Database License) | TAG / SMMAG (Syndicat Mixte des Mobilités de l'Aire Grenobloise), via transport.data.gouv.fr |
+| [Paris](Paris/) | 110 | 1537 | Licence Mobilités | Île-de-France Mobilités, via transport.data.gouv.fr |
 
 ## Fond de carte seulement (autres pays)
 
@@ -33,7 +33,7 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Liège](Liege/) | BE | 49 | 23 | 20 | 12 | 2026-11-18 |
 | [Namur](Namur/) | BE | 33 | 11 | 5 | 7 | 2026-11-18 |
 | [Mons](Mons/) | BE | 51 | 33 | 14 | 7 | 2026-11-18 |
-| [Amsterdam](Amsterdam/) | NL | 2572 | 80 | 108 | 12 | 2026-11-18 |
+| [Amsterdam](Amsterdam/) | NL | 2522 | 80 | 104 | 12 | 2026-11-18 |
 | [Rotterdam](Rotterdam/) | NL | 1072 | 80 | 120 | 12 | 2026-11-18 |
 | [La Haye](LaHaye/) | NL | 569 | 80 | 117 | 12 | 2026-11-18 |
 | [Utrecht](Utrecht/) | NL | 785 | 80 | 67 | 12 | 2026-11-18 |
@@ -43,10 +43,10 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Barcelone](Barcelone/) | ES | 198 | 34 | 87 | 12 | 2026-11-25 |
 | [Séville](Seville/) | ES | 62 | 30 | 45 | 12 | 2026-11-25 |
 | [Bilbao](Bilbao/) | ES | 24 | 13 | 27 | 10 | 2026-11-25 |
-| [Berlin](Berlin/) | DE | 383 | 80 | 120 | 12 | 2026-11-18 |
+| [Berlin](Berlin/) | DE | 376 | 80 | 120 | 12 | 2026-11-18 |
 | [Hambourg](Hambourg/) | DE | 763 | 80 | 120 | 12 | 2026-11-18 |
 | [Munich](Munich/) | DE | 322 | 80 | 120 | 12 | 2026-11-18 |
-| [Cologne](Cologne/) | DE | 66 | 80 | 120 | 12 | 2026-11-18 |
+| [Cologne](Cologne/) | DE | 58 | 80 | 120 | 12 | 2026-11-18 |
 | [Francfort](Francfort/) | DE | 134 | 80 | 117 | 12 | 2026-11-18 |
 | [Zurich](Zurich/) | CH | 78 | 35 | 17 | 12 | 2026-11-18 |
 | [Genève](Geneve/) | CH | 219 | 48 | 90 | 12 | 2026-11-18 |
@@ -74,6 +74,7 @@ Cours d'eau, plans d'eau, parcs et monuments tirés d'OpenStreetMap (© contribu
 | [Bergen](Bergen/) | NO | 160 | 80 | 17 | 12 | 2026-12-01 |
 
 Jeu non officiel, sans lien avec ces réseaux. Aucun logo ni marque d'opérateur.
+
 ## Licences
 
 Chaque dossier porte la licence de sa source (détails dans son `LISEZMOI.md`) :

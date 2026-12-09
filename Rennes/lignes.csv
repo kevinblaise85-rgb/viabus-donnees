@@ -48,7 +48,7 @@ id,numero,nom,description,type,couleur,couleur_texte,boucle
 7-0159,159ex,Bruz (Bruz Gare) <> Rennes (Henri Fréville),Express,express,FFDD00,3D3C3F,0
 7-0161,161ex,Rennes (Henri Fréville) <> Noyal-Châtillon-sur-Seiche <> Saint-Erblon <> Bourgbarré (Centre de Loisirs),Express,express,FFDD00,3D3C3F,0
 7-0164,164ex,Acigné (Timonière) <> Cesson-Sévigné (Cesson - Viasilva),Express,express,FFDD00,3D3C3F,0
-7-0165,165ex,Rennes (Villejean-Université) <> Parthenay-de-Bretagne (Parthenay Fontaine),Express,express,FFDD00,3D3C3F,0
+7-0165,165ex,Rennes (Lycée Basch) <> Parthenay-de-Bretagne (Parthenay Fontaine),Express,express,FFDD00,3D3C3F,0
 7-0167,167ex,Brécé (Anjou) <> Cesson-Sévigné <> Rennes (République),Express,express,FFDD00,3D3C3F,0
 7-0172,172ex,Rennes (Henri Fréville) <> Chartres-de-Bretagne (Ferme des Peupliers),Express,express,FFDD00,3D3C3F,0
 7-0173,173ex,Rennes (La Poterie) <> Saint-armel <> Corps-Nuds (Corps-Nuds Gare),Express,express,FFDD00,3D3C3F,0
@@ -93,7 +93,7 @@ id,numero,nom,description,type,couleur,couleur_texte,boucle
 7-0245,245,Rennes (Foyer Rennais) <> Bruz (Bruz Centre),Complémentaire,normale,005BAB,FFFFFF,0
 7-0507,507,Bécherel (Bécherel Centre) <> Rennes (Gares),BreizhGo,normale,4B74B6,FFFFFF,0
 7-0510,510,Saint-Jacques-de-la-Lande (Saint-Jacques - Gaîté) -> Bruz (Pont-Réan),Métropolitaine,normale,1A95AB,FFFFFF,0
-7-0802,b relais,Cesson-Sévigné (Cesson - Viasilva) <> Saint-Jacques-de-la-Lande (Saint-Jacques - Gaîté),Spéciale,normale,FFFF00,1A171B,0
+7-0801,a relais,Rennes (Villejean-Université) <> Rennes (La Poterie),Spéciale,normale,FFFF00,1A171B,0
 7-0001,C1,Saint-Grégoire (Champ Daguet) <> Rennes <> Chantepie (Rosa Parks),CHRONOSTAR,chronostar,95C11E,1A171B,0
 7-0002,C2,Cesson-Sévigné (Cesson - Viasilva) <> Rennes (Haut Sancé),CHRONOSTAR,chronostar,008BD2,FFFFFF,0
 7-0003,C3,Rennes (Patton) <> Rennes (Henri Fréville),CHRONOSTAR,chronostar,FFCC00,1A171B,0
@@ -103,9 +103,7 @@ id,numero,nom,description,type,couleur,couleur_texte,boucle
 7-0007,C7,Saint-Jacques-de-la-Lande (Saint-Jacques - Gaîté) <> Bruz (Bruz Centre),CHRONOSTAR,chronostar,D39D2F,1A171B,0
 7-0047,C7ex,Saint-Jacques-de-la-Lande (Saint-Jacques - Gaîté) <> Bruz (Ker Lann / Bruz Centre),CHRONOSTAR,chronostar,FFDD00,3D3C3F,0
 7-0810,E1,Rennes (Charles de Gaulle - République) <> Saint-Jacques-de-la Lande (Parc Expo) via  Saint-Jacques-de-la Lande (Saint-Jacques - Gaîté),Evènementiel,normale,,,0
-7-0807,E2,Transmusicales : Saint-Jacques-de-la Lande (Parc Expo) < > Communes,Evènementiel,normale,,,0
 7-0806,E4,Bus de Stade : Rennes (Roazhon Park) <> Communes,Evènementiel,normale,,,0
-7-0820,E10,Glaz Arena : Cesson-Sévigné (Rigourdière) <> Rennes (République),Evènementiel,normale,,,0
 7-0100,La Navette,Navette Centre-Ville : Rennes (République Jaurès) <> Rennes (Sainte-Anne) <> Rennes (République Jaurès),Spéciale,normale,009C99,FFFFFF,1
 7-0121,N1,Rennes (République) <> Rennes (Kennedy Guyenne),STAR de Nuit,nuit,004F9E,FFFFFF,0
 7-0122,N2,Rennes (République) <> Rennes (La Poterie),STAR de Nuit,nuit,F39200,1A171B,0

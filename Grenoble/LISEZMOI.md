@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau TAG (Syn
 - **Source** : TAG / SMMAG (Syndicat Mixte des Mobilités de l'Aire Grenobloise), via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-tag
 - **Licence de la source** : ODbL (Open Database License) — https://opendatacommons.org/licenses/odbl/
-- **Extraction** : 2026-11-17
-- **Contenu** : 124 lignes de bus, 965 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 126 lignes de bus, 968 arrêts regroupés
 
 ## Licence de cette base
 

@@ -26,7 +26,7 @@ place_096626,Ancien Octroi,,43.72304,7.289576
 place_096627,Ancienne Batterie,,43.702057,7.241881
 place_098339,Ange Gardien,,43.703233,7.323637
 place_096628,Ansaldi,,43.695556,7.242678
-place_098228,Anthony Mars,,43.72229,7.11485
+place_098228,Anthony Mars,,43.722335,7.114895
 place_097532,Antonia Augusta,,43.721968,7.286837
 place_096630,Apogées,,43.687036,7.220697
 place_096631,Araucaria Batterie,,43.678237,7.219894
@@ -46,7 +46,7 @@ place_GRARIM,Avenue des Alpes,,43.661667,7.133041
 place_096646,Avenue des Fleurs,,43.698435,7.251279
 place_096647,Avenue des Orangers,,43.696708,7.251524
 place_096648,Avenue des Poilus,,43.724018,7.266079
-place_096653,Avenue du Mont Alban,,43.706887,7.297754
+place_096653,Avenue du Mont Alban,,43.701479,7.295951
 place_096650,Avenue Flora,,43.712698,7.270815
 place_096651,Avenue Fracchia,,43.712671,7.295943
 place_096652,Avenue Germaine,,43.692415,7.295919
@@ -126,6 +126,7 @@ place_096702,Brun,,43.695012,7.238782
 place_098099,Buono,,43.746673,7.31494
 place_096704,C.G.E,,43.707199,7.210059
 place_WCADA,CADAM / Centre Administratif,,43.676247,7.198934
+place_098234,Cadrans Solaires,,43.718258,7.118945
 place_CAGNO,Cagnoli,,43.71752,7.252885
 place_096708,Cal de Spagnol / Fabron,,43.693389,7.210508
 place_CALSP9,Cal de Spagnol / Fabron,,43.693529,7.210438
@@ -236,7 +237,7 @@ place_NCTER,Clua / Terrasses,,43.727597,7.244028
 place_096775,Coecilia,,43.695877,7.295716
 place_096272,Col d'Eze,,43.73384,7.346908
 place_096776,Col de Bast,,43.732856,7.244125
-place_096777,Col de Villefranche,,43.705777,7.30098
+place_096777,Col de Villefranche,,43.705287,7.300523
 place_4CHEM0,Col des 4 chemins,,43.716736,7.313008
 place_098343,Col des 4 Chemins,,43.716755,7.312428
 place_096779,Colette,,43.697617,7.230861
@@ -259,6 +260,7 @@ place_097741,Collet du Couvent,,43.812248,7.226999
 place_096784,Collet Pioum,,43.750533,7.245032
 q:2406,Collinettes,,43.697392,7.24753
 place_096785,Colombo,,43.722457,7.27959
+place_098242,Colonel Meyère,,43.720887,7.115418
 place_096788,Commandant Gérôme,,43.724553,7.275367
 place_097786,Commerces du Peyron,,43.74275,7.144606
 place_096789,Complexe Sportif La Lauvette,,43.754448,7.301618
@@ -356,7 +358,7 @@ place_ECPAM,Entrée CPAM,,43.72012,7.242568
 place_096864,Escale,,43.689471,7.236615
 place_096865,Escalier / Dauphiné,,43.704999,7.248
 place_096866,Escalier / Saint-Pierre,,43.714859,7.23848
-place_098345,Escaliers de Verre,,43.696029,7.304884
+place_VMESC,Escaliers de Verre,,43.696029,7.304884
 place_096868,Escoffier,,43.720984,7.293581
 q:21710,Espace 2000,,44.186205,7.160542
 place_096869,Estienne d'Orves,,43.701487,7.253649
@@ -392,7 +394,7 @@ place_096886,Fougères,,43.709262,7.219279
 place_098817,Four à Chaux,,43.776653,7.175662
 place_VNFBA6,Foyer des Baoux,,43.7356,7.12295
 place_097827,France d'Outre Mer,,43.659164,7.191252
-place_096890,Franklin,,43.699587,7.255433
+place_FRANK,Franklin,,43.699587,7.255433
 place_VNFRE3,Freinet,,43.730746,7.133116
 place_096891,Frère Marc,,43.720655,7.280277
 place_096275,G.S. Gianton,,43.73404,7.352124
@@ -422,7 +424,7 @@ place_096909,Gendarmerie,,43.710683,7.282702
 place_GENLE,Général Leclerc,,43.674107,7.189639
 place_096911,George V,,43.713516,7.270345
 place_TLGEO,Georges Bonjean,,43.800074,7.273639
-place_099927,Georges Pompidou,,43.663074,7.154271
+place_099927,Georges Pompidou,,43.663353,7.154445
 place_096910,Georges Sand,,43.723079,7.261699
 place_096912,Géronima,,43.692266,7.21743
 place_096278,Gianton,,43.724157,7.381918
@@ -437,7 +439,7 @@ place_GRAREN,Grand Arénas,,43.669233,7.210433
 place_095648,Grand Duc,,43.765718,7.242187
 place_098249,Grand Jardin,,43.722769,7.110864
 place_095815,Grand Large,,43.652633,7.154701
-place_096918,Grande Corniche,,43.708138,7.292534
+place_096918,Grande Corniche,,43.708203,7.292373
 place_DRGSU,Gras Supérieur,,43.754516,7.326784
 place_096919,Gravier,,43.72425,7.258652
 place_GRIMA,Grimaldi,,43.697546,7.264137
@@ -491,10 +493,11 @@ place_096946,Impératrice Eugénie,,43.691974,7.233893
 place_096949,Institution Sourds et Muets,,43.70141,7.24641
 place_NCISA5,Isabella,,43.687073,7.218588
 place_ISOP15,Isola 2000 / P1,,44.191041,7.148673
-place_ISOHA,Isola 2000 Les Hameaux,,44.18748,7.159615
-place_ISOST,Isola 2000 Station,,44.186953,7.157455
+place_ISOHA,Isola 2000 Les Hameaux,,44.187413,7.159572
+place_ISOP1B,Isola 2000 P1 bis,,44.190056,7.149927
+place_ISOST,Isola 2000 Station,,44.186904,7.15749
 place_096951,J. Médecin / Pastorelli,,43.700003,7.269051
-place_096952,J.H.Fabre,,43.732277,7.25113
+place_FABRE,J.H.Fabre,,43.732277,7.25113
 place_095827,Jacinthes,,43.662183,7.172658
 place_096953,Jardin,,43.704979,7.247253
 place_096954,Jardin Botanique,,43.684683,7.209501
@@ -579,6 +582,7 @@ place_098354,La Calade,,43.720765,7.342274
 place_098355,La Candellera,,43.714869,7.312818
 place_096972,La Carita,,43.739118,7.274566
 place_101105,La Cascade,,43.85589,7.19698
+place_STCHAR,La Chamoisière,,44.229074,6.930011
 place_096974,La Chapelle,,43.720921,7.296805
 place_100180,La Chapelle / Bellet,,43.703261,7.228007
 place_096298,La Chapelle / Saint-Michel,,43.752214,7.267351
@@ -664,18 +668,19 @@ place_097762,La Rade,,43.696646,7.32745
 place_097013,La Raïola,,43.729689,7.211017
 place_097014,La Redoute,,43.744211,7.249265
 place_CRREP,La République,,43.78277,7.204486
-place_097015,La Réserve,,43.692042,7.291066
+place_RESER,La Réserve,,43.692042,7.291066
 place_STRIB7,La Ribas,,44.221626,6.94512
 place_STRIB9,La Ribas,,44.221591,6.944615
 place_098214,La Roche,,44.069641,7.175799
 place_096299,La Ronde des Pins,,43.744454,7.263319
 place_CRROS7,La Roseraie,,43.771892,7.204721
 place_095840,La Roue,,43.670766,7.131118
-q:4285,La Roue,,43.670888,7.130424
+q:4285,La Roue (CAGNES-SUR-MER),,43.670840999999996,7.1304745
 place_097016,La Sablière,,43.725045,7.266986
 place_STSAP,La Sapinière,,44.22552,6.939744
 place_097017,La Séréna,,43.734419,7.278348
 place_097019,La Sousta,,43.714342,7.220422
+place_TENCI,La Tencia,,43.771677,7.333077
 place_096088,La Teréhentine,,43.781273,7.203914
 place_097842,La Tour,,43.705178,7.177689
 place_097843,La Tour Carrée,,43.70094,7.172848
@@ -688,6 +693,7 @@ place_SATUV9,La Tuve,,43.749851,7.293374
 place_ISOVAL,La Valette,,44.183658,7.162322
 place_096279,La Valléria,,43.731253,7.380809
 place_097021,La Vallière / Goiran,,43.725673,7.248995
+place_VNVSE,La vençoise,,43.721403,7.116542
 place_097712,La Vierge,,43.75406,7.296053
 place_098366,La Vigie,,43.708999,7.304215
 place_NCVIG1,La Vigneraie,,43.70926,7.233458
@@ -715,7 +721,7 @@ place_097787,Le Brusquet,,43.744287,7.146545
 place_CSBURG,Le Burguet,,43.787321,7.22265
 place_096147,Le Canet,,43.794521,7.233941
 place_097764,Le Cap / Albert 1er,,43.692018,7.329091
-place_STCAR2,Le Carlina,,44.228126,6.922754
+place_STCAR2,Le Carlina,,44.228088,6.922725
 place_097714,Le Caroubier,,43.736286,7.290423
 place_096091,Le Castelet,,43.771171,7.200115
 place_098368,Le Castellet,,43.709868,7.310891
@@ -789,18 +795,17 @@ place_096338,Le Pont des Colles,,43.736501,7.150359
 place_091193,Le Pré Du Loup,,44.218773,6.968256
 place_097072,Le Président,,43.693072,7.293151
 place_097998,Le Puey,,44.066216,7.257154
-place_098275,Le Puits du Renard,,43.721723,7.122146
+place_098275,Le Puits du Renard,,43.721286,7.121916
 place_STRES,Le Réservoir,,44.230814,6.929502
 place_096480,Le Reveste,,43.835219,7.250842
 place_095653,Le Rigou,,43.762346,7.243965
 place_095859,Le Riou,,43.653382,7.137059
 place_097215,Le Roure,,43.724947,7.221858
-q:21712,Le Saint-Clair,,44.189665,7.158699
 place_097718,Le Serre,,43.748509,7.294935
 place_096303,Le Stade Falicon,,43.749974,7.276674
 place_098173,Le Suquet,,43.942985,7.282696
 place_098277,Le Suve,,43.727305,7.121741
-place_098278,Le Suvéran,,43.710938,7.129935
+place_098278,Le Suvéran,,43.711004,7.12985
 place_098279,Le Taude,,43.701346,7.131863
 place_095860,Le Tiercé,,43.651165,7.152032
 place_097076,Le Toasc,,43.716874,7.198348
@@ -840,7 +845,7 @@ place_LesBu,Les Buisses,,44.083042,7.042108
 place_095654,Les Cabanes Blétonnières,,43.755951,7.248334
 place_CAPAC,Les Cappan Croisement,,43.749109,7.196713
 place_098377,Les Caroubiers,,43.711837,7.319977
-place_VNCAY,Les Cayrons,,43.707868,7.1313
+place_VNCAY,Les Cayrons,,43.70792,7.131215
 place_VNLCY,Les Cayrons,,43.707732,7.130337
 place_097098,Les Cèdres,,43.720795,7.267597
 q:23022,Les Cèdres,,44.188276,7.160332
@@ -875,7 +880,7 @@ place_095655,Les Fontêtes,,43.763873,7.243158
 place_VNFNT1,Les Fonts,,43.742819,7.132513
 place_VNFNT2,Les Fonts,,43.742806,7.132613
 place_098286,Les Fonts / Sainte Colombe,,43.735522,7.129912
-place_098288,Les Fourches,,43.716087,7.123856
+place_098288,Les Fourches,,43.715839,7.123357
 place_097115,Les Freesias,,43.700468,7.204218
 place_097116,Les Fréghières,,43.764739,7.217356
 place_095871,Les Galets,,43.664389,7.145406
@@ -887,16 +892,18 @@ place_097118,Les Géraniums,,43.731357,7.238629
 place_097119,Les Glycines,,43.724924,7.270918
 place_098132,Les Glycines,,43.734772,7.314303
 place_ VNHSL,Les Hauts de Saint Lambert,,43.721584,7.12715
-place_100007,Les Hespérides,,43.691789,7.307071
+place_HESPE,Les Hespérides,,43.691789,7.307071
 place_097122,Les Immeubles,,43.698848,7.235433
 place_098133,Les Iris,,43.746074,7.324628
 place_097853,Les Iscles,,43.709702,7.177892
 place_097339,Les jardins de la Clairière,,43.716687,7.223764
 place_099033,Les Lentisques,,43.755282,7.165505
 place_097123,Les Lilas,,43.71925,7.265476
+q:21764,Les Liouras,,43.990235,7.143412
 place_097124,Les Liserons,,43.705397,7.295353
 place_099549,Les Lucioles (sur Ligne 86),,43.737986,7.31231
 place_BMMAN,Les Mandarines,,43.710344,7.331125
+place_098291,Les Mellières,,43.716001,7.120505
 place_099407,Les Ménestrels,,43.712828,7.279213
 place_095873,Les Mimosées,,43.665594,7.170028
 place_CAMIM7,Les Mimosées,,43.66545,7.169272
@@ -913,7 +920,7 @@ place_VNOLV0,Les Oliviers  scolabus,,43.727547,7.11862
 place_097131,Les Oliviers /  Fabron,,43.689565,7.219098
 place_097132,Les Olympiades,,43.685038,7.203309
 place_STOLY4,Les Olympiades,,44.226154,6.936849
-place_098292,Les Orangers,,43.718921,7.12351
+place_098292,Les Orangers,,43.718913,7.123379
 place_097133,Les OudaÏas,,43.679062,7.210573
 place_VNPLM,Les Palmiers  scolabus,,43.726607,7.112329
 place_097135,Les Palmiers / Bellet,,43.705074,7.225029
@@ -954,11 +961,11 @@ q:21763,Les terrasses,,44.188345,7.156874
 place_097156,Les Terrasses la Costière,,43.717589,7.228833
 place_097862,Les Tines,,43.706755,7.17145
 place_100304,Les Travails,,43.667822,7.138295
-q:4289,Les Travails,,43.667773,7.138412
+q:4289,Les Travails (CAGNES-SUR-MER),,43.6676865,7.1392215
 place_097157,Les Treuyes,,43.707046,7.224116
 place_095883,Les Tritons,,43.659491,7.168565
 place_098378,Les Trois Frères,,43.710199,7.326005
-place_STTLY,Les trois Lys,,44.226297,6.937142
+place_STTLY,Les trois Lys,,44.226106,6.938434
 place_096344,Les Vacquières,,43.732324,7.154971
 place_ROVAU,Les Vautes,,44.089976,7.038958
 place_096345,Les Vergers,,43.704822,7.148123
@@ -987,6 +994,7 @@ place_097178,Louis Braille,,43.718756,7.294132
 place_100011,Lycée Apollinaire,,43.71571,7.282921
 place_LYCEET,Lycée Massena,,43.70071,7.276761
 place_097183,Lycée Masséna,,43.69949,7.276562
+place_DRLYV0,Lycée René Goscinny,,43.764387,7.336201
 place_095888,Lycée Renoir,,43.670683,7.150635
 place_097184,Lycée Thierry Maulnier,,43.684482,7.198329
 place_LYMPI,Lympia,,43.697033,7.286619
@@ -1033,6 +1041,7 @@ place_097869,Mauberts,,43.688571,7.176685
 place_097211,Maurice Jaubert,,43.737102,7.30014
 place_097212,Max Barel,,43.699419,7.287347
 place_MEDHI,Médiathèque,,43.773772,7.192506
+place_VNMED,Médiathèque Vence,,43.719371,7.117424
 place_097213,Mencarelli,,43.697712,7.23726
 place_097214,Mendiguren,,43.707224,7.276783
 place_097995,Menuiserie,,44.067124,7.255782
@@ -1072,7 +1081,7 @@ place_097243,Moulin,,43.710796,7.227076
 place_097744,Moulin de Saint-Blaise,,43.82055,7.240619
 place_097244,Moyenne Corniche,,43.698527,7.295263
 place_097872,Moyenne Corniche des Pugets,,43.696582,7.177836
-place_097245,Mozart,,43.700374,7.262094
+place_MOZAR,Mozart,,43.700374,7.262094
 place_098840,Musée,,43.722864,7.112388
 place_097246,Musée Chagall,,43.708741,7.271082
 place_097247,Musée Chéret,,43.695106,7.248592
@@ -1142,9 +1151,9 @@ place_097289,Parc Orangini,,43.723526,7.271539
 place_097022,Parc Phoenix / Promenade,,43.669272,7.221655
 place_096282,Parc Rivièra,,43.733665,7.34893
 place_099917,Parking Saint Laurent d'Eze,,43.724937,7.380267
-place_VNPRKT,Parking Toreille,,43.722473,7.116703
+place_VNPRKT,Parking Toreille,,43.722315,7.11661
 place_097877,Paros,,43.68158,7.185304
-place_097771,Passable / Rothschild,,43.693944,7.328907
+place_SFPAS,Passable / Rothschild,,43.693944,7.328907
 place_097293,Passerelle du Paillon,,43.713084,7.282576
 place_097464,Passerelle du Paillon,,43.712583,7.284084
 place_097295,Passy,,43.699572,7.25377
@@ -1153,8 +1162,9 @@ q:5253,Pasteur,,43.663872,7.190816
 place_PASTOR,Pastorelli,,43.701204,7.270956
 place_DRPBA0,Patrimoine BAS,,43.75578,7.322272
 place_099785,Paul Marie,,43.672792,7.184027
+place_POINT,Paul Millet,,43.775831,7.337472
 place_095911,Pénétrante Cagnes,,43.67164,7.127265
-q:4284,Pénétrante Cagnes,,43.671624,7.12736
+q:4284,Pénétrante Cagnes (CAGNES-SUR-MER),,43.671624,7.12736
 place_097301,Pessicart / Roi Robert,,43.715442,7.246014
 place_PESIN9,Pessicart / Roi Robert,,43.715326,7.246004
 place_PESIN1,Pessicart Inférieur,,43.712848,7.24766
@@ -1167,6 +1177,8 @@ place_096939,Philippines,,43.733102,7.249984
 place_097306,Picardie,,43.708199,7.274963
 place_095913,Pichodou,,43.695825,7.151194
 place_097780,Pierre de Fresquet,,43.749279,7.170346
+place_098314,Pierre Droite,,43.714846,7.119145
+place_VNPRD5,Pierre Droite,,43.714801,7.119111
 place_PSEMA,Pierre Sémard,,43.716014,7.28979
 place_PSOLA,Pierre Sola,,43.706489,7.287315
 place_097309,Pietruschi,,43.739479,7.276919
@@ -1197,7 +1209,7 @@ place_096284,Plateau de la Justice,,43.731878,7.342323
 place_097320,Plateau de Rimiez,,43.74195,7.274102
 place_098391,Plateau Saint-Michel,,43.714954,7.32523
 place_097881,Plateaux Fleuris,,43.67522,7.178079
-q:5127,Plateaux Fleuris,,43.674946,7.17825
+q:5127,Plateaux Fleuris (SAINT-LAURENT-DU-VAR),,43.675083,7.1781645
 place_097321,Pléiade,,43.688616,7.235821
 place_COPLE3,Plesent,,43.766809,7.221927
 place_CRPPS,Pôle d'échanges Pierre Servella,,43.766466,7.20197
@@ -1216,7 +1228,7 @@ place_PONTA3,Pont de la Roma,,43.744715,7.314756
 place_POPAU,Pont de Paule,,44.120273,7.092052
 place_PPEIL,Pont de Peille,,43.768792,7.33182
 place_100428,Pont des Abattoirs,,43.719264,7.283393
-place_097883,Pont des Pugets,,43.682565,7.186085
+place_097883,Pont des Pugets,,43.682605,7.18611
 place_PCHFE3,Pont du Chemin de Fer,,43.762411,7.321496
 place_PCHFE8,Pont du Chemin de Fer,,43.76186,7.321191
 place_096457,Pont du Martinet,,43.981513,7.317075
@@ -1227,7 +1239,7 @@ q:23025,Pont Maïssa,,44.090156,7.251431
 place_097331,Pont Michel,,43.722601,7.289991
 place_VNPRL3,Pont Royal,,43.723806,7.107095
 place_100043,Pont Saint Jean,,43.701759,7.325976
-place_097773,Pont Saint-Jean / Grasseuil,,43.701181,7.326562
+place_SFPON,Pont Saint-Jean / Grasseuil,,43.701181,7.326562
 place_098393,Port de la Santé,,43.702618,7.311431
 place_097774,Port de Saint-Jean,,43.69005,7.333209
 place_PORLYM,Port Lympia / Arson,,43.698877,7.285669
@@ -1250,7 +1262,7 @@ place_097351,Provinces,,43.679058,7.217732
 place_PUCES,Puces de Nice,,43.697124,7.283512
 place_097352,Puget,,43.717465,7.262762
 place_101379,Puget / Borriglione,,43.717354,7.261316
-place_SLROD,Pugets / Rodin,,43.679458,7.188092
+place_SLROD,Pugets / Rodin,,43.679537,7.188086
 place_SULZE,Quai des Etats-Unis,,43.6952,7.271086
 place_LYAUTE,Quai Lyautey,,43.717348,7.281614
 place_097730,Quartier du Château,,43.744491,7.288063
@@ -1281,13 +1293,14 @@ place_097381,Rimiez Les Sources,,43.741797,7.277257
 place_097382,Rimiez Saint-George,,43.733188,7.276837
 place_097581,Rimplas,,44.054649,7.12091
 place_RIVIL,Rimplas Village,,44.064133,7.132677
-place_097383,Riquier,,43.705543,7.28994
+place_097383,Riquier,,43.705012,7.290145
 place_096612,Risso,,43.70421,7.28122
 place_097272,Risso / Palais des Expositions,,43.70753,7.283307
 place_097885,Rives D'Or,,43.677992,7.190855
 place_097388,Rivoli,,43.696586,7.259121
 place_097886,RN7 Les Mouettes,,43.660012,7.183286
 place_097888,RN7 Vauban,,43.660223,7.180377
+place_ROBINA,Robinasso,,43.773693,7.335182
 place_090817,Robini,,43.682783,7.198588
 place_099702,Rocade,,43.71965,7.112769
 place_097890,Rodin,,43.679396,7.186886
@@ -1295,7 +1308,7 @@ place_097391,Roland Garros,,43.707468,7.270157
 place_097392,Rond Point,,43.696481,7.233454
 place_097393,Rond Point / Cimiez,,43.710889,7.271185
 place_ISORP1,Rond Point Isola 2000,,44.18662,7.15804
-place_099783,Rond Point Ravet,,43.668326,7.183728
+place_099783,Rond Point Ravet,,43.667916,7.183232
 place_ROQUE,Roquebilière,,43.715016,7.289379
 place_RQCCM,Roquebilière Centre Commercial,,43.999598,7.311779
 place_097585,Roquebillière,,44.012548,7.308385
@@ -1313,6 +1326,7 @@ place_097397,Route d'Aspremont,,43.748982,7.247368
 place_098320,Route de Cagnes,,43.712944,7.129201
 place_099781,Route de la Baronne,,43.694586,7.183037
 place_098149,Route de Laghet,,43.74077,7.311103
+q:21712,Route de Revest (BONSON),,43.859224,7.180481
 place_097893,Route de Saint-Jeannet,,43.711748,7.170322
 place_SLSRL,Route de Saint-Laurent,,43.756228,7.176281
 place_FORES,Route Forestière,,43.703632,7.299184
@@ -1361,7 +1375,7 @@ place_096135,Saint Paul,,43.772444,7.194718
 place_099983,Saint Pierre,,43.657525,7.164344
 place_098012,Saint Sauveur sur Tinée,,44.083347,7.105324
 place_096136,Saint Sébastien,,43.801353,7.181851
-place_097402,Saint-Aignan,,43.694759,7.293459
+place_STAIG,Saint-Aignan,,43.694759,7.293459
 place_097403,Saint-Aignan / Pilatte,,43.692914,7.290495
 place_097404,Saint-Albert,,43.724807,7.29605
 place_097747,Saint-André,,43.817561,7.232991
@@ -1389,7 +1403,7 @@ place_100193,Saint-Joseph / Les Condamines,,43.810674,7.191115
 place_097417,Saint-Lambert,,43.70989,7.264537
 place_096285,Saint-Laurent-d'Eze / RN7,,43.731902,7.382052
 q:8166,Saint-Laurent-d'Eze / RN7,,43.732061,7.38193
-place_099779,Saint-Laurent-Ragadan,,43.666494,7.179682
+place_099779,Saint-Laurent-Ragadan,,43.666474,7.179676
 place_097418,Saint-Louis,,43.716751,7.249459
 place_LASMA,Saint-Marc,,43.684332,7.182646
 place_098071,Saint-Martin,,43.815793,7.26526
@@ -1415,7 +1429,7 @@ place_095926,Sainte-Anne,,43.669333,7.145268
 place_097430,Sainte-Anne,,43.726601,7.295418
 place_096499,Sainte-Claire,,43.836567,7.246823
 place_098327,Sainte-Colombe,,43.732011,7.128184
-place_098328,Sainte-Elisabeth,,43.714364,7.12617
+place_098328,Sainte-Elisabeth,,43.714349,7.1261
 place_097902,Sainte-Geneviève,,43.695577,7.17485
 place_STHELE,Sainte-Hélène,,43.68538,7.235375
 place_097432,Sainte-Hélène / Promenade,,43.684484,7.235425
@@ -1432,7 +1446,7 @@ place_097439,Santoline,,43.675313,7.201722
 place_SASSE,Sasserno,,43.702442,7.27105
 place_100429,Sauvaigo,,43.663627,7.184932
 place_097903,Sauvaigo Vespins,,43.66154,7.179426
-place_098399,Schifanoia,,43.705616,7.320318
+place_VMSCH,Schifanoia,,43.705616,7.320318
 place_097441,Scudéri,,43.728656,7.276632
 place_097442,Scudéri / Saint-Maur,,43.728977,7.274169
 place_SEGUR0,Ségurane,,43.697561,7.28263
@@ -1447,8 +1461,8 @@ place_098401,Soleil d'Or,,43.705157,7.305771
 place_095930,Solidarités,,43.665122,7.170841
 place_097448,Somora,,43.68117,7.22487
 place_095931,Sous-Barri,,43.665623,7.146674
-place_097905,Square Bénes,,43.670184,7.190456
-place_095932,Square Bourdet,,43.664866,7.151135
+place_097905,Square Bénes,,43.670429,7.190702
+place_095932,Square Bourdet,,43.664791,7.151229
 place_097449,Square Daudet,,43.707615,7.251989
 place_095933,Square du 8 mai,,43.65996,7.148559
 place_ VNSQM,Square Maliver,,43.723091,7.108188
@@ -1509,6 +1523,7 @@ place_RAURF,Urfé,,43.707116,7.269178
 place_097494,Usine / Canta Galet,,43.703474,7.22146
 place_UTEL,Utelle,,43.919015,7.244435
 place_097495,Val Azur,,43.687159,7.229608
+place_STVAU,Val d'Auron,,44.228248,6.93011
 place_098331,Val d'Azur,,43.7231,7.116079
 place_096288,Val des Costes,,43.731051,7.382623
 place_095938,Val en Sol,,43.662562,7.169441
@@ -1532,7 +1547,7 @@ place_NCVAG8,Vallon Ginestière,,43.701956,7.203334
 place_097505,Valrose,,43.715796,7.26529
 place_096839,Valrose Université,,43.715747,7.261825
 place_097504,Valrose Université,,43.715848,7.262688
-place_097507,Vauban,,43.708779,7.285926
+place_097507,Vauban,,43.708739,7.286257
 place_099488,Vauban / Université,,43.709951,7.28787
 place_VENAN,Venanson,,44.05364,7.252988
 place_098335,Venciannes,,43.718082,7.126804

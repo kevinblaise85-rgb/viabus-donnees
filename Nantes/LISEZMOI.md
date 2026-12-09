@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau Naolib (
 - **Source** : Naolib / Nantes Métropole, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/reseau-de-transports-collectifs-naolib
 - **Licence de la source** : Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
-- **Contenu** : 90 lignes de bus, 1029 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 90 lignes de bus, 1028 arrêts regroupés
 
 ## Licence de cette base
 

@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau Île-de-
 - **Source** : Île-de-France Mobilités, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/reseau-urbain-et-interurbain-dile-de-france-mobilites
 - **Licence de la source** : Licence Mobilités — https://wiki.lafabriquedesmobilites.fr/wiki/Licence_Mobilit%C3%A9s
-- **Extraction** : 2026-11-17
-- **Contenu** : 111 lignes de bus, 1537 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 110 lignes de bus, 1537 arrêts regroupés
 
 ## Licence de cette base
 

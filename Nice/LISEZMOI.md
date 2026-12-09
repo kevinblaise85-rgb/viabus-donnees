@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau Lignes d
 - **Source** : Lignes d'Azur / Métropole Nice Côte d'Azur, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/donnees-statiques-et-dynamiques-du-reseau-de-transport-lignes-dazur
 - **Licence de la source** : Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
-- **Contenu** : 103 lignes de bus, 1582 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 103 lignes de bus, 1597 arrêts regroupés
 
 ## Licence de cette base
 

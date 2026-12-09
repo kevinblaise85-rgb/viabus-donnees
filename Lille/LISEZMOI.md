@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau ilévia 
 - **Source** : ilévia / Métropole Européenne de Lille, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/ilevia-localisation-des-arrets-bus-metro-et-tram-gtfs
 - **Licence de la source** : Licence Ouverte 2.0 (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
-- **Contenu** : 154 lignes de bus, 1519 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 155 lignes de bus, 1522 arrêts regroupés
 
 ## Licence de cette base
 

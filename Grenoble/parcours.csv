@@ -1,29 +1,29 @@
 ligne,sens,destination,part,longueur_m,position,arret
-15,0,"Grenoble, Verdun – Préfecture",51,10386,1,CHE
-15,0,"Grenoble, Verdun – Préfecture",51,10386,2,VERN
-15,0,"Grenoble, Verdun – Préfecture",51,10386,3,DOLPR
-15,0,"Grenoble, Verdun – Préfecture",51,10386,4,DOM
-15,0,"Grenoble, Verdun – Préfecture",51,10386,5,DOMCO
-15,0,"Grenoble, Verdun – Préfecture",51,10386,6,DOMOR
-15,0,"Grenoble, Verdun – Préfecture",51,10386,7,MRT
-15,0,"Grenoble, Verdun – Préfecture",51,10386,8,MURIV
-15,0,"Grenoble, Verdun – Préfecture",51,10386,9,MUBRI
-15,0,"Grenoble, Verdun – Préfecture",51,10386,10,LBG
-15,0,"Grenoble, Verdun – Préfecture",51,10386,11,MURPR
-15,0,"Grenoble, Verdun – Préfecture",51,10386,12,JAB
-15,0,"Grenoble, Verdun – Préfecture",51,10386,13,GIECH
-15,0,"Grenoble, Verdun – Préfecture",51,10386,14,GIPIE
-15,0,"Grenoble, Verdun – Préfecture",51,10386,15,PRJR
-15,0,"Grenoble, Verdun – Préfecture",51,10386,16,EDE
-15,0,"Grenoble, Verdun – Préfecture",51,10386,17,GISON
-15,0,"Grenoble, Verdun – Préfecture",51,10386,18,PORGRE
-15,0,"Grenoble, Verdun – Préfecture",51,10386,19,ROM
-15,0,"Grenoble, Verdun – Préfecture",51,10386,20,BEL
-15,0,"Grenoble, Verdun – Préfecture",51,10386,21,NEB
-15,0,"Grenoble, Verdun – Préfecture",51,10386,22,MHPER
-15,0,"Grenoble, Verdun – Préfecture",51,10386,23,VAMY
-15,0,"Grenoble, Verdun – Préfecture",51,10386,24,BIR
-15,0,"Grenoble, Verdun – Préfecture",51,10386,25,VERD
+15,0,"Grenoble, Verdun – Préfecture",50,10386,1,CHE
+15,0,"Grenoble, Verdun – Préfecture",50,10386,2,VERN
+15,0,"Grenoble, Verdun – Préfecture",50,10386,3,DOLPR
+15,0,"Grenoble, Verdun – Préfecture",50,10386,4,DOM
+15,0,"Grenoble, Verdun – Préfecture",50,10386,5,DOMCO
+15,0,"Grenoble, Verdun – Préfecture",50,10386,6,DOMOR
+15,0,"Grenoble, Verdun – Préfecture",50,10386,7,MRT
+15,0,"Grenoble, Verdun – Préfecture",50,10386,8,MURIV
+15,0,"Grenoble, Verdun – Préfecture",50,10386,9,MUBRI
+15,0,"Grenoble, Verdun – Préfecture",50,10386,10,LBG
+15,0,"Grenoble, Verdun – Préfecture",50,10386,11,MURPR
+15,0,"Grenoble, Verdun – Préfecture",50,10386,12,JAB
+15,0,"Grenoble, Verdun – Préfecture",50,10386,13,GIECH
+15,0,"Grenoble, Verdun – Préfecture",50,10386,14,GIPIE
+15,0,"Grenoble, Verdun – Préfecture",50,10386,15,PRJR
+15,0,"Grenoble, Verdun – Préfecture",50,10386,16,EDE
+15,0,"Grenoble, Verdun – Préfecture",50,10386,17,GISON
+15,0,"Grenoble, Verdun – Préfecture",50,10386,18,PORGRE
+15,0,"Grenoble, Verdun – Préfecture",50,10386,19,ROM
+15,0,"Grenoble, Verdun – Préfecture",50,10386,20,BEL
+15,0,"Grenoble, Verdun – Préfecture",50,10386,21,NEB
+15,0,"Grenoble, Verdun – Préfecture",50,10386,22,MHPER
+15,0,"Grenoble, Verdun – Préfecture",50,10386,23,VAMY
+15,0,"Grenoble, Verdun – Préfecture",50,10386,24,BIR
+15,0,"Grenoble, Verdun – Préfecture",50,10386,25,VERD
 15,1,"Domène, Chenevières",51,10386,1,VERD
 15,1,"Domène, Chenevières",51,10386,2,BIR
 15,1,"Domène, Chenevières",51,10386,3,VAMY
@@ -271,55 +271,55 @@ ligne,sens,destination,part,longueur_m,position,arret
 19,1,"Seyssins, Garlettes",100,9946,26,PRNO
 19,1,"Seyssins, Garlettes",100,9946,27,GAL8
 19,1,"Seyssins, Garlettes",100,9946,28,CIG
-20,0,"Veurey-Voroize, La Rive",62,12070,1,SEH
-20,0,"Veurey-Voroize, La Rive",62,12070,2,ABE3
-20,0,"Veurey-Voroize, La Rive",62,12070,3,FOKMX
-20,0,"Veurey-Voroize, La Rive",62,12070,4,JPV
-20,0,"Veurey-Voroize, La Rive",62,12070,5,FOANC
-20,0,"Veurey-Voroize, La Rive",62,12070,6,LP
-20,0,"Veurey-Voroize, La Rive",62,12070,7,SAPIE
-20,0,"Veurey-Voroize, La Rive",62,12070,8,PREF
-20,0,"Veurey-Voroize, La Rive",62,12070,9,SATRE
-20,0,"Veurey-Voroize, La Rive",62,12070,10,PLB
-20,0,"Veurey-Voroize, La Rive",62,12070,11,CHS
-20,0,"Veurey-Voroize, La Rive",62,12070,12,SAROL
-20,0,"Veurey-Voroize, La Rive",62,12070,13,ENG
-20,0,"Veurey-Voroize, La Rive",62,12070,14,PRA
-20,0,"Veurey-Voroize, La Rive",62,12070,15,PRAR
-20,0,"Veurey-Voroize, La Rive",62,12070,16,NOCHA
-20,0,"Veurey-Voroize, La Rive",62,12070,17,STJ
-20,0,"Veurey-Voroize, La Rive",62,12070,18,NOY
-20,0,"Veurey-Voroize, La Rive",62,12070,19,RUI
-20,0,"Veurey-Voroize, La Rive",62,12070,20,VVCUC
-20,0,"Veurey-Voroize, La Rive",62,12070,21,ILES
-20,0,"Veurey-Voroize, La Rive",62,12070,22,PERS
-20,0,"Veurey-Voroize, La Rive",62,12070,23,LEH
-20,0,"Veurey-Voroize, La Rive",62,12070,24,VRI
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,1,VRI
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,2,LEH
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,3,PERS
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,4,ILES
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,5,VVCUC
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,6,RUI
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,7,NOY
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,8,STJ
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,9,NOCHA
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,10,PRAR
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,11,PRA
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,12,ENG
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,13,SAROL
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,14,CHS
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,15,PLB
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,16,SATRE
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,17,PREF
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,18,SAPIE
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,19,LP
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,20,FOANC
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,21,JPV
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,22,FOKMX
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,23,ABE3
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,24,SPILE
-20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",61,12369,25,SEH
+20,0,"Veurey-Voroize, La Rive",61,12070,1,SEH
+20,0,"Veurey-Voroize, La Rive",61,12070,2,ABE3
+20,0,"Veurey-Voroize, La Rive",61,12070,3,FOKMX
+20,0,"Veurey-Voroize, La Rive",61,12070,4,JPV
+20,0,"Veurey-Voroize, La Rive",61,12070,5,FOANC
+20,0,"Veurey-Voroize, La Rive",61,12070,6,LP
+20,0,"Veurey-Voroize, La Rive",61,12070,7,SAPIE
+20,0,"Veurey-Voroize, La Rive",61,12070,8,PREF
+20,0,"Veurey-Voroize, La Rive",61,12070,9,SATRE
+20,0,"Veurey-Voroize, La Rive",61,12070,10,PLB
+20,0,"Veurey-Voroize, La Rive",61,12070,11,CHS
+20,0,"Veurey-Voroize, La Rive",61,12070,12,SAROL
+20,0,"Veurey-Voroize, La Rive",61,12070,13,ENG
+20,0,"Veurey-Voroize, La Rive",61,12070,14,PRA
+20,0,"Veurey-Voroize, La Rive",61,12070,15,PRAR
+20,0,"Veurey-Voroize, La Rive",61,12070,16,NOCHA
+20,0,"Veurey-Voroize, La Rive",61,12070,17,STJ
+20,0,"Veurey-Voroize, La Rive",61,12070,18,NOY
+20,0,"Veurey-Voroize, La Rive",61,12070,19,RUI
+20,0,"Veurey-Voroize, La Rive",61,12070,20,VVCUC
+20,0,"Veurey-Voroize, La Rive",61,12070,21,ILES
+20,0,"Veurey-Voroize, La Rive",61,12070,22,PERS
+20,0,"Veurey-Voroize, La Rive",61,12070,23,LEH
+20,0,"Veurey-Voroize, La Rive",61,12070,24,VRI
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,1,VRI
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,2,LEH
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,3,PERS
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,4,ILES
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,5,VVCUC
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,6,RUI
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,7,NOY
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,8,STJ
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,9,NOCHA
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,10,PRAR
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,11,PRA
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,12,ENG
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,13,SAROL
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,14,CHS
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,15,PLB
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,16,SATRE
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,17,PREF
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,18,SAPIE
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,19,LP
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,20,FOANC
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,21,JPV
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,22,FOKMX
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,23,ABE3
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,24,SPILE
+20,1,"Seyssinet-Pariset, Seyssinet-Pariset Hôtel de Ville",60,12369,25,SEH
 21,0,"Seyssins, Le Prisme",100,7509,1,CPR
 21,0,"Seyssins, Le Prisme",100,7509,2,POMP
 21,0,"Seyssins, Le Prisme",100,7509,3,CLCHZ
@@ -484,73 +484,73 @@ ligne,sens,destination,part,longueur_m,position,arret
 24,1,"Grenoble, Verdun – Préfecture",100,5183,13,VAMY
 24,1,"Grenoble, Verdun – Préfecture",100,5183,14,BIR
 24,1,"Grenoble, Verdun – Préfecture",100,5183,15,VERD
-25,0,"Grenoble, Colonel Dumont",60,19948,1,GUA
-25,0,"Grenoble, Colonel Dumont",60,19948,2,PTG
-25,0,"Grenoble, Colonel Dumont",60,19948,3,VIFUN
-25,0,"Grenoble, Colonel Dumont",60,19948,4,RIF
-25,0,"Grenoble, Colonel Dumont",60,19948,5,VIFGR
-25,0,"Grenoble, Colonel Dumont",60,19948,6,VIFCH
-25,0,"Grenoble, Colonel Dumont",60,19948,7,VIFCI
-25,0,"Grenoble, Colonel Dumont",60,19948,8,LVA
-25,0,"Grenoble, Colonel Dumont",60,19948,9,VIFMA
-25,0,"Grenoble, Colonel Dumont",60,19948,10,VIFG
-25,0,"Grenoble, Colonel Dumont",60,19948,11,VIF
-25,0,"Grenoble, Colonel Dumont",60,19948,12,VIFUR
-25,0,"Grenoble, Colonel Dumont",60,19948,13,VIFGA
-25,0,"Grenoble, Colonel Dumont",60,19948,14,PEL
-25,0,"Grenoble, Colonel Dumont",60,19948,15,VAR
-25,0,"Grenoble, Colonel Dumont",60,19948,16,VALOR
-25,0,"Grenoble, Colonel Dumont",60,19948,17,RDPT
-25,0,"Grenoble, Colonel Dumont",60,19948,18,SANG
-25,0,"Grenoble, Colonel Dumont",60,19948,19,VAROC
-25,0,"Grenoble, Colonel Dumont",60,19948,20,VAPDO
-25,0,"Grenoble, Colonel Dumont",60,19948,21,CLCAR
-25,0,"Grenoble, Colonel Dumont",60,19948,22,CPR
-25,0,"Grenoble, Colonel Dumont",60,19948,23,PCM
-25,0,"Grenoble, Colonel Dumont",60,19948,24,ILE
-25,0,"Grenoble, Colonel Dumont",60,19948,25,ETOILE
-25,0,"Grenoble, Colonel Dumont",60,19948,26,BAY
-25,0,"Grenoble, Colonel Dumont",60,19948,27,QUIN
-25,0,"Grenoble, Colonel Dumont",60,19948,28,RON
-25,0,"Grenoble, Colonel Dumont",60,19948,29,LESD
-25,0,"Grenoble, Colonel Dumont",60,19948,30,LMG
-25,0,"Grenoble, Colonel Dumont",60,19948,31,AAF
-25,0,"Grenoble, Colonel Dumont",60,19948,32,VLI
-25,0,"Grenoble, Colonel Dumont",60,19948,33,FOF
-25,0,"Grenoble, Colonel Dumont",60,19948,34,CAB
-25,1,"Le Gua, Les Saillants",56,19817,1,CAB
-25,1,"Le Gua, Les Saillants",56,19817,2,VLI
-25,1,"Le Gua, Les Saillants",56,19817,3,AAF
-25,1,"Le Gua, Les Saillants",56,19817,4,LMG
-25,1,"Le Gua, Les Saillants",56,19817,5,LESD
-25,1,"Le Gua, Les Saillants",56,19817,6,RON
-25,1,"Le Gua, Les Saillants",56,19817,7,QUIN
-25,1,"Le Gua, Les Saillants",56,19817,8,BAY
-25,1,"Le Gua, Les Saillants",56,19817,9,ETOILE
-25,1,"Le Gua, Les Saillants",56,19817,10,ILE
-25,1,"Le Gua, Les Saillants",56,19817,11,PCM
-25,1,"Le Gua, Les Saillants",56,19817,12,CPR
-25,1,"Le Gua, Les Saillants",56,19817,13,CLCAR
-25,1,"Le Gua, Les Saillants",56,19817,14,VAPDO
-25,1,"Le Gua, Les Saillants",56,19817,15,VAROC
-25,1,"Le Gua, Les Saillants",56,19817,16,SANG
-25,1,"Le Gua, Les Saillants",56,19817,17,RDPT
-25,1,"Le Gua, Les Saillants",56,19817,18,VALOR
-25,1,"Le Gua, Les Saillants",56,19817,19,VAR
-25,1,"Le Gua, Les Saillants",56,19817,20,PEL
-25,1,"Le Gua, Les Saillants",56,19817,21,VIFGA2
-25,1,"Le Gua, Les Saillants",56,19817,22,VIFUR
-25,1,"Le Gua, Les Saillants",56,19817,23,VIF
-25,1,"Le Gua, Les Saillants",56,19817,24,VIFG
-25,1,"Le Gua, Les Saillants",56,19817,25,VIFMA
-25,1,"Le Gua, Les Saillants",56,19817,26,LVA
-25,1,"Le Gua, Les Saillants",56,19817,27,VIFCI
-25,1,"Le Gua, Les Saillants",56,19817,28,VIFCH
-25,1,"Le Gua, Les Saillants",56,19817,29,VIFGR
-25,1,"Le Gua, Les Saillants",56,19817,30,RIF
-25,1,"Le Gua, Les Saillants",56,19817,31,VIFUN
-25,1,"Le Gua, Les Saillants",56,19817,32,PTG
-25,1,"Le Gua, Les Saillants",56,19817,33,GUA
+25,0,"Grenoble, Colonel Dumont",59,19950,1,GUA
+25,0,"Grenoble, Colonel Dumont",59,19950,2,PTG
+25,0,"Grenoble, Colonel Dumont",59,19950,3,VIFUN
+25,0,"Grenoble, Colonel Dumont",59,19950,4,RIF
+25,0,"Grenoble, Colonel Dumont",59,19950,5,VIFGR
+25,0,"Grenoble, Colonel Dumont",59,19950,6,VIFCH
+25,0,"Grenoble, Colonel Dumont",59,19950,7,VIFCI
+25,0,"Grenoble, Colonel Dumont",59,19950,8,LVA
+25,0,"Grenoble, Colonel Dumont",59,19950,9,VIFMA
+25,0,"Grenoble, Colonel Dumont",59,19950,10,VIFG
+25,0,"Grenoble, Colonel Dumont",59,19950,11,VIF
+25,0,"Grenoble, Colonel Dumont",59,19950,12,VIFUR
+25,0,"Grenoble, Colonel Dumont",59,19950,13,VIFGA
+25,0,"Grenoble, Colonel Dumont",59,19950,14,PEL
+25,0,"Grenoble, Colonel Dumont",59,19950,15,VAR
+25,0,"Grenoble, Colonel Dumont",59,19950,16,VALOR
+25,0,"Grenoble, Colonel Dumont",59,19950,17,RDPT
+25,0,"Grenoble, Colonel Dumont",59,19950,18,SANG
+25,0,"Grenoble, Colonel Dumont",59,19950,19,VAROC
+25,0,"Grenoble, Colonel Dumont",59,19950,20,VAPDO
+25,0,"Grenoble, Colonel Dumont",59,19950,21,CLCAR
+25,0,"Grenoble, Colonel Dumont",59,19950,22,CPR
+25,0,"Grenoble, Colonel Dumont",59,19950,23,PCM
+25,0,"Grenoble, Colonel Dumont",59,19950,24,ILE
+25,0,"Grenoble, Colonel Dumont",59,19950,25,ETOILE
+25,0,"Grenoble, Colonel Dumont",59,19950,26,BAY
+25,0,"Grenoble, Colonel Dumont",59,19950,27,QUIN
+25,0,"Grenoble, Colonel Dumont",59,19950,28,RON
+25,0,"Grenoble, Colonel Dumont",59,19950,29,LESD
+25,0,"Grenoble, Colonel Dumont",59,19950,30,LMG
+25,0,"Grenoble, Colonel Dumont",59,19950,31,AAF
+25,0,"Grenoble, Colonel Dumont",59,19950,32,VLI
+25,0,"Grenoble, Colonel Dumont",59,19950,33,FOF
+25,0,"Grenoble, Colonel Dumont",59,19950,34,CAB
+25,1,"Le Gua, Les Saillants",55,19812,1,CAB
+25,1,"Le Gua, Les Saillants",55,19812,2,VLI
+25,1,"Le Gua, Les Saillants",55,19812,3,AAF
+25,1,"Le Gua, Les Saillants",55,19812,4,LMG
+25,1,"Le Gua, Les Saillants",55,19812,5,LESD
+25,1,"Le Gua, Les Saillants",55,19812,6,RON
+25,1,"Le Gua, Les Saillants",55,19812,7,QUIN
+25,1,"Le Gua, Les Saillants",55,19812,8,BAY
+25,1,"Le Gua, Les Saillants",55,19812,9,ETOILE
+25,1,"Le Gua, Les Saillants",55,19812,10,ILE
+25,1,"Le Gua, Les Saillants",55,19812,11,PCM
+25,1,"Le Gua, Les Saillants",55,19812,12,CPR
+25,1,"Le Gua, Les Saillants",55,19812,13,CLCAR
+25,1,"Le Gua, Les Saillants",55,19812,14,VAPDO
+25,1,"Le Gua, Les Saillants",55,19812,15,VAROC
+25,1,"Le Gua, Les Saillants",55,19812,16,SANG
+25,1,"Le Gua, Les Saillants",55,19812,17,RDPT
+25,1,"Le Gua, Les Saillants",55,19812,18,VALOR
+25,1,"Le Gua, Les Saillants",55,19812,19,VAR
+25,1,"Le Gua, Les Saillants",55,19812,20,PEL
+25,1,"Le Gua, Les Saillants",55,19812,21,VIFGA
+25,1,"Le Gua, Les Saillants",55,19812,22,VIFUR
+25,1,"Le Gua, Les Saillants",55,19812,23,VIF
+25,1,"Le Gua, Les Saillants",55,19812,24,VIFG
+25,1,"Le Gua, Les Saillants",55,19812,25,VIFMA
+25,1,"Le Gua, Les Saillants",55,19812,26,LVA
+25,1,"Le Gua, Les Saillants",55,19812,27,VIFCI
+25,1,"Le Gua, Les Saillants",55,19812,28,VIFCH
+25,1,"Le Gua, Les Saillants",55,19812,29,VIFGR
+25,1,"Le Gua, Les Saillants",55,19812,30,RIF
+25,1,"Le Gua, Les Saillants",55,19812,31,VIFUN
+25,1,"Le Gua, Les Saillants",55,19812,32,PTG
+25,1,"Le Gua, Les Saillants",55,19812,33,GUA
 41,0,"La Tronche, Grand Sablon",100,5020,1,LGA
 41,0,"La Tronche, Grand Sablon",100,5020,2,SAPRO
 41,0,"La Tronche, Grand Sablon",100,5020,3,PRO
@@ -630,15 +630,15 @@ ligne,sens,destination,part,longueur_m,position,arret
 42,1,"Montbonnot-Saint-Martin, Pré de l'Eau",77,8200,20,13300
 42,1,"Montbonnot-Saint-Martin, Pré de l'Eau",77,8200,21,MP
 42,1,"Montbonnot-Saint-Martin, Pré de l'Eau",77,8200,22,EAU
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,1,GUA
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,2,GUM
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,3,ROS
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,4,SBG
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,5,LAP
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,6,CST
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,7,MIBAY
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,8,MIV
-44,0,"Miribel-Lanchâtre, Le Vernay",52,7050,9,VEY
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,1,GUA
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,2,GUM
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,3,ROS
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,4,SBG
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,5,LAP
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,6,CST
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,7,MIBAY
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,8,MIV
+44,0,"Miribel-Lanchâtre, Le Vernay",53,7050,9,VEY
 44,1,"Le Gua, Les Saillants",57,7050,1,VEY
 44,1,"Le Gua, Les Saillants",57,7050,2,MIV
 44,1,"Le Gua, Les Saillants",57,7050,3,MIBAY
@@ -670,50 +670,50 @@ ligne,sens,destination,part,longueur_m,position,arret
 45,0,"Vif, La Valonne",82,7996,20,VIFG
 45,0,"Vif, La Valonne",82,7996,21,VIFMA
 45,0,"Vif, La Valonne",82,7996,22,LVA
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,1,LVA
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,2,VIFMA
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,3,VIFG
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,4,VIFZAS
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,5,ALG
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,6,MAGA
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,7,PBR
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,8,VIFJAC
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,9,LPLA
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,10,RYE
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,11,VIFSAC
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,12,REF
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,13,VAGCH
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,14,VAMAL
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,15,FON
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,16,VAROZ
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,17,VABAL
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,18,VABER
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,19,VANDL
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,20,STEND
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,21,VALOR
-45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",82,7996,22,RDPT
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,1,SPV
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,2,PVLAC
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,3,PVLAG
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,4,PVLAB
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,5,PVLEP
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,6,MEI
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,7,CHAM
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,8,VAPOM
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,9,VAPLA
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,10,VALOR
-46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",55,4654,11,RDPT
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,1,RDPT
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,2,VALOR
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,3,VAPLA
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,4,VAPOM
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,5,CHAM
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,6,MEI
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,7,PVLEP
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,8,PVLAB
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,9,PVLAG
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,10,PVLAC
-46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",55,4654,11,SPV
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,1,LVA
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,2,VIFMA
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,3,VIFG
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,4,VIFZAS
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,5,ALG
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,6,MAGA
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,7,PBR
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,8,VIFJAC
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,9,LPLA
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,10,RYE
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,11,VIFSAC
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,12,REF
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,13,VAGCH
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,14,VAMAL
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,15,FON
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,16,VAROZ
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,17,VABAL
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,18,VABER
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,19,VANDL
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,20,STEND
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,21,VALOR
+45,1,"Varces-Allières-et-Risset, Rond-Point de l'Europe",81,7996,22,RDPT
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,1,SPV
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,2,PVLAC
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,3,PVLAG
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,4,PVLAB
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,5,PVLEP
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,6,MEI
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,7,CHAM
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,8,VAPOM
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,9,VAPLA
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,10,VALOR
+46,0,"Varces-Allières-et-Risset, Rond-Point de l'Europe",54,4654,11,RDPT
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,1,RDPT
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,2,VALOR
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,3,VAPLA
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,4,VAPOM
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,5,CHAM
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,6,MEI
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,7,PVLEP
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,8,PVLAB
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,9,PVLAG
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,10,PVLAC
+46,1,"Saint-Paul-de-Varces, Saint-Paul-de-Varces Place",54,4654,11,SPV
 47,0,"Varces-Allières-et-Risset, Risset",89,5555,1,VAAL
 47,0,"Varces-Allières-et-Risset, Risset",89,5555,2,CLLAC
 47,0,"Varces-Allières-et-Risset, Risset",89,5555,3,CLVUE
@@ -789,67 +789,67 @@ ligne,sens,destination,part,longueur_m,position,arret
 49,0,"Seyssins, Le Prisme",59,3074,7,SEAGN
 49,0,"Seyssins, Le Prisme",59,3074,8,SEPRC
 49,0,"Seyssins, Le Prisme",59,3074,9,PRI
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,1,PRI
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,2,SEPRC
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,3,SEAGN
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,4,SEBEA
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,5,PLV
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,6,SEPRI
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,7,SEPRL
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,8,LALUNE
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,9,LESCOT
-49,1,"Seyssins, Clinique du Dauphiné",53,3154,10,LECEL
-50,0,"Sassenage, Les Côtes",64,4404,1,LP
-50,0,"Sassenage, Les Côtes",64,4404,2,SAPIE
-50,0,"Sassenage, Les Côtes",64,4404,3,PREF
-50,0,"Sassenage, Les Côtes",64,4404,4,SATRE
-50,0,"Sassenage, Les Côtes",64,4404,5,PLB
-50,0,"Sassenage, Les Côtes",64,4404,6,CHS
-50,0,"Sassenage, Les Côtes",64,4404,7,BFO
-50,0,"Sassenage, Les Côtes",64,4404,8,SACHE
-50,0,"Sassenage, Les Côtes",64,4404,9,PARC
-50,0,"Sassenage, Les Côtes",64,4404,10,SALRD
-50,0,"Sassenage, Les Côtes",64,4404,11,SAMOL
-50,0,"Sassenage, Les Côtes",64,4404,12,SACBE
-50,0,"Sassenage, Les Côtes",64,4404,13,SAVDJ
-50,0,"Sassenage, Les Côtes",64,4404,14,SABEA
-50,0,"Sassenage, Les Côtes",64,4404,15,COTE
-50,1,"Fontaine, La Poya",74,4404,1,COTE
-50,1,"Fontaine, La Poya",74,4404,2,SABEA
-50,1,"Fontaine, La Poya",74,4404,3,SAVDJ
-50,1,"Fontaine, La Poya",74,4404,4,SACBE
-50,1,"Fontaine, La Poya",74,4404,5,SAMOL
-50,1,"Fontaine, La Poya",74,4404,6,SALRD
-50,1,"Fontaine, La Poya",74,4404,7,PARC
-50,1,"Fontaine, La Poya",74,4404,8,SACHE
-50,1,"Fontaine, La Poya",74,4404,9,BFO
-50,1,"Fontaine, La Poya",74,4404,10,CHS
-50,1,"Fontaine, La Poya",74,4404,11,PLB
-50,1,"Fontaine, La Poya",74,4404,12,SATRE
-50,1,"Fontaine, La Poya",74,4404,13,PREF
-50,1,"Fontaine, La Poya",74,4404,14,SAPIE
-50,1,"Fontaine, La Poya",74,4404,15,LP
-51,0,"Veurey-Voroize, Châtelard",69,9607,1,EGR
-51,0,"Veurey-Voroize, Châtelard",69,9607,2,BON
-51,0,"Veurey-Voroize, Châtelard",69,9607,3,KAR
-51,0,"Veurey-Voroize, Châtelard",69,9607,4,ZI
-51,0,"Veurey-Voroize, Châtelard",69,9607,5,PRAR
-51,0,"Veurey-Voroize, Châtelard",69,9607,6,NOCHA
-51,0,"Veurey-Voroize, Châtelard",69,9607,7,STJ
-51,0,"Veurey-Voroize, Châtelard",69,9607,8,NOY
-51,0,"Veurey-Voroize, Châtelard",69,9607,9,RUI
-51,0,"Veurey-Voroize, Châtelard",69,9607,10,VVCUC
-51,0,"Veurey-Voroize, Châtelard",69,9607,11,ILES
-51,0,"Veurey-Voroize, Châtelard",69,9607,12,PERS
-51,0,"Veurey-Voroize, Châtelard",69,9607,13,LEH
-51,0,"Veurey-Voroize, Châtelard",69,9607,14,VRI
-51,0,"Veurey-Voroize, Châtelard",69,9607,15,EGL
-51,0,"Veurey-Voroize, Châtelard",69,9607,16,VM
-51,0,"Veurey-Voroize, Châtelard",69,9607,17,VVBER
-51,0,"Veurey-Voroize, Châtelard",69,9607,18,PCH
-51,0,"Veurey-Voroize, Châtelard",69,9607,19,LMA
-51,0,"Veurey-Voroize, Châtelard",69,9607,20,VVCPC
-51,0,"Veurey-Voroize, Châtelard",69,9607,21,CTL
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,1,PRI
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,2,SEPRC
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,3,SEAGN
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,4,SEBEA
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,5,PLV
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,6,SEPRI
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,7,SEPRL
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,8,LALUNE
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,9,LESCOT
+49,1,"Seyssins, Clinique du Dauphiné",54,3154,10,LECEL
+50,0,"Sassenage, Les Côtes",63,4404,1,LP
+50,0,"Sassenage, Les Côtes",63,4404,2,SAPIE
+50,0,"Sassenage, Les Côtes",63,4404,3,PREF
+50,0,"Sassenage, Les Côtes",63,4404,4,SATRE
+50,0,"Sassenage, Les Côtes",63,4404,5,PLB
+50,0,"Sassenage, Les Côtes",63,4404,6,CHS
+50,0,"Sassenage, Les Côtes",63,4404,7,BFO
+50,0,"Sassenage, Les Côtes",63,4404,8,SACHE
+50,0,"Sassenage, Les Côtes",63,4404,9,PARC
+50,0,"Sassenage, Les Côtes",63,4404,10,SALRD
+50,0,"Sassenage, Les Côtes",63,4404,11,SAMOL
+50,0,"Sassenage, Les Côtes",63,4404,12,SACBE
+50,0,"Sassenage, Les Côtes",63,4404,13,SAVDJ
+50,0,"Sassenage, Les Côtes",63,4404,14,SABEA
+50,0,"Sassenage, Les Côtes",63,4404,15,COTE
+50,1,"Fontaine, La Poya",73,4404,1,COTE
+50,1,"Fontaine, La Poya",73,4404,2,SABEA
+50,1,"Fontaine, La Poya",73,4404,3,SAVDJ
+50,1,"Fontaine, La Poya",73,4404,4,SACBE
+50,1,"Fontaine, La Poya",73,4404,5,SAMOL
+50,1,"Fontaine, La Poya",73,4404,6,SALRD
+50,1,"Fontaine, La Poya",73,4404,7,PARC
+50,1,"Fontaine, La Poya",73,4404,8,SACHE
+50,1,"Fontaine, La Poya",73,4404,9,BFO
+50,1,"Fontaine, La Poya",73,4404,10,CHS
+50,1,"Fontaine, La Poya",73,4404,11,PLB
+50,1,"Fontaine, La Poya",73,4404,12,SATRE
+50,1,"Fontaine, La Poya",73,4404,13,PREF
+50,1,"Fontaine, La Poya",73,4404,14,SAPIE
+50,1,"Fontaine, La Poya",73,4404,15,LP
+51,0,"Veurey-Voroize, Châtelard",68,9607,1,EGR
+51,0,"Veurey-Voroize, Châtelard",68,9607,2,BON
+51,0,"Veurey-Voroize, Châtelard",68,9607,3,KAR
+51,0,"Veurey-Voroize, Châtelard",68,9607,4,ZI
+51,0,"Veurey-Voroize, Châtelard",68,9607,5,PRAR
+51,0,"Veurey-Voroize, Châtelard",68,9607,6,NOCHA
+51,0,"Veurey-Voroize, Châtelard",68,9607,7,STJ
+51,0,"Veurey-Voroize, Châtelard",68,9607,8,NOY
+51,0,"Veurey-Voroize, Châtelard",68,9607,9,RUI
+51,0,"Veurey-Voroize, Châtelard",68,9607,10,VVCUC
+51,0,"Veurey-Voroize, Châtelard",68,9607,11,ILES
+51,0,"Veurey-Voroize, Châtelard",68,9607,12,PERS
+51,0,"Veurey-Voroize, Châtelard",68,9607,13,LEH
+51,0,"Veurey-Voroize, Châtelard",68,9607,14,VRI
+51,0,"Veurey-Voroize, Châtelard",68,9607,15,EGL
+51,0,"Veurey-Voroize, Châtelard",68,9607,16,VM
+51,0,"Veurey-Voroize, Châtelard",68,9607,17,VVBER
+51,0,"Veurey-Voroize, Châtelard",68,9607,18,PCH
+51,0,"Veurey-Voroize, Châtelard",68,9607,19,LMA
+51,0,"Veurey-Voroize, Châtelard",68,9607,20,VVCPC
+51,0,"Veurey-Voroize, Châtelard",68,9607,21,CTL
 51,1,"Saint-Égrève, Saint-Égrève Gare",62,9607,1,CTL
 51,1,"Saint-Égrève, Saint-Égrève Gare",62,9607,2,VVCPC
 51,1,"Saint-Égrève, Saint-Égrève Gare",62,9607,3,LMA
@@ -909,39 +909,39 @@ ligne,sens,destination,part,longueur_m,position,arret
 54,1,"Grenoble, Oxford",54,11085,17,CHAD
 54,1,"Grenoble, Oxford",54,11085,18,MART
 54,1,"Grenoble, Oxford",54,11085,19,OXF
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,1,CCL
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,2,SRI
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,3,SMGAT
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,4,SMBUI
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,5,SLR
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,6,SMBAN
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,7,SMNAR
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,8,SHR
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,9,SMCAN
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,10,SMCGG
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,11,SOU
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,12,SMCSM
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,13,AOU
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,14,SMVRE
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,15,SMVKIL
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,16,PIQ
-55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",51,7385,17,CCH
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,1,PIQ
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,2,SMVKIL
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,3,SMVRE
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,4,AOU
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,5,SMCSM
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,6,SOU
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,7,SMCGG
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,8,SMCAN
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,9,SHR
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,10,SMNAR
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,11,SMBAN
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,12,SLR
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,13,SMBUI
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,14,SMGAT
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,15,SRI
-55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",70,5737,16,CCL
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,1,CCL
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,2,SRI
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,3,SMGAT
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,4,SMBUI
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,5,SLR
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,6,SMBAN
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,7,SMNAR
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,8,SHR
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,9,SMCAN
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,10,SMCGG
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,11,SOU
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,12,SMCSM
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,13,AOU
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,14,SMVRE
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,15,SMVKIL
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,16,PIQ
+55,0,"Saint-Martin-le-Vinoux, Collège Chartreuse",52,7385,17,CCH
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,1,PIQ
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,2,SMVKIL
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,3,SMVRE
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,4,AOU
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,5,SMCSM
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,6,SOU
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,7,SMCGG
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,8,SMCAN
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,9,SHR
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,10,SMNAR
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,11,SMBAN
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,12,SLR
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,13,SMBUI
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,14,SMGAT
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,15,SRI
+55,1,"Saint-Martin-le-Vinoux, Col de Clémencières",69,5737,16,CCL
 56,0,"Quaix-en-Chartreuse, La Cime de Mont-Quaix",55,8036,1,CMV
 56,0,"Quaix-en-Chartreuse, La Cime de Mont-Quaix",55,8036,2,SMVRE
 56,0,"Quaix-en-Chartreuse, La Cime de Mont-Quaix",55,8036,3,AOU
@@ -984,55 +984,55 @@ ligne,sens,destination,part,longueur_m,position,arret
 56,1,"Grenoble, Casamaures – Village",49,8036,19,AOU
 56,1,"Grenoble, Casamaures – Village",49,8036,20,SMVRE
 56,1,"Grenoble, Casamaures – Village",49,8036,21,CMV
-59,0,"Gières, Gières Gare – Chamandier",44,13741,1,HAUT
-59,0,"Gières, Gières Gare – Chamandier",44,13741,2,LLN
-59,0,"Gières, Gières Gare – Chamandier",44,13741,3,LPE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,4,CRE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,5,PINET
-59,0,"Gières, Gières Gare – Chamandier",44,13741,6,SMUVAL
-59,0,"Gières, Gières Gare – Chamandier",44,13741,7,SMUOIE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,8,CROI
-59,0,"Gières, Gières Gare – Chamandier",44,13741,9,ROCH
-59,0,"Gières, Gières Gare – Chamandier",44,13741,10,GNA
-59,0,"Gières, Gières Gare – Chamandier",44,13741,11,CORP
-59,0,"Gières, Gières Gare – Chamandier",44,13741,12,PERE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,13,SMUCHE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,14,LROSCO
-59,0,"Gières, Gières Gare – Chamandier",44,13741,15,SMUFAU
-59,0,"Gières, Gières Gare – Chamandier",44,13741,16,COMB
-59,0,"Gières, Gières Gare – Chamandier",44,13741,17,RONZ
-59,0,"Gières, Gières Gare – Chamandier",44,13741,18,SNU
-59,0,"Gières, Gières Gare – Chamandier",44,13741,19,CPO
-59,0,"Gières, Gières Gare – Chamandier",44,13741,20,VEPUI
-59,0,"Gières, Gières Gare – Chamandier",44,13741,21,VEREY
-59,0,"Gières, Gières Gare – Chamandier",44,13741,22,SPR
-59,0,"Gières, Gières Gare – Chamandier",44,13741,23,VEPER
-59,0,"Gières, Gières Gare – Chamandier",44,13741,24,VECUL
-59,0,"Gières, Gières Gare – Chamandier",44,13741,25,LAC
-59,0,"Gières, Gières Gare – Chamandier",44,13741,26,VEM
-59,0,"Gières, Gières Gare – Chamandier",44,13741,27,VIL
-59,0,"Gières, Gières Gare – Chamandier",44,13741,28,VESER
-59,0,"Gières, Gières Gare – Chamandier",44,13741,29,VEFRN
-59,0,"Gières, Gières Gare – Chamandier",44,13741,30,LCO
-59,0,"Gières, Gières Gare – Chamandier",44,13741,31,PV
-59,0,"Gières, Gières Gare – Chamandier",44,13741,32,EDE
-59,0,"Gières, Gières Gare – Chamandier",44,13741,33,JR
-59,1,"Venon, Le Chapon",22,4879,1,LCH
-59,1,"Venon, Le Chapon",22,4879,2,JR
-59,1,"Venon, Le Chapon",22,4879,3,EDE
-59,1,"Venon, Le Chapon",22,4879,4,PV
-59,1,"Venon, Le Chapon",22,4879,5,LCO
-59,1,"Venon, Le Chapon",22,4879,6,VEFRN
-59,1,"Venon, Le Chapon",22,4879,7,VESER
-59,1,"Venon, Le Chapon",22,4879,8,VIL
-59,1,"Venon, Le Chapon",22,4879,9,VEM
-59,1,"Venon, Le Chapon",22,4879,10,LAC
-59,1,"Venon, Le Chapon",22,4879,11,VECUL
-59,1,"Venon, Le Chapon",22,4879,12,VEPER
-59,1,"Venon, Le Chapon",22,4879,13,SPR
-59,1,"Venon, Le Chapon",22,4879,14,VEREY
-59,1,"Venon, Le Chapon",22,4879,15,VEPUI
-59,1,"Venon, Le Chapon",22,4879,16,CPO
+59,0,"Gières, Gières Gare – Chamandier",43,13741,1,HAUT
+59,0,"Gières, Gières Gare – Chamandier",43,13741,2,LLN
+59,0,"Gières, Gières Gare – Chamandier",43,13741,3,LPE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,4,CRE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,5,PINET
+59,0,"Gières, Gières Gare – Chamandier",43,13741,6,SMUVAL
+59,0,"Gières, Gières Gare – Chamandier",43,13741,7,SMUOIE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,8,CROI
+59,0,"Gières, Gières Gare – Chamandier",43,13741,9,ROCH
+59,0,"Gières, Gières Gare – Chamandier",43,13741,10,GNA
+59,0,"Gières, Gières Gare – Chamandier",43,13741,11,CORP
+59,0,"Gières, Gières Gare – Chamandier",43,13741,12,PERE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,13,SMUCHE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,14,LROSCO
+59,0,"Gières, Gières Gare – Chamandier",43,13741,15,SMUFAU
+59,0,"Gières, Gières Gare – Chamandier",43,13741,16,COMB
+59,0,"Gières, Gières Gare – Chamandier",43,13741,17,RONZ
+59,0,"Gières, Gières Gare – Chamandier",43,13741,18,SNU
+59,0,"Gières, Gières Gare – Chamandier",43,13741,19,CPO
+59,0,"Gières, Gières Gare – Chamandier",43,13741,20,VEPUI
+59,0,"Gières, Gières Gare – Chamandier",43,13741,21,VEREY
+59,0,"Gières, Gières Gare – Chamandier",43,13741,22,SPR
+59,0,"Gières, Gières Gare – Chamandier",43,13741,23,VEPER
+59,0,"Gières, Gières Gare – Chamandier",43,13741,24,VECUL
+59,0,"Gières, Gières Gare – Chamandier",43,13741,25,LAC
+59,0,"Gières, Gières Gare – Chamandier",43,13741,26,VEM
+59,0,"Gières, Gières Gare – Chamandier",43,13741,27,VIL
+59,0,"Gières, Gières Gare – Chamandier",43,13741,28,VESER
+59,0,"Gières, Gières Gare – Chamandier",43,13741,29,VEFRN
+59,0,"Gières, Gières Gare – Chamandier",43,13741,30,LCO
+59,0,"Gières, Gières Gare – Chamandier",43,13741,31,PV
+59,0,"Gières, Gières Gare – Chamandier",43,13741,32,EDE
+59,0,"Gières, Gières Gare – Chamandier",43,13741,33,JR
+59,1,"Venon, Le Chapon",23,4879,1,LCH
+59,1,"Venon, Le Chapon",23,4879,2,JR
+59,1,"Venon, Le Chapon",23,4879,3,EDE
+59,1,"Venon, Le Chapon",23,4879,4,PV
+59,1,"Venon, Le Chapon",23,4879,5,LCO
+59,1,"Venon, Le Chapon",23,4879,6,VEFRN
+59,1,"Venon, Le Chapon",23,4879,7,VESER
+59,1,"Venon, Le Chapon",23,4879,8,VIL
+59,1,"Venon, Le Chapon",23,4879,9,VEM
+59,1,"Venon, Le Chapon",23,4879,10,LAC
+59,1,"Venon, Le Chapon",23,4879,11,VECUL
+59,1,"Venon, Le Chapon",23,4879,12,VEPER
+59,1,"Venon, Le Chapon",23,4879,13,SPR
+59,1,"Venon, Le Chapon",23,4879,14,VEREY
+59,1,"Venon, Le Chapon",23,4879,15,VEPUI
+59,1,"Venon, Le Chapon",23,4879,16,CPO
 60,0,"Proveysieux, Planfay Haut",100,8077,1,MURE
 60,0,"Proveysieux, Planfay Haut",100,8077,2,EGCFY
 60,0,"Proveysieux, Planfay Haut",100,8077,3,BAR
@@ -1122,58 +1122,58 @@ ligne,sens,destination,part,longueur_m,position,arret
 64,0,"Le Pont-de-Claix, L'Étoile",100,2093,5,TOISE
 64,0,"Le Pont-de-Claix, L'Étoile",100,2093,6,PCECS
 64,0,"Le Pont-de-Claix, L'Étoile",100,2093,7,ETOILE
-65,0,"Grenoble, Grand'place",80,15792,1,PVL
-65,0,"Grenoble, Grand'place",80,15792,2,LTE
-65,0,"Grenoble, Grand'place",80,15792,3,CHTE
-65,0,"Grenoble, Grand'place",80,15792,4,FOR
-65,0,"Grenoble, Grand'place",80,15792,5,VZVOH
-65,0,"Grenoble, Grand'place",80,15792,6,ALI
-65,0,"Grenoble, Grand'place",80,15792,7,CHANT
-65,0,"Grenoble, Grand'place",80,15792,8,VZGRI
-65,0,"Grenoble, Grand'place",80,15792,9,BREG
-65,0,"Grenoble, Grand'place",80,15792,10,BRI
-65,0,"Grenoble, Grand'place",80,15792,11,BROLY
-65,0,"Grenoble, Grand'place",80,15792,12,PLT
-65,0,"Grenoble, Grand'place",80,15792,13,BRMET
-65,0,"Grenoble, Grand'place",80,15792,14,SOUV
-65,0,"Grenoble, Grand'place",80,15792,15,BRSOU
-65,0,"Grenoble, Grand'place",80,15792,16,ENC
-65,0,"Grenoble, Grand'place",80,15792,17,TAV
-65,0,"Grenoble, Grand'place",80,15792,18,VRD
-65,0,"Grenoble, Grand'place",80,15792,19,EBN
-65,0,"Grenoble, Grand'place",80,15792,20,SJV
-65,0,"Grenoble, Grand'place",80,15792,21,ILYA
-65,0,"Grenoble, Grand'place",80,15792,22,EYPRE
-65,0,"Grenoble, Grand'place",80,15792,23,FQUE
-65,0,"Grenoble, Grand'place",80,15792,24,ALX
-65,0,"Grenoble, Grand'place",80,15792,25,APX
-65,0,"Grenoble, Grand'place",80,15792,26,GP
-65,1,"Vizille, Le Péage",51,15792,1,GP
-65,1,"Vizille, Le Péage",51,15792,2,APX
-65,1,"Vizille, Le Péage",51,15792,3,ALX
-65,1,"Vizille, Le Péage",51,15792,4,FQUE
-65,1,"Vizille, Le Péage",51,15792,5,EYPRE
-65,1,"Vizille, Le Péage",51,15792,6,ILYA
-65,1,"Vizille, Le Péage",51,15792,7,SJV
-65,1,"Vizille, Le Péage",51,15792,8,EBN
-65,1,"Vizille, Le Péage",51,15792,9,VRD
-65,1,"Vizille, Le Péage",51,15792,10,TAV
-65,1,"Vizille, Le Péage",51,15792,11,ENC
-65,1,"Vizille, Le Péage",51,15792,12,BRSOU
-65,1,"Vizille, Le Péage",51,15792,13,SOUV
-65,1,"Vizille, Le Péage",51,15792,14,BRMET
-65,1,"Vizille, Le Péage",51,15792,15,PLT
-65,1,"Vizille, Le Péage",51,15792,16,BROLY
-65,1,"Vizille, Le Péage",51,15792,17,BRI
-65,1,"Vizille, Le Péage",51,15792,18,BREG
-65,1,"Vizille, Le Péage",51,15792,19,VZGRI
-65,1,"Vizille, Le Péage",51,15792,20,CHANT
-65,1,"Vizille, Le Péage",51,15792,21,ALI
-65,1,"Vizille, Le Péage",51,15792,22,VZVOH
-65,1,"Vizille, Le Péage",51,15792,23,FOR
-65,1,"Vizille, Le Péage",51,15792,24,CHTE
-65,1,"Vizille, Le Péage",51,15792,25,LTE
-65,1,"Vizille, Le Péage",51,15792,26,PVL
+65,0,"Grenoble, Grand'place",79,15792,1,PVL
+65,0,"Grenoble, Grand'place",79,15792,2,LTE
+65,0,"Grenoble, Grand'place",79,15792,3,CHTE
+65,0,"Grenoble, Grand'place",79,15792,4,FOR
+65,0,"Grenoble, Grand'place",79,15792,5,VZVOH
+65,0,"Grenoble, Grand'place",79,15792,6,ALI
+65,0,"Grenoble, Grand'place",79,15792,7,CHANT
+65,0,"Grenoble, Grand'place",79,15792,8,VZGRI
+65,0,"Grenoble, Grand'place",79,15792,9,BREG
+65,0,"Grenoble, Grand'place",79,15792,10,BRI
+65,0,"Grenoble, Grand'place",79,15792,11,BROLY
+65,0,"Grenoble, Grand'place",79,15792,12,PLT
+65,0,"Grenoble, Grand'place",79,15792,13,BRMET
+65,0,"Grenoble, Grand'place",79,15792,14,SOUV
+65,0,"Grenoble, Grand'place",79,15792,15,BRSOU
+65,0,"Grenoble, Grand'place",79,15792,16,ENC
+65,0,"Grenoble, Grand'place",79,15792,17,TAV
+65,0,"Grenoble, Grand'place",79,15792,18,VRD
+65,0,"Grenoble, Grand'place",79,15792,19,EBN
+65,0,"Grenoble, Grand'place",79,15792,20,SJV
+65,0,"Grenoble, Grand'place",79,15792,21,ILYA
+65,0,"Grenoble, Grand'place",79,15792,22,EYPRE
+65,0,"Grenoble, Grand'place",79,15792,23,FQUE
+65,0,"Grenoble, Grand'place",79,15792,24,ALX
+65,0,"Grenoble, Grand'place",79,15792,25,APX
+65,0,"Grenoble, Grand'place",79,15792,26,GP
+65,1,"Vizille, Le Péage",50,15792,1,GP
+65,1,"Vizille, Le Péage",50,15792,2,APX
+65,1,"Vizille, Le Péage",50,15792,3,ALX
+65,1,"Vizille, Le Péage",50,15792,4,FQUE
+65,1,"Vizille, Le Péage",50,15792,5,EYPRE
+65,1,"Vizille, Le Péage",50,15792,6,ILYA
+65,1,"Vizille, Le Péage",50,15792,7,SJV
+65,1,"Vizille, Le Péage",50,15792,8,EBN
+65,1,"Vizille, Le Péage",50,15792,9,VRD
+65,1,"Vizille, Le Péage",50,15792,10,TAV
+65,1,"Vizille, Le Péage",50,15792,11,ENC
+65,1,"Vizille, Le Péage",50,15792,12,BRSOU
+65,1,"Vizille, Le Péage",50,15792,13,SOUV
+65,1,"Vizille, Le Péage",50,15792,14,BRMET
+65,1,"Vizille, Le Péage",50,15792,15,PLT
+65,1,"Vizille, Le Péage",50,15792,16,BROLY
+65,1,"Vizille, Le Péage",50,15792,17,BRI
+65,1,"Vizille, Le Péage",50,15792,18,BREG
+65,1,"Vizille, Le Péage",50,15792,19,VZGRI
+65,1,"Vizille, Le Péage",50,15792,20,CHANT
+65,1,"Vizille, Le Péage",50,15792,21,ALI
+65,1,"Vizille, Le Péage",50,15792,22,VZVOH
+65,1,"Vizille, Le Péage",50,15792,23,FOR
+65,1,"Vizille, Le Péage",50,15792,24,CHTE
+65,1,"Vizille, Le Péage",50,15792,25,LTE
+65,1,"Vizille, Le Péage",50,15792,26,PVL
 66,0,"Jarrie, Clos Jouvin",88,11309,1,RAM
 66,0,"Jarrie, Clos Jouvin",88,11309,2,ECAPI
 66,0,"Jarrie, Clos Jouvin",88,11309,3,CHA
@@ -1210,59 +1210,59 @@ ligne,sens,destination,part,longueur_m,position,arret
 66,1,"Échirolles, La Rampe – Centre-Ville",100,10105,14,DEL
 66,1,"Échirolles, La Rampe – Centre-Ville",100,10105,15,MCU
 66,1,"Échirolles, La Rampe – Centre-Ville",100,10105,16,RAM
-67,0,"Grenoble, Grand'place",74,7217,1,LBO
-67,0,"Grenoble, Grand'place",74,7217,2,CHOL
-67,0,"Grenoble, Grand'place",74,7217,3,BRANG
-67,0,"Grenoble, Grand'place",74,7217,4,BRBEA
-67,0,"Grenoble, Grand'place",74,7217,5,TAV
-67,0,"Grenoble, Grand'place",74,7217,6,VRD
-67,0,"Grenoble, Grand'place",74,7217,7,EBN
-67,0,"Grenoble, Grand'place",74,7217,8,SJV
-67,0,"Grenoble, Grand'place",74,7217,9,ILYA
-67,0,"Grenoble, Grand'place",74,7217,10,EYPRE
-67,0,"Grenoble, Grand'place",74,7217,11,FQUE
-67,0,"Grenoble, Grand'place",74,7217,12,ALX
-67,0,"Grenoble, Grand'place",74,7217,13,APX
-67,0,"Grenoble, Grand'place",74,7217,14,GP
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,1,GP
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,2,APX
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,3,ALX
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,4,FQUE
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,5,EYPRE
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,6,ILYA
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,7,SJV
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,8,EBN
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,9,VRD
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,10,TAV
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,11,BRBEA
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,12,BRANG
-67,1,"Herbeys, Herbeys Le Bourg",50,7202,13,LBO
-68,0,"Eybens, Le Verderet",50,4344,1,RAM
-68,0,"Eybens, Le Verderet",50,4344,2,ECAPI
-68,0,"Eybens, Le Verderet",50,4344,3,CHA
-68,0,"Eybens, Le Verderet",50,4344,4,ECHSTA
-68,0,"Eybens, Le Verderet",50,4344,5,ECHTEM
-68,0,"Eybens, Le Verderet",50,4344,6,BNREP
-68,0,"Eybens, Le Verderet",50,4344,7,MARITE
-68,0,"Eybens, Le Verderet",50,4344,8,BNVIG
-68,0,"Eybens, Le Verderet",50,4344,9,BRE
-68,0,"Eybens, Le Verderet",50,4344,10,LAG
-68,0,"Eybens, Le Verderet",50,4344,11,CRET
-68,0,"Eybens, Le Verderet",50,4344,12,EYMAI
-68,0,"Eybens, Le Verderet",50,4344,13,VRD
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,1,VRD
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,2,EYMAI
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,3,CRET
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,4,LAG
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,5,BRE
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,6,BNVIG
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,7,MARITE
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,8,BNREP
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,9,ECHTEM
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,10,ECHSTA
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,11,CHA
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,12,ECAPI
-68,1,"Échirolles, La Rampe – Centre-Ville",55,4344,13,RAM
+67,0,"Grenoble, Grand'place",73,7217,1,LBO
+67,0,"Grenoble, Grand'place",73,7217,2,CHOL
+67,0,"Grenoble, Grand'place",73,7217,3,BRANG
+67,0,"Grenoble, Grand'place",73,7217,4,BRBEA
+67,0,"Grenoble, Grand'place",73,7217,5,TAV
+67,0,"Grenoble, Grand'place",73,7217,6,VRD
+67,0,"Grenoble, Grand'place",73,7217,7,EBN
+67,0,"Grenoble, Grand'place",73,7217,8,SJV
+67,0,"Grenoble, Grand'place",73,7217,9,ILYA
+67,0,"Grenoble, Grand'place",73,7217,10,EYPRE
+67,0,"Grenoble, Grand'place",73,7217,11,FQUE
+67,0,"Grenoble, Grand'place",73,7217,12,ALX
+67,0,"Grenoble, Grand'place",73,7217,13,APX
+67,0,"Grenoble, Grand'place",73,7217,14,GP
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,1,GP
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,2,APX
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,3,ALX
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,4,FQUE
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,5,EYPRE
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,6,ILYA
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,7,SJV
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,8,EBN
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,9,VRD
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,10,TAV
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,11,BRBEA
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,12,BRANG
+67,1,"Herbeys, Herbeys Le Bourg",55,7202,13,LBO
+68,0,"Eybens, Le Verderet",49,4344,1,RAM
+68,0,"Eybens, Le Verderet",49,4344,2,ECAPI
+68,0,"Eybens, Le Verderet",49,4344,3,CHA
+68,0,"Eybens, Le Verderet",49,4344,4,ECHSTA
+68,0,"Eybens, Le Verderet",49,4344,5,ECHTEM
+68,0,"Eybens, Le Verderet",49,4344,6,BNREP
+68,0,"Eybens, Le Verderet",49,4344,7,MARITE
+68,0,"Eybens, Le Verderet",49,4344,8,BNVIG
+68,0,"Eybens, Le Verderet",49,4344,9,BRE
+68,0,"Eybens, Le Verderet",49,4344,10,LAG
+68,0,"Eybens, Le Verderet",49,4344,11,CRET
+68,0,"Eybens, Le Verderet",49,4344,12,EYMAI
+68,0,"Eybens, Le Verderet",49,4344,13,VRD
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,1,VRD
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,2,EYMAI
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,3,CRET
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,4,LAG
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,5,BRE
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,6,BNVIG
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,7,MARITE
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,8,BNREP
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,9,ECHTEM
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,10,ECHSTA
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,11,CHA
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,12,ECAPI
+68,1,"Échirolles, La Rampe – Centre-Ville",54,4344,13,RAM
 70,0,"Champ-sur-Drac, La Melle",92,11824,1,MCB
 70,0,"Champ-sur-Drac, La Melle",92,11824,2,CHAMP
 70,0,"Champ-sur-Drac, La Melle",92,11824,3,VZGRI
@@ -1328,25 +1328,25 @@ ligne,sens,destination,part,longueur_m,position,arret
 71,1,"Champagnier, Place du Laca",100,6467,8,THE
 71,1,"Champagnier, Place du Laca",100,6467,9,PLE
 71,1,"Champagnier, Place du Laca",100,6467,10,LACA
-73,0,"Notre-Dame-de-Commiers, Le Moulin",40,680,1,NDCV
-73,0,"Notre-Dame-de-Commiers, Le Moulin",40,680,2,PAUT
-73,0,"Notre-Dame-de-Commiers, Le Moulin",40,680,3,MOULIN
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,1,VIF
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,2,VIFG
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,3,MASE
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,4,VIFGAR
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,5,SGC
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,6,GCPEU
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,7,ISLES
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,8,GCCAN
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,9,CONDAM
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,10,GCGUI
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,11,TOUR
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,12,EGLISE
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,13,GCBIL1
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,14,MOULIN
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,15,PAUT
-73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",36,9964,16,NDCV
+73,0,"Notre-Dame-de-Commiers, Le Moulin",41,680,1,NDCV
+73,0,"Notre-Dame-de-Commiers, Le Moulin",41,680,2,PAUT
+73,0,"Notre-Dame-de-Commiers, Le Moulin",41,680,3,MOULIN
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,1,VIF
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,2,VIFG
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,3,MASE
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,4,VIFGAR
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,5,SGC
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,6,GCPEU
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,7,ISLES
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,8,GCCAN
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,9,CONDAM
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,10,GCGUI
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,11,TOUR
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,12,EGLISE
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,13,GCBIL1
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,14,MOULIN
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,15,PAUT
+73,1,"Notre-Dame-de-Commiers, Notre-Dame-de-Commiers Le Village",34,9964,16,NDCV
 101,0,"Grenoble, Champs-Elysées",100,26927,1,ARZ
 101,0,"Grenoble, Champs-Elysées",100,26927,2,GUARZ
 101,0,"Grenoble, Champs-Elysées",100,26927,3,PRY
@@ -1389,32 +1389,32 @@ ligne,sens,destination,part,longueur_m,position,arret
 101,1,"Château-Bernard, Col de l'Arzelier",100,28390,19,PRY
 101,1,"Château-Bernard, Col de l'Arzelier",100,28390,20,GUARZ
 101,1,"Château-Bernard, Col de l'Arzelier",100,28390,21,ARZ
-102,0,"Grenoble, Champs-Elysées",100,14754,1,VIFG
-102,0,"Grenoble, Champs-Elysées",100,14754,2,VIF
-102,0,"Grenoble, Champs-Elysées",100,14754,3,VIFUR
-102,0,"Grenoble, Champs-Elysées",100,14754,4,VIFGA
-102,0,"Grenoble, Champs-Elysées",100,14754,5,CPM
-102,0,"Grenoble, Champs-Elysées",100,14754,6,DSW
-102,0,"Grenoble, Champs-Elysées",100,14754,7,CEL
-102,1,"Vif, Rivalta",100,15169,1,VLI
-102,1,"Vif, Rivalta",100,15169,2,AAF
-102,1,"Vif, Rivalta",100,15169,3,LMG
-102,1,"Vif, Rivalta",100,15169,4,LESD
-102,1,"Vif, Rivalta",100,15169,5,RON
-102,1,"Vif, Rivalta",100,15169,6,POMP
-102,1,"Vif, Rivalta",100,15169,7,CPR
-102,1,"Vif, Rivalta",100,15169,8,CLCAR
-102,1,"Vif, Rivalta",100,15169,9,VAPDO
-102,1,"Vif, Rivalta",100,15169,10,VAROC
-102,1,"Vif, Rivalta",100,15169,11,SANG
-102,1,"Vif, Rivalta",100,15169,12,RDPT
-102,1,"Vif, Rivalta",100,15169,13,VALOR
-102,1,"Vif, Rivalta",100,15169,14,VAR
-102,1,"Vif, Rivalta",100,15169,15,PEL
-102,1,"Vif, Rivalta",100,15169,16,VIFGA2
-102,1,"Vif, Rivalta",100,15169,17,VIFUR
-102,1,"Vif, Rivalta",100,15169,18,VIF
-102,1,"Vif, Rivalta",100,15169,19,VIFG
+102,0,"Grenoble, Champs-Elysées",100,14752,1,VIFG
+102,0,"Grenoble, Champs-Elysées",100,14752,2,VIF
+102,0,"Grenoble, Champs-Elysées",100,14752,3,VIFUR
+102,0,"Grenoble, Champs-Elysées",100,14752,4,VIFGA
+102,0,"Grenoble, Champs-Elysées",100,14752,5,CPM
+102,0,"Grenoble, Champs-Elysées",100,14752,6,DSW
+102,0,"Grenoble, Champs-Elysées",100,14752,7,CEL
+102,1,"Vif, Rivalta",100,15165,1,VLI
+102,1,"Vif, Rivalta",100,15165,2,AAF
+102,1,"Vif, Rivalta",100,15165,3,LMG
+102,1,"Vif, Rivalta",100,15165,4,LESD
+102,1,"Vif, Rivalta",100,15165,5,RON
+102,1,"Vif, Rivalta",100,15165,6,POMP
+102,1,"Vif, Rivalta",100,15165,7,CPR
+102,1,"Vif, Rivalta",100,15165,8,CLCAR
+102,1,"Vif, Rivalta",100,15165,9,VAPDO
+102,1,"Vif, Rivalta",100,15165,10,VAROC
+102,1,"Vif, Rivalta",100,15165,11,SANG
+102,1,"Vif, Rivalta",100,15165,12,RDPT
+102,1,"Vif, Rivalta",100,15165,13,VALOR
+102,1,"Vif, Rivalta",100,15165,14,VAR
+102,1,"Vif, Rivalta",100,15165,15,PEL
+102,1,"Vif, Rivalta",100,15165,16,VIFGA
+102,1,"Vif, Rivalta",100,15165,17,VIFUR
+102,1,"Vif, Rivalta",100,15165,18,VIF
+102,1,"Vif, Rivalta",100,15165,19,VIFG
 103,0,"Grenoble, Lycée Eaux Claires",100,10624,1,VAR
 103,0,"Grenoble, Lycée Eaux Claires",100,10624,2,VALOR
 103,0,"Grenoble, Lycée Eaux Claires",100,10624,3,RDPT
@@ -1485,26 +1485,26 @@ ligne,sens,destination,part,longueur_m,position,arret
 131,1,"Le Sappey-en-Chartreuse, Churut",71,9884,13,SAPGO
 131,1,"Le Sappey-en-Chartreuse, Churut",71,9884,14,SAPP
 131,1,"Le Sappey-en-Chartreuse, Churut",71,9884,15,CHRT
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,1,GUIL
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,2,SRLC
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,3,SAR
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,4,SARV
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,5,LEM
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,6,CHRT
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,7,SAPP
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,8,SAPGO
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,9,STEY
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,10,CRPHV
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,11,CVE
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,12,SAPBA
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,13,LGA
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,14,SAPRO
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,15,PRO
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,16,CRCD
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,17,MNT
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,18,CRCPA
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,19,CED
-132,0,"Meylan, Lycée du Gresivaudan (Parking)",100,13277,20,LGP
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,1,GUIL
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,2,SRLC
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,3,SAR
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,4,SARV
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,5,LEM
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,6,CHRT
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,7,SAPP
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,8,SAPGO
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,9,STEY
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,10,CRPHV
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,11,CVE
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,12,SAPBA
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,13,LGA
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,14,SAPRO
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,15,PRO
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,16,CRCD
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,17,MNT
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,18,CRCPA
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,19,CED
+132,0,"Meylan, Lycée du Grésivaudan (Parking)",100,13277,20,LGP
 132,1,"Sarcenas, Guilletière",50,13104,1,LGP
 132,1,"Sarcenas, Guilletière",50,13104,2,CRCJF
 132,1,"Sarcenas, Guilletière",50,13104,3,CRCPA
@@ -1534,17 +1534,17 @@ ligne,sens,destination,part,longueur_m,position,arret
 133,0,"Meylan, Lionel Terray",33,5184,7,MOCHA
 133,0,"Meylan, Lionel Terray",33,5184,8,BACH
 133,0,"Meylan, Lionel Terray",33,5184,9,TER
-133,1,"Saint-Ismier, Place de l'Église",62,6621,1,TER
-133,1,"Saint-Ismier, Place de l'Église",62,6621,2,BACH
-133,1,"Saint-Ismier, Place de l'Église",62,6621,3,MOCHA
-133,1,"Saint-Ismier, Place de l'Église",62,6621,4,BIL
-133,1,"Saint-Ismier, Place de l'Église",62,6621,5,BIC
-133,1,"Saint-Ismier, Place de l'Église",62,6621,6,BIT
-133,1,"Saint-Ismier, Place de l'Église",62,6621,7,BIM
-133,1,"Saint-Ismier, Place de l'Église",62,6621,8,BIHAU
-133,1,"Saint-Ismier, Place de l'Église",62,6621,9,BIBAR
-133,1,"Saint-Ismier, Place de l'Église",62,6621,10,ISSER
-133,1,"Saint-Ismier, Place de l'Église",62,6621,11,ISPLA
+133,1,"Saint-Ismier, Place de l'Église",63,6621,1,TER
+133,1,"Saint-Ismier, Place de l'Église",63,6621,2,BACH
+133,1,"Saint-Ismier, Place de l'Église",63,6621,3,MOCHA
+133,1,"Saint-Ismier, Place de l'Église",63,6621,4,BIL
+133,1,"Saint-Ismier, Place de l'Église",63,6621,5,BIC
+133,1,"Saint-Ismier, Place de l'Église",63,6621,6,BIT
+133,1,"Saint-Ismier, Place de l'Église",63,6621,7,BIM
+133,1,"Saint-Ismier, Place de l'Église",63,6621,8,BIHAU
+133,1,"Saint-Ismier, Place de l'Église",63,6621,9,BIBAR
+133,1,"Saint-Ismier, Place de l'Église",63,6621,10,ISSER
+133,1,"Saint-Ismier, Place de l'Église",63,6621,11,ISPLA
 134,1,"Crolles, Le Coteau",58,12921,1,LGP
 134,1,"Crolles, Le Coteau",58,12921,2,AGD
 134,1,"Crolles, Le Coteau",58,12921,3,MG
@@ -1580,28 +1580,28 @@ ligne,sens,destination,part,longueur_m,position,arret
 141,0,"Saint-Martin-d'Hères, Pablo Neruda",50,5509,12,MHELS
 141,0,"Saint-Martin-d'Hères, Pablo Neruda",50,5509,13,COLI
 141,0,"Saint-Martin-d'Hères, Pablo Neruda",50,5509,14,NED
-141,1,"Domène, Les Arnauds",85,9055,1,NED
-141,1,"Domène, Les Arnauds",85,9055,2,COLI
-141,1,"Domène, Les Arnauds",85,9055,3,MHELS
-141,1,"Domène, Les Arnauds",85,9055,4,MHGAL
-141,1,"Domène, Les Arnauds",85,9055,5,MHANG
-141,1,"Domène, Les Arnauds",85,9055,6,MHROS
-141,1,"Domène, Les Arnauds",85,9055,7,EDE
-141,1,"Domène, Les Arnauds",85,9055,8,PRJR
-141,1,"Domène, Les Arnauds",85,9055,9,GIPIE
-141,1,"Domène, Les Arnauds",85,9055,10,GIECH
-141,1,"Domène, Les Arnauds",85,9055,11,JAB
-141,1,"Domène, Les Arnauds",85,9055,12,MURPR
-141,1,"Domène, Les Arnauds",85,9055,13,LBG
-141,1,"Domène, Les Arnauds",85,9055,14,MUBRI
-141,1,"Domène, Les Arnauds",85,9055,15,MURIV
-141,1,"Domène, Les Arnauds",85,9055,16,MRT
-141,1,"Domène, Les Arnauds",85,9055,17,DOMOR
-141,1,"Domène, Les Arnauds",85,9055,18,DOMCO
-141,1,"Domène, Les Arnauds",85,9055,19,DOM
-141,1,"Domène, Les Arnauds",85,9055,20,DOLPR
-141,1,"Domène, Les Arnauds",85,9055,21,VERN
-141,1,"Domène, Les Arnauds",85,9055,22,ARN
+141,1,"Domène, Les Arnauds",84,9055,1,NED
+141,1,"Domène, Les Arnauds",84,9055,2,COLI
+141,1,"Domène, Les Arnauds",84,9055,3,MHELS
+141,1,"Domène, Les Arnauds",84,9055,4,MHGAL
+141,1,"Domène, Les Arnauds",84,9055,5,MHANG
+141,1,"Domène, Les Arnauds",84,9055,6,MHROS
+141,1,"Domène, Les Arnauds",84,9055,7,EDE
+141,1,"Domène, Les Arnauds",84,9055,8,PRJR
+141,1,"Domène, Les Arnauds",84,9055,9,GIPIE
+141,1,"Domène, Les Arnauds",84,9055,10,GIECH
+141,1,"Domène, Les Arnauds",84,9055,11,JAB
+141,1,"Domène, Les Arnauds",84,9055,12,MURPR
+141,1,"Domène, Les Arnauds",84,9055,13,LBG
+141,1,"Domène, Les Arnauds",84,9055,14,MUBRI
+141,1,"Domène, Les Arnauds",84,9055,15,MURIV
+141,1,"Domène, Les Arnauds",84,9055,16,MRT
+141,1,"Domène, Les Arnauds",84,9055,17,DOMOR
+141,1,"Domène, Les Arnauds",84,9055,18,DOMCO
+141,1,"Domène, Les Arnauds",84,9055,19,DOM
+141,1,"Domène, Les Arnauds",84,9055,20,DOLPR
+141,1,"Domène, Les Arnauds",84,9055,21,VERN
+141,1,"Domène, Les Arnauds",84,9055,22,ARN
 142,0,"Saint-Martin-d'Hères, Pablo Neruda",100,6190,1,CPO
 142,0,"Saint-Martin-d'Hères, Pablo Neruda",100,6190,2,VEPUI
 142,0,"Saint-Martin-d'Hères, Pablo Neruda",100,6190,3,VEREY
@@ -1653,26 +1653,26 @@ ligne,sens,destination,part,longueur_m,position,arret
 143,0,"Gières, Le Sonnant",25,13670,18,GITER
 143,0,"Gières, Le Sonnant",25,13670,19,GICON
 143,0,"Gières, Le Sonnant",25,13670,20,GISON
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,1,NED
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,2,GICON
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,3,GITER
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,4,VECHE
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,5,MAUPA
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,6,SMUPEI
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,7,SMUCR6
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,8,UGA
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,9,RSM
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,10,HT
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,11,LEVA
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,12,LFE
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,13,LBD
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,14,LMO
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,15,LPIS
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,16,SMU
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,17,SMUCHA
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,18,SMUBEL
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,19,SMUBON
-143,1,"Saint-Martin-d'Uriage, La Grivolée",35,12768,20,SMUGRI
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,1,NED
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,2,GICON
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,3,GITER
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,4,VECHE
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,5,MAUPA
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,6,SMUPEI
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,7,SMUCR6
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,8,UGA
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,9,RSM
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,10,HT
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,11,LEVA
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,12,LFE
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,13,LBD
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,14,LMO
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,15,LPIS
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,16,SMU
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,17,SMUCHA
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,18,SMUBEL
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,19,SMUBON
+143,1,"Saint-Martin-d'Uriage, La Grivolée",36,12768,20,SMUGRI
 144,0,"Saint-Martin-d'Hères, Pablo Neruda",50,22197,1,LCC
 144,0,"Saint-Martin-d'Hères, Pablo Neruda",50,22197,2,GT
 144,0,"Saint-Martin-d'Hères, Pablo Neruda",50,22197,3,PST
@@ -1779,27 +1779,27 @@ ligne,sens,destination,part,longueur_m,position,arret
 152,0,"Échirolles, Lycée Marie Curie",100,9371,19,CHARR
 152,0,"Échirolles, Lycée Marie Curie",100,9371,20,CPR
 152,0,"Échirolles, Lycée Marie Curie",100,9371,21,MCU
-152,1,"Claix, Val d'Allières",72,9371,1,MCU
-152,1,"Claix, Val d'Allières",72,9371,2,CPR
-152,1,"Claix, Val d'Allières",72,9371,3,CHARR
-152,1,"Claix, Val d'Allières",72,9371,4,CLMIC
-152,1,"Claix, Val d'Allières",72,9371,5,BAU
-152,1,"Claix, Val d'Allières",72,9371,6,CLPAV
-152,1,"Claix, Val d'Allières",72,9371,7,RISS
-152,1,"Claix, Val d'Allières",72,9371,8,CLHOR
-152,1,"Claix, Val d'Allières",72,9371,9,CLBAT
-152,1,"Claix, Val d'Allières",72,9371,10,CLCHE
-152,1,"Claix, Val d'Allières",72,9371,11,CLGCH
-152,1,"Claix, Val d'Allières",72,9371,12,CLTIL
-152,1,"Claix, Val d'Allières",72,9371,13,CLTAB
-152,1,"Claix, Val d'Allières",72,9371,14,CLX
-152,1,"Claix, Val d'Allières",72,9371,15,BOUL
-152,1,"Claix, Val d'Allières",72,9371,16,CLROS
-152,1,"Claix, Val d'Allières",72,9371,17,PRAM
-152,1,"Claix, Val d'Allières",72,9371,18,CLTAI
-152,1,"Claix, Val d'Allières",72,9371,19,CLVUE
-152,1,"Claix, Val d'Allières",72,9371,20,CLLAC
-152,1,"Claix, Val d'Allières",72,9371,21,VAAL
+152,1,"Claix, Val d'Allières",71,9371,1,MCU
+152,1,"Claix, Val d'Allières",71,9371,2,CPR
+152,1,"Claix, Val d'Allières",71,9371,3,CHARR
+152,1,"Claix, Val d'Allières",71,9371,4,CLMIC
+152,1,"Claix, Val d'Allières",71,9371,5,BAU
+152,1,"Claix, Val d'Allières",71,9371,6,CLPAV
+152,1,"Claix, Val d'Allières",71,9371,7,RISS
+152,1,"Claix, Val d'Allières",71,9371,8,CLHOR
+152,1,"Claix, Val d'Allières",71,9371,9,CLBAT
+152,1,"Claix, Val d'Allières",71,9371,10,CLCHE
+152,1,"Claix, Val d'Allières",71,9371,11,CLGCH
+152,1,"Claix, Val d'Allières",71,9371,12,CLTIL
+152,1,"Claix, Val d'Allières",71,9371,13,CLTAB
+152,1,"Claix, Val d'Allières",71,9371,14,CLX
+152,1,"Claix, Val d'Allières",71,9371,15,BOUL
+152,1,"Claix, Val d'Allières",71,9371,16,CLROS
+152,1,"Claix, Val d'Allières",71,9371,17,PRAM
+152,1,"Claix, Val d'Allières",71,9371,18,CLTAI
+152,1,"Claix, Val d'Allières",71,9371,19,CLVUE
+152,1,"Claix, Val d'Allières",71,9371,20,CLLAC
+152,1,"Claix, Val d'Allières",71,9371,21,VAAL
 161,0,"Corenc, Lycée Boisfleury",100,9223,1,EGFIA
 161,0,"Corenc, Lycée Boisfleury",100,9223,2,PVC
 161,0,"Corenc, Lycée Boisfleury",100,9223,3,MOU
@@ -1841,37 +1841,35 @@ ligne,sens,destination,part,longueur_m,position,arret
 162,0,"Corenc, Collège Le Rondeau",100,4126,6,BUC1
 162,0,"Corenc, Collège Le Rondeau",100,4126,7,CRLYB
 162,0,"Corenc, Collège Le Rondeau",100,4126,8,CRCLR
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,1,CRCLR
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,2,CRLYB
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,3,BUC1
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,4,MEM
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,5,MUS
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,6,MAC
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,7,BEA
-162,1,"Meylan, Charlaix – Maupertuis",82,4117,8,MO1
-163,0,"Corenc, Collège Le Rondeau",100,4387,1,DET
-163,0,"Corenc, Collège Le Rondeau",100,4387,2,ME21J
-163,0,"Corenc, Collège Le Rondeau",100,4387,3,ME15J
-163,0,"Corenc, Collège Le Rondeau",100,4387,4,MEG
-163,0,"Corenc, Collège Le Rondeau",100,4387,5,CXCI
-163,0,"Corenc, Collège Le Rondeau",100,4387,6,CRC
-163,0,"Corenc, Collège Le Rondeau",100,4387,7,CHL
-163,0,"Corenc, Collège Le Rondeau",100,4387,8,MEFLO
-163,0,"Corenc, Collège Le Rondeau",100,4387,9,CRLYB
-163,0,"Corenc, Collège Le Rondeau",100,4387,10,CRCLR
-163,1,"Meylan, La Détourbe",82,4603,1,CRCLR
-163,1,"Meylan, La Détourbe",82,4603,2,CRLYB
-163,1,"Meylan, La Détourbe",82,4603,3,SEG
-163,1,"Meylan, La Détourbe",82,4603,4,COOIS
-163,1,"Meylan, La Détourbe",82,4603,5,MEFLO
-163,1,"Meylan, La Détourbe",82,4603,6,CHL
-163,1,"Meylan, La Détourbe",82,4603,7,CRC
-163,1,"Meylan, La Détourbe",82,4603,8,CXCI
-163,1,"Meylan, La Détourbe",82,4603,9,MEG
-163,1,"Meylan, La Détourbe",82,4603,10,ME15J
-163,1,"Meylan, La Détourbe",82,4603,11,ME21J
-163,1,"Meylan, La Détourbe",82,4603,12,SJA
-163,1,"Meylan, La Détourbe",82,4603,13,DET
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,1,CRCLR
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,2,CRLYB
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,3,BUC1
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,4,MEM
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,5,MUS
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,6,MAC
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,7,BEA
+162,1,"Meylan, Charlaix – Maupertuis",81,4117,8,MO1
+163,0,"Corenc, Collège Le Rondeau",95,4340,1,DET
+163,0,"Corenc, Collège Le Rondeau",95,4340,2,ME21J
+163,0,"Corenc, Collège Le Rondeau",95,4340,3,ME15J
+163,0,"Corenc, Collège Le Rondeau",95,4340,4,MEG
+163,0,"Corenc, Collège Le Rondeau",95,4340,5,CXCI
+163,0,"Corenc, Collège Le Rondeau",95,4340,6,CRC
+163,0,"Corenc, Collège Le Rondeau",95,4340,7,CHL
+163,0,"Corenc, Collège Le Rondeau",95,4340,8,CRLYB
+163,0,"Corenc, Collège Le Rondeau",95,4340,9,CRCLR
+163,1,"Meylan, La Détourbe",76,4567,1,CRCLR
+163,1,"Meylan, La Détourbe",76,4567,2,CRLYB
+163,1,"Meylan, La Détourbe",76,4567,3,SEG
+163,1,"Meylan, La Détourbe",76,4567,4,COOIS
+163,1,"Meylan, La Détourbe",76,4567,5,CHL
+163,1,"Meylan, La Détourbe",76,4567,6,CRC
+163,1,"Meylan, La Détourbe",76,4567,7,CXCI
+163,1,"Meylan, La Détourbe",76,4567,8,MEG
+163,1,"Meylan, La Détourbe",76,4567,9,ME15J
+163,1,"Meylan, La Détourbe",76,4567,10,ME21J
+163,1,"Meylan, La Détourbe",76,4567,11,SJA
+163,1,"Meylan, La Détourbe",76,4567,12,DET
 164,0,"Corenc, Collège Le Rondeau",100,9908,1,ARN
 164,0,"Corenc, Collège Le Rondeau",100,9908,2,DOCAS
 164,0,"Corenc, Collège Le Rondeau",100,9908,3,DOM
@@ -1885,18 +1883,18 @@ ligne,sens,destination,part,longueur_m,position,arret
 164,0,"Corenc, Collège Le Rondeau",100,9908,11,PDL
 164,0,"Corenc, Collège Le Rondeau",100,9908,12,CRLYB
 164,0,"Corenc, Collège Le Rondeau",100,9908,13,CRCLR
-164,1,"Domène, Les Arnauds",82,9481,1,CRCLR
-164,1,"Domène, Les Arnauds",82,9481,2,CRLYB
-164,1,"Domène, Les Arnauds",82,9481,3,PDL
-164,1,"Domène, Les Arnauds",82,9481,4,AIG
-164,1,"Domène, Les Arnauds",82,9481,5,REV
-164,1,"Domène, Les Arnauds",82,9481,6,BACH
-164,1,"Domène, Les Arnauds",82,9481,7,SSM
-164,1,"Domène, Les Arnauds",82,9481,8,VERN
-164,1,"Domène, Les Arnauds",82,9481,9,DOLPR
-164,1,"Domène, Les Arnauds",82,9481,10,DOM
-164,1,"Domène, Les Arnauds",82,9481,11,DOCAS
-164,1,"Domène, Les Arnauds",82,9481,12,ARN
+164,1,"Domène, Les Arnauds",81,9481,1,CRCLR
+164,1,"Domène, Les Arnauds",81,9481,2,CRLYB
+164,1,"Domène, Les Arnauds",81,9481,3,PDL
+164,1,"Domène, Les Arnauds",81,9481,4,AIG
+164,1,"Domène, Les Arnauds",81,9481,5,REV
+164,1,"Domène, Les Arnauds",81,9481,6,BACH
+164,1,"Domène, Les Arnauds",81,9481,7,SSM
+164,1,"Domène, Les Arnauds",81,9481,8,VERN
+164,1,"Domène, Les Arnauds",81,9481,9,DOLPR
+164,1,"Domène, Les Arnauds",81,9481,10,DOM
+164,1,"Domène, Les Arnauds",81,9481,11,DOCAS
+164,1,"Domène, Les Arnauds",81,9481,12,ARN
 165,0,"Corenc, Collège Le Rondeau",100,4354,1,MEDUY
 165,0,"Corenc, Collège Le Rondeau",100,4354,2,MEMOS
 165,0,"Corenc, Collège Le Rondeau",100,4354,3,MEBEA
@@ -1934,52 +1932,27 @@ ligne,sens,destination,part,longueur_m,position,arret
 166,0,"Corenc, Collège Le Rondeau",15,25431,14,CHRA
 166,0,"Corenc, Collège Le Rondeau",15,25431,15,CRLYB
 166,0,"Corenc, Collège Le Rondeau",15,25431,16,CRCLR
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,1,CRCLR
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,2,CRLYB
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,3,EYM
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,4,AYE
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,5,LCA
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,6,TMU
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,7,TMA
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,8,INS
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,9,LFR
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,10,CONC
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,11,CHARI
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,12,TG
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,13,LSJ
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,14,CIME
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,15,VMBRA
-166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",14,25428,16,VMMAI
-167,0,"Corenc, Collège Le Rondeau",50,25792,1,GOG
-167,0,"Corenc, Collège Le Rondeau",50,25792,2,VB
-167,0,"Corenc, Collège Le Rondeau",50,25792,3,GT
-167,0,"Corenc, Collège Le Rondeau",50,25792,4,PST
-167,0,"Corenc, Collège Le Rondeau",50,25792,5,LPC
-167,0,"Corenc, Collège Le Rondeau",50,25792,6,CHF
-167,0,"Corenc, Collège Le Rondeau",50,25792,7,CFB
-167,0,"Corenc, Collège Le Rondeau",50,25792,8,COQ
-167,0,"Corenc, Collège Le Rondeau",50,25792,9,PCF
-167,0,"Corenc, Collège Le Rondeau",50,25792,10,CJ
-167,0,"Corenc, Collège Le Rondeau",50,25792,11,BPL
-167,0,"Corenc, Collège Le Rondeau",50,25792,12,BPC
-167,0,"Corenc, Collège Le Rondeau",50,25792,13,LSA
-167,0,"Corenc, Collège Le Rondeau",50,25792,14,VBL
-167,0,"Corenc, Collège Le Rondeau",50,25792,15,LMV
-167,0,"Corenc, Collège Le Rondeau",50,25792,16,VO
-167,0,"Corenc, Collège Le Rondeau",50,25792,17,VBE
-167,0,"Corenc, Collège Le Rondeau",50,25792,18,VBM
-167,0,"Corenc, Collège Le Rondeau",50,25792,19,LAPO
-167,0,"Corenc, Collège Le Rondeau",50,25792,20,LA
-167,0,"Corenc, Collège Le Rondeau",50,25792,21,CDR
-167,0,"Corenc, Collège Le Rondeau",50,25792,22,CN
-167,0,"Corenc, Collège Le Rondeau",50,25792,23,PP
-167,0,"Corenc, Collège Le Rondeau",50,25792,24,BLP
-167,0,"Corenc, Collège Le Rondeau",50,25792,25,COB
-167,0,"Corenc, Collège Le Rondeau",50,25792,26,LVP
-167,0,"Corenc, Collège Le Rondeau",50,25792,27,LC
-167,0,"Corenc, Collège Le Rondeau",50,25792,28,VSETA
-167,0,"Corenc, Collège Le Rondeau",50,25792,29,CRLYB
-167,0,"Corenc, Collège Le Rondeau",50,25792,30,CRCLR
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,1,CRCLR
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,2,CRLYB
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,3,EYM
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,4,AYE
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,5,LCA
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,6,TMU
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,7,TMA
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,8,INS
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,9,LFR
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,10,CONC
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,11,CHARI
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,12,TG
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,13,LSJ
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,14,CIME
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,15,VMBRA
+166,1,"Saint-Vincent-de-Mercuze, Saint-Vincent-de-Mercuze Mairie",13,25428,16,VMMAI
+167,0,"Corenc, Collège Le Rondeau",50,5674,1,LTA
+167,0,"Corenc, Collège Le Rondeau",50,5674,2,MOHAM
+167,0,"Corenc, Collège Le Rondeau",50,5674,3,PLS
+167,0,"Corenc, Collège Le Rondeau",50,5674,4,CRLYB
+167,0,"Corenc, Collège Le Rondeau",50,5674,5,CRCLR
 167,1,"Goncelin, Goncelin Gare",33,26894,1,CRCLR
 167,1,"Goncelin, Goncelin Gare",33,26894,2,CRLYB
 167,1,"Goncelin, Goncelin Gare",33,26894,3,PLS
@@ -2187,12 +2160,12 @@ ligne,sens,destination,part,longueur_m,position,arret
 185,0,"Vizille, Lycée Portes de l'Oisans",33,9238,11,JASTA
 185,0,"Vizille, Lycée Portes de l'Oisans",33,9238,12,GARJA
 185,0,"Vizille, Lycée Portes de l'Oisans",33,9238,13,LTE
-185,1,"Jarrie, Les Simianes",35,6333,1,LTE
-185,1,"Jarrie, Les Simianes",35,6333,2,JAVER
-185,1,"Jarrie, Les Simianes",35,6333,3,JACHB
-185,1,"Jarrie, Les Simianes",35,6333,4,MAUP
-185,1,"Jarrie, Les Simianes",35,6333,5,CHAB
-185,1,"Jarrie, Les Simianes",35,6333,6,SIM
+185,1,"Jarrie, Les Simianes",36,6333,1,LTE
+185,1,"Jarrie, Les Simianes",36,6333,2,JAVER
+185,1,"Jarrie, Les Simianes",36,6333,3,JACHB
+185,1,"Jarrie, Les Simianes",36,6333,4,MAUP
+185,1,"Jarrie, Les Simianes",36,6333,5,CHAB
+185,1,"Jarrie, Les Simianes",36,6333,6,SIM
 186,1,"Grenoble, Louise Michel",100,13591,1,LTE
 186,1,"Grenoble, Louise Michel",100,13591,2,GARJA
 186,1,"Grenoble, Louise Michel",100,13591,3,PONC
@@ -2224,20 +2197,20 @@ ligne,sens,destination,part,longueur_m,position,arret
 187,0,"Vizille, Collège les Mattons (quai 1)",100,17602,14,VZALL
 187,0,"Vizille, Collège les Mattons (quai 1)",100,17602,15,LTE
 187,0,"Vizille, Collège les Mattons (quai 1)",100,17602,16,MAT
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,1,LTE
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,2,MAT
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,3,VZALL
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,4,LCOR
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,5,PTM
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,6,TRA
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,7,ECJB
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,8,VHGEO
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,9,LRV
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,10,VHBEL
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,11,VHMON
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,12,VHFUJ
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,13,CSMAI
-187,1,"Chamrousse, Le Recoin – Office du Tourisme",82,17331,14,CSOFF
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,1,LTE
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,2,MAT
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,3,VZALL
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,4,LCOR
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,5,PTM
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,6,TRA
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,7,ECJB
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,8,VHGEO
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,9,LRV
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,10,VHBEL
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,11,VHMON
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,12,VHFUJ
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,13,CSMAI
+187,1,"Chamrousse, Le Recoin – Office du Tourisme",81,17331,14,CSOFF
 191,0,"Seyssinet-Pariset, Lycée Aristide Bergès",100,11518,1,VRI
 191,0,"Seyssinet-Pariset, Lycée Aristide Bergès",100,11518,2,LEH
 191,0,"Seyssinet-Pariset, Lycée Aristide Bergès",100,11518,3,PERS
@@ -2511,25 +2484,25 @@ ligne,sens,destination,part,longueur_m,position,arret
 241,0,"Domène, Collège La Moulinière",21,11267,20,LC
 241,0,"Domène, Collège La Moulinière",21,11267,21,VSETA
 241,0,"Domène, Collège La Moulinière",21,11267,22,MOULI
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,1,MOULI
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,2,LC
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,3,LVP
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,4,CN
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,5,CDR
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,6,LA
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,7,LAPO
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,8,VBM
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,9,VBE
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,10,VO
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,11,LMV
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,12,VBL
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,13,LSA
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,14,BPC
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,15,BPL
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,16,CJ
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,17,PCF
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,18,COQ
-241,1,"Le Champ-près-Froges, Le Bas",15,11975,19,CFB
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,1,MOULI
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,2,LC
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,3,LVP
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,4,CN
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,5,CDR
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,6,LA
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,7,LAPO
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,8,VBM
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,9,VBE
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,10,VO
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,11,LMV
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,12,VBL
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,13,LSA
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,14,BPC
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,15,BPL
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,16,CJ
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,17,PCF
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,18,COQ
+241,1,"Le Champ-près-Froges, Le Bas",14,11975,19,CFB
 243,0,"Gières, Le Chamandier",100,8809,1,LPIS
 243,0,"Gières, Le Chamandier",100,8809,2,LMO
 243,0,"Gières, Le Chamandier",100,8809,3,LBD
@@ -2572,19 +2545,19 @@ ligne,sens,destination,part,longueur_m,position,arret
 251,0,"Corenc, Collège Jules Flandrin",100,4482,10,TRNOY
 251,0,"Corenc, Collège Jules Flandrin",100,4482,11,TRCOT
 251,0,"Corenc, Collège Jules Flandrin",100,4482,12,CRCJF
-251,1,"La Tronche, Batonnieres",82,5420,1,CRCJF
-251,1,"La Tronche, Batonnieres",82,5420,2,TRECO
-251,1,"La Tronche, Batonnieres",82,5420,3,TRCOT
-251,1,"La Tronche, Batonnieres",82,5420,4,TRNOY
-251,1,"La Tronche, Batonnieres",82,5420,5,TRVIE
-251,1,"La Tronche, Batonnieres",82,5420,6,TRGOR
-251,1,"La Tronche, Batonnieres",82,5420,7,TRMAU
-251,1,"La Tronche, Batonnieres",82,5420,8,TRCAB
-251,1,"La Tronche, Batonnieres",82,5420,9,CRORE
-251,1,"La Tronche, Batonnieres",82,5420,10,TRPEL
-251,1,"La Tronche, Batonnieres",82,5420,11,TRCTM
-251,1,"La Tronche, Batonnieres",82,5420,12,TRFER
-251,1,"La Tronche, Batonnieres",82,5420,13,CORBAT
+251,1,"La Tronche, Batonnieres",81,5420,1,CRCJF
+251,1,"La Tronche, Batonnieres",81,5420,2,TRECO
+251,1,"La Tronche, Batonnieres",81,5420,3,TRCOT
+251,1,"La Tronche, Batonnieres",81,5420,4,TRNOY
+251,1,"La Tronche, Batonnieres",81,5420,5,TRVIE
+251,1,"La Tronche, Batonnieres",81,5420,6,TRGOR
+251,1,"La Tronche, Batonnieres",81,5420,7,TRMAU
+251,1,"La Tronche, Batonnieres",81,5420,8,TRCAB
+251,1,"La Tronche, Batonnieres",81,5420,9,CRORE
+251,1,"La Tronche, Batonnieres",81,5420,10,TRPEL
+251,1,"La Tronche, Batonnieres",81,5420,11,TRCTM
+251,1,"La Tronche, Batonnieres",81,5420,12,TRFER
+251,1,"La Tronche, Batonnieres",81,5420,13,CORBAT
 261,0,"Corenc, Collège Le Rondeau",100,9406,1,EGFIA
 261,0,"Corenc, Collège Le Rondeau",100,9406,2,PVC
 261,0,"Corenc, Collège Le Rondeau",100,9406,3,MOU
@@ -2690,39 +2663,39 @@ ligne,sens,destination,part,longueur_m,position,arret
 266,1,"Quaix-en-Chartreuse, La Frette",100,3797,5,CCL
 266,1,"Quaix-en-Chartreuse, La Frette",100,3797,6,QUARA
 266,1,"Quaix-en-Chartreuse, La Frette",100,3797,7,QUFRE
-271,0,"Vif, Collège le Masségu",82,12330,1,PRY
-271,0,"Vif, Collège le Masségu",82,12330,2,FAR
-271,0,"Vif, Collège le Masségu",82,12330,3,GUCHA
-271,0,"Vif, Collège le Masségu",82,12330,4,LAP
-271,0,"Vif, Collège le Masségu",82,12330,5,SBG
-271,0,"Vif, Collège le Masségu",82,12330,6,ROS
-271,0,"Vif, Collège le Masségu",82,12330,7,GUM
-271,0,"Vif, Collège le Masségu",82,12330,8,GUA
-271,0,"Vif, Collège le Masségu",82,12330,9,GUECP
-271,0,"Vif, Collège le Masségu",82,12330,10,PTG
-271,0,"Vif, Collège le Masségu",82,12330,11,VIFUN
-271,0,"Vif, Collège le Masségu",82,12330,12,RIF
-271,0,"Vif, Collège le Masségu",82,12330,13,VIFGR
-271,0,"Vif, Collège le Masségu",82,12330,14,VIFCH
-271,0,"Vif, Collège le Masségu",82,12330,15,VIFCI
-271,0,"Vif, Collège le Masségu",82,12330,16,MASE
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,1,MASE
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,2,VIFCI
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,3,VIFCH
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,4,VIFGR
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,5,RIF
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,6,VIFUN
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,7,PTG
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,8,GUECP
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,9,GUA
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,10,GUM
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,11,ROS
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,12,SBG
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,13,LAP
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,14,GUGER
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,15,GUCHA
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,16,FAR
-271,1,"Le Gua, Prélenfrey Eglise",82,12563,17,PRY
+271,0,"Vif, Collège le Masségu",81,12330,1,PRY
+271,0,"Vif, Collège le Masségu",81,12330,2,FAR
+271,0,"Vif, Collège le Masségu",81,12330,3,GUCHA
+271,0,"Vif, Collège le Masségu",81,12330,4,LAP
+271,0,"Vif, Collège le Masségu",81,12330,5,SBG
+271,0,"Vif, Collège le Masségu",81,12330,6,ROS
+271,0,"Vif, Collège le Masségu",81,12330,7,GUM
+271,0,"Vif, Collège le Masségu",81,12330,8,GUA
+271,0,"Vif, Collège le Masségu",81,12330,9,GUECP
+271,0,"Vif, Collège le Masségu",81,12330,10,PTG
+271,0,"Vif, Collège le Masségu",81,12330,11,VIFUN
+271,0,"Vif, Collège le Masségu",81,12330,12,RIF
+271,0,"Vif, Collège le Masségu",81,12330,13,VIFGR
+271,0,"Vif, Collège le Masségu",81,12330,14,VIFCH
+271,0,"Vif, Collège le Masségu",81,12330,15,VIFCI
+271,0,"Vif, Collège le Masségu",81,12330,16,MASE
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,1,MASE
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,2,VIFCI
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,3,VIFCH
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,4,VIFGR
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,5,RIF
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,6,VIFUN
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,7,PTG
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,8,GUECP
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,9,GUA
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,10,GUM
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,11,ROS
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,12,SBG
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,13,LAP
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,14,GUGER
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,15,GUCHA
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,16,FAR
+271,1,"Le Gua, Prélenfrey Eglise",81,12563,17,PRY
 273,0,"Vif, Collège le Masségu",50,3786,1,TOUR
 273,0,"Vif, Collège le Masségu",50,3786,2,GCGUI
 273,0,"Vif, Collège le Masségu",50,3786,3,CONDAM
@@ -2742,18 +2715,18 @@ ligne,sens,destination,part,longueur_m,position,arret
 282,0,"Vizille, Collège les Mattons (quai 1)",50,7059,4,VAUB
 282,0,"Vizille, Collège les Mattons (quai 1)",50,7059,5,TRA
 282,0,"Vizille, Collège les Mattons (quai 1)",50,7059,6,MAT
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,1,MAT
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,2,VZALL
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,3,LCOR
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,4,PTM
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,5,TRA
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,6,PLAT
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,7,VAUB
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,8,MAB
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,9,ECJB
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,10,GUIC
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,11,ALBE
-282,1,"Vaulnaveys-le-Haut, La Tuilerie",38,9029,12,TUI
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,1,MAT
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,2,VZALL
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,3,LCOR
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,4,PTM
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,5,TRA
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,6,PLAT
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,7,VAUB
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,8,MAB
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,9,ECJB
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,10,GUIC
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,11,ALBE
+282,1,"Vaulnaveys-le-Haut, La Tuilerie",37,9029,12,TUI
 283,0,"Vizille, Collège les Mattons (quai 1)",100,8264,1,SESEC
 283,0,"Vizille, Collège les Mattons (quai 1)",100,8264,2,SESEG
 283,0,"Vizille, Collège les Mattons (quai 1)",100,8264,3,PVL
@@ -2806,11 +2779,11 @@ ligne,sens,destination,part,longueur_m,position,arret
 292,0,"Jarrie, Clos Jouvin",50,4577,7,CDNAV
 292,0,"Jarrie, Clos Jouvin",50,4577,8,GARJA
 292,0,"Jarrie, Clos Jouvin",50,4577,9,CLOJ
-292,1,"Champ-sur-Drac, La Melle",91,3626,1,CLOJ
-292,1,"Champ-sur-Drac, La Melle",91,3626,2,GARJA
-292,1,"Champ-sur-Drac, La Melle",91,3626,3,CDGON
-292,1,"Champ-sur-Drac, La Melle",91,3626,4,CDSTA
-292,1,"Champ-sur-Drac, La Melle",91,3626,5,LAMEL
+292,1,"Champ-sur-Drac, La Melle",90,3626,1,CLOJ
+292,1,"Champ-sur-Drac, La Melle",90,3626,2,GARJA
+292,1,"Champ-sur-Drac, La Melle",90,3626,3,CDGON
+292,1,"Champ-sur-Drac, La Melle",90,3626,4,CDSTA
+292,1,"Champ-sur-Drac, La Melle",90,3626,5,LAMEL
 293,0,"Jarrie, Clos Jouvin",33,3545,1,CDMON
 293,0,"Jarrie, Clos Jouvin",33,3545,2,CDSER
 293,0,"Jarrie, Clos Jouvin",33,3545,3,CDPAV1
@@ -2832,9 +2805,9 @@ ligne,sens,destination,part,longueur_m,position,arret
 294,0,"Jarrie, Clos Jouvin",50,5299,6,JABRA
 294,0,"Jarrie, Clos Jouvin",50,5299,7,JADEL
 294,0,"Jarrie, Clos Jouvin",50,5299,8,CLOJ
-294,1,"Champagnier, Place du Laca",82,3879,1,CLOJ
-294,1,"Champagnier, Place du Laca",82,3879,2,THE
-294,1,"Champagnier, Place du Laca",82,3879,3,LACA
+294,1,"Champagnier, Place du Laca",81,3879,1,CLOJ
+294,1,"Champagnier, Place du Laca",81,3879,2,THE
+294,1,"Champagnier, Place du Laca",81,3879,3,LACA
 316,0,"Saint-Ismier, Château Randon",100,11050,1,GARO
 316,0,"Saint-Ismier, Château Randon",100,11050,2,GAR
 316,0,"Saint-Ismier, Château Randon",100,11050,3,DMA
@@ -3225,50 +3198,50 @@ ligne,sens,destination,part,longueur_m,position,arret
 2,1,"Claix, Pont Rouge",100,5940,13,PCB
 2,1,"Claix, Pont Rouge",100,5940,14,PCM
 2,1,"Claix, Pont Rouge",100,5940,15,CPR
-3,0,"Échirolles, Centre du graphisme",94,7038,1,VH
-3,0,"Échirolles, Centre du graphisme",94,7038,2,CHP
-3,0,"Échirolles, Centre du graphisme",94,7038,3,GRMAR
-3,0,"Échirolles, Centre du graphisme",94,7038,4,FOF
-3,0,"Échirolles, Centre du graphisme",94,7038,5,GRCAP
-3,0,"Échirolles, Centre du graphisme",94,7038,6,SUE
-3,0,"Échirolles, Centre du graphisme",94,7038,7,GRCLO
-3,0,"Échirolles, Centre du graphisme",94,7038,8,GRVIN
-3,0,"Échirolles, Centre du graphisme",94,7038,9,GROLY
-3,0,"Échirolles, Centre du graphisme",94,7038,10,CTU
-3,0,"Échirolles, Centre du graphisme",94,7038,11,GRESM
-3,0,"Échirolles, Centre du graphisme",94,7038,12,GP
-3,0,"Échirolles, Centre du graphisme",94,7038,13,APX
-3,0,"Échirolles, Centre du graphisme",94,7038,14,ALX
-3,0,"Échirolles, Centre du graphisme",94,7038,15,FQUE
-3,0,"Échirolles, Centre du graphisme",94,7038,16,HSU
-3,0,"Échirolles, Centre du graphisme",94,7038,17,ECEHO
-3,0,"Échirolles, Centre du graphisme",94,7038,18,CHA
-3,0,"Échirolles, Centre du graphisme",94,7038,19,ECGUY
-3,0,"Échirolles, Centre du graphisme",94,7038,20,PLA
-3,0,"Échirolles, Centre du graphisme",94,7038,21,VILLAG
-3,0,"Échirolles, Centre du graphisme",94,7038,22,GRAPH
-3,1,"Grenoble, Victor Hugo",95,7309,1,GRAPH
-3,1,"Grenoble, Victor Hugo",95,7309,2,VILLAG
-3,1,"Grenoble, Victor Hugo",95,7309,3,PLA
-3,1,"Grenoble, Victor Hugo",95,7309,4,ECGUY
-3,1,"Grenoble, Victor Hugo",95,7309,5,CHA
-3,1,"Grenoble, Victor Hugo",95,7309,6,ECEHO
-3,1,"Grenoble, Victor Hugo",95,7309,7,HSU
-3,1,"Grenoble, Victor Hugo",95,7309,8,FQUE
-3,1,"Grenoble, Victor Hugo",95,7309,9,ALX
-3,1,"Grenoble, Victor Hugo",95,7309,10,APX
-3,1,"Grenoble, Victor Hugo",95,7309,11,GP
-3,1,"Grenoble, Victor Hugo",95,7309,12,GRESM
-3,1,"Grenoble, Victor Hugo",95,7309,13,GRMAN
-3,1,"Grenoble, Victor Hugo",95,7309,14,GRAND
-3,1,"Grenoble, Victor Hugo",95,7309,15,GRVIN
-3,1,"Grenoble, Victor Hugo",95,7309,16,GRCLO
-3,1,"Grenoble, Victor Hugo",95,7309,17,SUE
-3,1,"Grenoble, Victor Hugo",95,7309,18,GRCAP
-3,1,"Grenoble, Victor Hugo",95,7309,19,FOF
-3,1,"Grenoble, Victor Hugo",95,7309,20,GRMAR
-3,1,"Grenoble, Victor Hugo",95,7309,21,CHP
-3,1,"Grenoble, Victor Hugo",95,7309,22,VH
+3,0,"Échirolles, Centre du graphisme",93,7038,1,VH
+3,0,"Échirolles, Centre du graphisme",93,7038,2,CHP
+3,0,"Échirolles, Centre du graphisme",93,7038,3,GRMAR
+3,0,"Échirolles, Centre du graphisme",93,7038,4,FOF
+3,0,"Échirolles, Centre du graphisme",93,7038,5,GRCAP
+3,0,"Échirolles, Centre du graphisme",93,7038,6,SUE
+3,0,"Échirolles, Centre du graphisme",93,7038,7,GRCLO
+3,0,"Échirolles, Centre du graphisme",93,7038,8,GRVIN
+3,0,"Échirolles, Centre du graphisme",93,7038,9,GROLY
+3,0,"Échirolles, Centre du graphisme",93,7038,10,CTU
+3,0,"Échirolles, Centre du graphisme",93,7038,11,GRESM
+3,0,"Échirolles, Centre du graphisme",93,7038,12,GP
+3,0,"Échirolles, Centre du graphisme",93,7038,13,APX
+3,0,"Échirolles, Centre du graphisme",93,7038,14,ALX
+3,0,"Échirolles, Centre du graphisme",93,7038,15,FQUE
+3,0,"Échirolles, Centre du graphisme",93,7038,16,HSU
+3,0,"Échirolles, Centre du graphisme",93,7038,17,ECEHO
+3,0,"Échirolles, Centre du graphisme",93,7038,18,CHA
+3,0,"Échirolles, Centre du graphisme",93,7038,19,ECGUY
+3,0,"Échirolles, Centre du graphisme",93,7038,20,PLA
+3,0,"Échirolles, Centre du graphisme",93,7038,21,VILLAG
+3,0,"Échirolles, Centre du graphisme",93,7038,22,GRAPH
+3,1,"Grenoble, Victor Hugo",94,7309,1,GRAPH
+3,1,"Grenoble, Victor Hugo",94,7309,2,VILLAG
+3,1,"Grenoble, Victor Hugo",94,7309,3,PLA
+3,1,"Grenoble, Victor Hugo",94,7309,4,ECGUY
+3,1,"Grenoble, Victor Hugo",94,7309,5,CHA
+3,1,"Grenoble, Victor Hugo",94,7309,6,ECEHO
+3,1,"Grenoble, Victor Hugo",94,7309,7,HSU
+3,1,"Grenoble, Victor Hugo",94,7309,8,FQUE
+3,1,"Grenoble, Victor Hugo",94,7309,9,ALX
+3,1,"Grenoble, Victor Hugo",94,7309,10,APX
+3,1,"Grenoble, Victor Hugo",94,7309,11,GP
+3,1,"Grenoble, Victor Hugo",94,7309,12,GRESM
+3,1,"Grenoble, Victor Hugo",94,7309,13,GRMAN
+3,1,"Grenoble, Victor Hugo",94,7309,14,GRAND
+3,1,"Grenoble, Victor Hugo",94,7309,15,GRVIN
+3,1,"Grenoble, Victor Hugo",94,7309,16,GRCLO
+3,1,"Grenoble, Victor Hugo",94,7309,17,SUE
+3,1,"Grenoble, Victor Hugo",94,7309,18,GRCAP
+3,1,"Grenoble, Victor Hugo",94,7309,19,FOF
+3,1,"Grenoble, Victor Hugo",94,7309,20,GRMAR
+3,1,"Grenoble, Victor Hugo",94,7309,21,CHP
+3,1,"Grenoble, Victor Hugo",94,7309,22,VH
 4,0,"Grenoble, Victor Hugo",96,5467,1,VRD
 4,0,"Grenoble, Victor Hugo",96,5467,2,EBN
 4,0,"Grenoble, Victor Hugo",96,5467,3,SJV
@@ -3330,32 +3303,33 @@ ligne,sens,destination,part,longueur_m,position,arret
 5,0,"Gières, Université – Biologie",100,10152,25,ALPI
 5,0,"Gières, Université – Biologie",100,10152,26,BIB
 5,0,"Gières, Université – Biologie",100,10152,27,BIO
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,1,BIO
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,2,BIB
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,3,ALPI
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,4,ROM
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,5,BEL
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,6,NEB
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,7,MHPSD
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,8,EVA
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,9,BPA
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,10,GRSAU
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,11,ARG
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,12,COCA
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,13,TES
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,14,LJO
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,15,MAH
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,16,CLO
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,17,STAL
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,18,MIA
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,19,AAF
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,20,GRHDT
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,21,DSW
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,22,GRROS
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,23,VAL
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,24,BER
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,25,GRESC
-5,1,"Grenoble, Palais de Justice – Gare",80,10248,26,PJU
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,1,BIO
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,2,BIB
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,3,ALPI
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,4,ROM
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,5,BEL
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,6,NEB
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,7,MHPSD
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,8,EVA
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,9,BPA
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,10,GRSAU
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,11,ARG
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,12,COCA
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,13,TES
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,14,LJO
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,15,MAH
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,16,CLO
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,17,STAL
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,18,MIA
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,19,AAF
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,20,GRHDT
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,21,DSW
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,22,GRROS
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,23,VAL
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,24,GRCEM
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,25,BER
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,26,GRESC
+5,1,"Grenoble, Palais de Justice – Gare",71,10255,27,PJU
 6,0,"Eybens, Maisons Neuves",91,11928,1,OXF
 6,0,"Eybens, Maisons Neuves",91,11928,2,MART
 6,0,"Eybens, Maisons Neuves",91,11928,3,CHAD
@@ -3416,131 +3390,131 @@ ligne,sens,destination,part,longueur_m,position,arret
 6,1,"Grenoble, Oxford",93,11928,28,CHAD
 6,1,"Grenoble, Oxford",93,11928,29,MART
 6,1,"Grenoble, Oxford",93,11928,30,OXF
-7,0,"Seyssins, Comboire",100,9376,1,WALLON
-7,0,"Seyssins, Comboire",100,9376,2,NED
-7,0,"Seyssins, Comboire",100,9376,3,EGP
-7,0,"Seyssins, Comboire",100,9376,4,POT
-7,0,"Seyssins, Comboire",100,9376,5,CDP
-7,0,"Seyssins, Comboire",100,9376,6,SMV
-7,0,"Seyssins, Comboire",100,9376,7,CAR
-7,0,"Seyssins, Comboire",100,9376,8,CSC
-7,0,"Seyssins, Comboire",100,9376,9,EYFIL
-7,0,"Seyssins, Comboire",100,9376,10,ODY
-7,0,"Seyssins, Comboire",100,9376,11,RUIR
-7,0,"Seyssins, Comboire",100,9376,12,FQUE
-7,0,"Seyssins, Comboire",100,9376,13,HSU
-7,0,"Seyssins, Comboire",100,9376,14,ECEHO
-7,0,"Seyssins, Comboire",100,9376,15,CHA
-7,0,"Seyssins, Comboire",100,9376,16,ECAPI
-7,0,"Seyssins, Comboire",100,9376,17,RAM
-7,0,"Seyssins, Comboire",100,9376,18,FPL
-7,0,"Seyssins, Comboire",100,9376,19,GRU
-7,0,"Seyssins, Comboire",100,9376,20,QUIN
-7,0,"Seyssins, Comboire",100,9376,21,BAY
-7,0,"Seyssins, Comboire",100,9376,22,CLM
-7,0,"Seyssins, Comboire",100,9376,23,GEO
-7,0,"Seyssins, Comboire",100,9376,24,DRAC
-7,0,"Seyssins, Comboire",100,9376,25,COM
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,1,COM
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,2,DRAC
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,3,GEO
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,4,CLM
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,5,BAY
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,6,QUIN
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,7,GRU
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,8,FPL
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,9,RAM
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,10,ECAPI
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,11,CHA
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,12,ECEHO
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,13,HSU
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,14,FQUE
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,15,RUIR
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,16,ODY
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,17,EYFIL
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,18,CSC
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,19,CAR
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,20,SMV
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,21,CDP
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,22,POT
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,23,EGP
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,24,NED
-7,1,"Saint-Martin-d'Hères, Henri Wallon",100,9376,25,WALLON
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,1,IUT
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,2,GIEPI
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,3,BIO
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,4,BIB
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,5,ALPI
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,6,ROM
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,7,COLI
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,8,ROH
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,9,WALLON
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,10,NED
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,11,EGP
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,12,MHZEH
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,13,MHCHO
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,14,MARAIS
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,15,CHAT
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,16,GDG
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,17,SAUL1
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,18,CHAN
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,19,GP
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,20,GRESM
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,21,GRMAN
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,22,VER
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,23,LESD
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,24,BAC
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,25,CPM
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,26,GRANA
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,27,DSW
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,28,GRSAL
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,29,CEL
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,30,VACA
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,31,GRABB
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,32,GRCSB
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,33,EST
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,34,COD
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,35,CHP
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,36,DMA
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,37,VH
-8,0,"Grenoble, Victor Hugo – Belgrade",46,12737,38,VHG
-8,1,"Gières, Université – IUT-STAPS",47,12700,1,VHG
-8,1,"Gières, Université – IUT-STAPS",47,12700,2,VH
-8,1,"Gières, Université – IUT-STAPS",47,12700,3,DMA
-8,1,"Gières, Université – IUT-STAPS",47,12700,4,CHP
-8,1,"Gières, Université – IUT-STAPS",47,12700,5,COD
-8,1,"Gières, Université – IUT-STAPS",47,12700,6,CDC
-8,1,"Gières, Université – IUT-STAPS",47,12700,7,VLI
-8,1,"Gières, Université – IUT-STAPS",47,12700,8,VACA
-8,1,"Gières, Université – IUT-STAPS",47,12700,9,CEL
-8,1,"Gières, Université – IUT-STAPS",47,12700,10,GRSAL
-8,1,"Gières, Université – IUT-STAPS",47,12700,11,GRHDT
-8,1,"Gières, Université – IUT-STAPS",47,12700,12,DSW
-8,1,"Gières, Université – IUT-STAPS",47,12700,13,GRANA
-8,1,"Gières, Université – IUT-STAPS",47,12700,14,CPM
-8,1,"Gières, Université – IUT-STAPS",47,12700,15,BAC
-8,1,"Gières, Université – IUT-STAPS",47,12700,16,LESD
-8,1,"Gières, Université – IUT-STAPS",47,12700,17,VER
-8,1,"Gières, Université – IUT-STAPS",47,12700,18,GRMAN
-8,1,"Gières, Université – IUT-STAPS",47,12700,19,GRESM
-8,1,"Gières, Université – IUT-STAPS",47,12700,20,GP
-8,1,"Gières, Université – IUT-STAPS",47,12700,21,CHAN
-8,1,"Gières, Université – IUT-STAPS",47,12700,22,GDG
-8,1,"Gières, Université – IUT-STAPS",47,12700,23,CHAT
-8,1,"Gières, Université – IUT-STAPS",47,12700,24,MARAIS
-8,1,"Gières, Université – IUT-STAPS",47,12700,25,MHCHO
-8,1,"Gières, Université – IUT-STAPS",47,12700,26,MHZEH
-8,1,"Gières, Université – IUT-STAPS",47,12700,27,EGP
-8,1,"Gières, Université – IUT-STAPS",47,12700,28,NED
-8,1,"Gières, Université – IUT-STAPS",47,12700,29,WALLON
-8,1,"Gières, Université – IUT-STAPS",47,12700,30,ROH
-8,1,"Gières, Université – IUT-STAPS",47,12700,31,COLI
-8,1,"Gières, Université – IUT-STAPS",47,12700,32,ROM
-8,1,"Gières, Université – IUT-STAPS",47,12700,33,ALPI
-8,1,"Gières, Université – IUT-STAPS",47,12700,34,BIB
-8,1,"Gières, Université – IUT-STAPS",47,12700,35,BIO
-8,1,"Gières, Université – IUT-STAPS",47,12700,36,GIEPI
-8,1,"Gières, Université – IUT-STAPS",47,12700,37,IUT
+7,0,"Seyssins, Comboire",93,9376,1,WALLON
+7,0,"Seyssins, Comboire",93,9376,2,NED
+7,0,"Seyssins, Comboire",93,9376,3,EGP
+7,0,"Seyssins, Comboire",93,9376,4,POT
+7,0,"Seyssins, Comboire",93,9376,5,CDP
+7,0,"Seyssins, Comboire",93,9376,6,SMV
+7,0,"Seyssins, Comboire",93,9376,7,CAR
+7,0,"Seyssins, Comboire",93,9376,8,CSC
+7,0,"Seyssins, Comboire",93,9376,9,EYFIL
+7,0,"Seyssins, Comboire",93,9376,10,ODY
+7,0,"Seyssins, Comboire",93,9376,11,RUIR
+7,0,"Seyssins, Comboire",93,9376,12,FQUE
+7,0,"Seyssins, Comboire",93,9376,13,HSU
+7,0,"Seyssins, Comboire",93,9376,14,ECEHO
+7,0,"Seyssins, Comboire",93,9376,15,CHA
+7,0,"Seyssins, Comboire",93,9376,16,ECAPI
+7,0,"Seyssins, Comboire",93,9376,17,RAM
+7,0,"Seyssins, Comboire",93,9376,18,FPL
+7,0,"Seyssins, Comboire",93,9376,19,GRU
+7,0,"Seyssins, Comboire",93,9376,20,QUIN
+7,0,"Seyssins, Comboire",93,9376,21,BAY
+7,0,"Seyssins, Comboire",93,9376,22,CLM
+7,0,"Seyssins, Comboire",93,9376,23,GEO
+7,0,"Seyssins, Comboire",93,9376,24,DRAC
+7,0,"Seyssins, Comboire",93,9376,25,COM
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,1,COM
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,2,DRAC
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,3,GEO
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,4,CLM
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,5,BAY
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,6,QUIN
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,7,GRU
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,8,FPL
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,9,RAM
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,10,ECAPI
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,11,CHA
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,12,ECEHO
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,13,HSU
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,14,FQUE
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,15,RUIR
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,16,ODY
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,17,EYFIL
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,18,CSC
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,19,CAR
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,20,SMV
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,21,CDP
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,22,POT
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,23,EGP
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,24,NED
+7,1,"Saint-Martin-d'Hères, Henri Wallon",93,9376,25,WALLON
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,1,IUT
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,2,GIEPI
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,3,BIO
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,4,BIB
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,5,ALPI
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,6,ROM
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,7,COLI
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,8,ROH
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,9,WALLON
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,10,NED
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,11,EGP
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,12,MHZEH
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,13,MHCHO
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,14,MARAIS
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,15,CHAT
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,16,GDG
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,17,SAUL1
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,18,CHAN
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,19,GP
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,20,GRESM
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,21,GRMAN
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,22,VER
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,23,LESD
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,24,BAC
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,25,CPM
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,26,GRANA
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,27,DSW
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,28,GRSAL
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,29,CEL
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,30,VACA
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,31,GRABB
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,32,GRCSB
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,33,EST
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,34,COD
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,35,CHP
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,36,DMA
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,37,VH
+8,0,"Grenoble, Victor Hugo – Belgrade",61,12737,38,VHG
+8,1,"Gières, Université – IUT-STAPS",48,12700,1,VHG
+8,1,"Gières, Université – IUT-STAPS",48,12700,2,VH
+8,1,"Gières, Université – IUT-STAPS",48,12700,3,DMA
+8,1,"Gières, Université – IUT-STAPS",48,12700,4,CHP
+8,1,"Gières, Université – IUT-STAPS",48,12700,5,COD
+8,1,"Gières, Université – IUT-STAPS",48,12700,6,CDC
+8,1,"Gières, Université – IUT-STAPS",48,12700,7,VLI
+8,1,"Gières, Université – IUT-STAPS",48,12700,8,VACA
+8,1,"Gières, Université – IUT-STAPS",48,12700,9,CEL
+8,1,"Gières, Université – IUT-STAPS",48,12700,10,GRSAL
+8,1,"Gières, Université – IUT-STAPS",48,12700,11,GRHDT
+8,1,"Gières, Université – IUT-STAPS",48,12700,12,DSW
+8,1,"Gières, Université – IUT-STAPS",48,12700,13,GRANA
+8,1,"Gières, Université – IUT-STAPS",48,12700,14,CPM
+8,1,"Gières, Université – IUT-STAPS",48,12700,15,BAC
+8,1,"Gières, Université – IUT-STAPS",48,12700,16,LESD
+8,1,"Gières, Université – IUT-STAPS",48,12700,17,VER
+8,1,"Gières, Université – IUT-STAPS",48,12700,18,GRMAN
+8,1,"Gières, Université – IUT-STAPS",48,12700,19,GRESM
+8,1,"Gières, Université – IUT-STAPS",48,12700,20,GP
+8,1,"Gières, Université – IUT-STAPS",48,12700,21,CHAN
+8,1,"Gières, Université – IUT-STAPS",48,12700,22,GDG
+8,1,"Gières, Université – IUT-STAPS",48,12700,23,CHAT
+8,1,"Gières, Université – IUT-STAPS",48,12700,24,MARAIS
+8,1,"Gières, Université – IUT-STAPS",48,12700,25,MHCHO
+8,1,"Gières, Université – IUT-STAPS",48,12700,26,MHZEH
+8,1,"Gières, Université – IUT-STAPS",48,12700,27,EGP
+8,1,"Gières, Université – IUT-STAPS",48,12700,28,NED
+8,1,"Gières, Université – IUT-STAPS",48,12700,29,WALLON
+8,1,"Gières, Université – IUT-STAPS",48,12700,30,ROH
+8,1,"Gières, Université – IUT-STAPS",48,12700,31,COLI
+8,1,"Gières, Université – IUT-STAPS",48,12700,32,ROM
+8,1,"Gières, Université – IUT-STAPS",48,12700,33,ALPI
+8,1,"Gières, Université – IUT-STAPS",48,12700,34,BIB
+8,1,"Gières, Université – IUT-STAPS",48,12700,35,BIO
+8,1,"Gières, Université – IUT-STAPS",48,12700,36,GIEPI
+8,1,"Gières, Université – IUT-STAPS",48,12700,37,IUT
 10,0,"Bernin, Cloyères",100,24386,1,MCU
 10,0,"Bernin, Cloyères",100,24386,2,RAM
 10,0,"Bernin, Cloyères",100,24386,3,ECAPI
@@ -3616,52 +3590,52 @@ ligne,sens,destination,part,longueur_m,position,arret
 10,1,"Échirolles, Marie Curie",100,24369,35,ECAPI
 10,1,"Échirolles, Marie Curie",100,24369,36,RAM
 10,1,"Échirolles, Marie Curie",100,24369,37,MCU
-14,0,"Grenoble, Gares",45,21242,1,GUA
-14,0,"Grenoble, Gares",45,21242,2,PTG
-14,0,"Grenoble, Gares",45,21242,3,VIFUN
-14,0,"Grenoble, Gares",45,21242,4,RIF
-14,0,"Grenoble, Gares",45,21242,5,VIFGR
-14,0,"Grenoble, Gares",45,21242,6,VIFCH
-14,0,"Grenoble, Gares",45,21242,7,VIFCI
-14,0,"Grenoble, Gares",45,21242,8,LVA
-14,0,"Grenoble, Gares",45,21242,9,VIFMA
-14,0,"Grenoble, Gares",45,21242,10,VIFG
-14,0,"Grenoble, Gares",45,21242,11,VIF
-14,0,"Grenoble, Gares",45,21242,12,VIFUR
-14,0,"Grenoble, Gares",45,21242,13,VIFGA
-14,0,"Grenoble, Gares",45,21242,14,PEL
-14,0,"Grenoble, Gares",45,21242,15,VAR
-14,0,"Grenoble, Gares",45,21242,16,VALOR
-14,0,"Grenoble, Gares",45,21242,17,RDPT
-14,0,"Grenoble, Gares",45,21242,18,SANG
-14,0,"Grenoble, Gares",45,21242,19,VAROC
-14,0,"Grenoble, Gares",45,21242,20,VAL
-14,0,"Grenoble, Gares",45,21242,21,VLI
-14,0,"Grenoble, Gares",45,21242,22,AL
-14,0,"Grenoble, Gares",45,21242,23,GAR
-14,1,"Le Gua, Les Saillants",50,21249,1,GAR
-14,1,"Le Gua, Les Saillants",50,21249,2,AL
-14,1,"Le Gua, Les Saillants",50,21249,3,VLI
-14,1,"Le Gua, Les Saillants",50,21249,4,VAL
-14,1,"Le Gua, Les Saillants",50,21249,5,VAROC
-14,1,"Le Gua, Les Saillants",50,21249,6,SANG
-14,1,"Le Gua, Les Saillants",50,21249,7,RDPT
-14,1,"Le Gua, Les Saillants",50,21249,8,VALOR
-14,1,"Le Gua, Les Saillants",50,21249,9,VAR
-14,1,"Le Gua, Les Saillants",50,21249,10,PEL
-14,1,"Le Gua, Les Saillants",50,21249,11,VIFGA2
-14,1,"Le Gua, Les Saillants",50,21249,12,VIFUR
-14,1,"Le Gua, Les Saillants",50,21249,13,VIF
-14,1,"Le Gua, Les Saillants",50,21249,14,VIFG
-14,1,"Le Gua, Les Saillants",50,21249,15,VIFMA
-14,1,"Le Gua, Les Saillants",50,21249,16,LVA
-14,1,"Le Gua, Les Saillants",50,21249,17,VIFCI
-14,1,"Le Gua, Les Saillants",50,21249,18,VIFCH
-14,1,"Le Gua, Les Saillants",50,21249,19,VIFGR
-14,1,"Le Gua, Les Saillants",50,21249,20,RIF
-14,1,"Le Gua, Les Saillants",50,21249,21,VIFUN
-14,1,"Le Gua, Les Saillants",50,21249,22,PTG
-14,1,"Le Gua, Les Saillants",50,21249,23,GUA
+14,0,"Grenoble, Gares",44,21245,1,GUA
+14,0,"Grenoble, Gares",44,21245,2,PTG
+14,0,"Grenoble, Gares",44,21245,3,VIFUN
+14,0,"Grenoble, Gares",44,21245,4,RIF
+14,0,"Grenoble, Gares",44,21245,5,VIFGR
+14,0,"Grenoble, Gares",44,21245,6,VIFCH
+14,0,"Grenoble, Gares",44,21245,7,VIFCI
+14,0,"Grenoble, Gares",44,21245,8,LVA
+14,0,"Grenoble, Gares",44,21245,9,VIFMA
+14,0,"Grenoble, Gares",44,21245,10,VIFG
+14,0,"Grenoble, Gares",44,21245,11,VIF
+14,0,"Grenoble, Gares",44,21245,12,VIFUR
+14,0,"Grenoble, Gares",44,21245,13,VIFGA
+14,0,"Grenoble, Gares",44,21245,14,PEL
+14,0,"Grenoble, Gares",44,21245,15,VAR
+14,0,"Grenoble, Gares",44,21245,16,VALOR
+14,0,"Grenoble, Gares",44,21245,17,RDPT
+14,0,"Grenoble, Gares",44,21245,18,SANG
+14,0,"Grenoble, Gares",44,21245,19,VAROC
+14,0,"Grenoble, Gares",44,21245,20,VAL
+14,0,"Grenoble, Gares",44,21245,21,VLI
+14,0,"Grenoble, Gares",44,21245,22,AL
+14,0,"Grenoble, Gares",44,21245,23,GAR
+14,1,"Le Gua, Les Saillants",50,21245,1,GAR
+14,1,"Le Gua, Les Saillants",50,21245,2,AL
+14,1,"Le Gua, Les Saillants",50,21245,3,VLI
+14,1,"Le Gua, Les Saillants",50,21245,4,VAL
+14,1,"Le Gua, Les Saillants",50,21245,5,VAROC
+14,1,"Le Gua, Les Saillants",50,21245,6,SANG
+14,1,"Le Gua, Les Saillants",50,21245,7,RDPT
+14,1,"Le Gua, Les Saillants",50,21245,8,VALOR
+14,1,"Le Gua, Les Saillants",50,21245,9,VAR
+14,1,"Le Gua, Les Saillants",50,21245,10,PEL
+14,1,"Le Gua, Les Saillants",50,21245,11,VIFGA
+14,1,"Le Gua, Les Saillants",50,21245,12,VIFUR
+14,1,"Le Gua, Les Saillants",50,21245,13,VIF
+14,1,"Le Gua, Les Saillants",50,21245,14,VIFG
+14,1,"Le Gua, Les Saillants",50,21245,15,VIFMA
+14,1,"Le Gua, Les Saillants",50,21245,16,LVA
+14,1,"Le Gua, Les Saillants",50,21245,17,VIFCI
+14,1,"Le Gua, Les Saillants",50,21245,18,VIFCH
+14,1,"Le Gua, Les Saillants",50,21245,19,VIFGR
+14,1,"Le Gua, Les Saillants",50,21245,20,RIF
+14,1,"Le Gua, Les Saillants",50,21245,21,VIFUN
+14,1,"Le Gua, Les Saillants",50,21245,22,PTG
+14,1,"Le Gua, Les Saillants",50,21245,23,GUA
 62,0,"Sarcenas, Pont du Croz",52,12922,1,NDM
 62,0,"Sarcenas, Pont du Croz",52,12922,2,STL
 62,0,"Sarcenas, Pont du Croz",52,12922,3,TRPTR
@@ -3709,6 +3683,40 @@ ligne,sens,destination,part,longueur_m,position,arret
 62,1,"Grenoble, Notre-Dame – Musée",50,13049,22,STL
 62,1,"Grenoble, Notre-Dame – Musée",50,13049,23,GRXJN
 62,1,"Grenoble, Notre-Dame – Musée",50,13049,24,NDM
+26,0,"Seyssins, Comboire",100,1283,1,CLM
+26,0,"Seyssins, Comboire",100,1283,2,GEO
+26,0,"Seyssins, Comboire",100,1283,3,DRAC
+26,0,"Seyssins, Comboire",100,1283,4,COM
+26,1,"Échirolles, Colonel Manhès",100,1568,1,COM
+26,1,"Échirolles, Colonel Manhès",100,1568,2,DRAC
+26,1,"Échirolles, Colonel Manhès",100,1568,3,BAY
+26,1,"Échirolles, Colonel Manhès",100,1568,4,CLM
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,1,GGU
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,2,JPS
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,3,VGN
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,4,BIO
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,5,CO
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,6,ALPI
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,7,FA
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,8,TA
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,9,NEB
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,10,MC
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,11,EVA
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,12,PJB
+30,0,"Saint-Martin-d'Hères, Étienne Grappe",100,5289,13,EGP
+30,1,"Gières, Gières Gare – Université",100,5289,1,EGP
+30,1,"Gières, Gières Gare – Université",100,5289,2,PJB
+30,1,"Gières, Gières Gare – Université",100,5289,3,EVA
+30,1,"Gières, Gières Gare – Université",100,5289,4,MC
+30,1,"Gières, Gières Gare – Université",100,5289,5,NEB
+30,1,"Gières, Gières Gare – Université",100,5289,6,TA
+30,1,"Gières, Gières Gare – Université",100,5289,7,FA
+30,1,"Gières, Gières Gare – Université",100,5289,8,ALPI
+30,1,"Gières, Gières Gare – Université",100,5289,9,CO
+30,1,"Gières, Gières Gare – Université",100,5289,10,BIO
+30,1,"Gières, Gières Gare – Université",100,5289,11,VGN
+30,1,"Gières, Gières Gare – Université",100,5289,12,JPS
+30,1,"Gières, Gières Gare – Université",100,5289,13,GGU
 31,0,"Fontanil-Cornillon, Palluel",100,11048,1,LMG
 31,0,"Fontanil-Cornillon, Palluel",100,11048,2,AAF
 31,0,"Fontanil-Cornillon, Palluel",100,11048,3,VLI

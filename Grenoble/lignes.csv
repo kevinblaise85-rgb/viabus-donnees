@@ -43,9 +43,9 @@ id,numero,nom,description,type,couleur,couleur_texte,boucle
 115,115,Grenoble / Grenoble André Argouges,,normale,78520D,FFFFFF,0
 122,122,Grenoble / Claix EREA,,normale,78520D,FFFFFF,0
 131,131,Le Sappey-en-Chartreuse / Corenc Collège Jules Flandrin,,normale,78520D,FFFFFF,0
-132,132,Sarcenas / Meylan Lycée du Gresivaudan (Parking),,normale,78520D,FFFFFF,0
+132,132,Sarcenas / Meylan Lycée du Grésivaudan (Parking),,normale,78520D,FFFFFF,0
 133,133,Saint-Ismier / Meylan Lionel Terray,,normale,78520D,FFFFFF,0
-134,134,Crolles / Meylan Lycée du Gresivaudan (Parking),,normale,78520D,FFFFFF,0
+134,134,Crolles / Meylan Lycée du Grésivaudan (Parking),,normale,78520D,FFFFFF,0
 141,141,Domène / Saint-Martin-d'Hères Pablo Neruda,,normale,78520D,FFFFFF,0
 142,142,Venon / Saint-Martin-d'Hères Pablo Neruda,,normale,78520D,FFFFFF,0
 143,143,Saint-Martin-d'Uriage / Saint-Martin-d'Hères Pablo Neruda,,normale,78520D,FFFFFF,0
@@ -122,4 +122,6 @@ id,numero,nom,description,type,couleur,couleur_texte,boucle
 10,C10,Échirolles Marie Curie / Bernin Cloyères,,normale,EF7C00,FFFFFF,0
 14,C14,St-Georges-de-Commiers Gare / Grenoble Gares,,normale,EF7C00,FFFFFF,0
 62,N62,Sarcenas Pont du Croz / Col de Porte / Grenoble Notre-Dame – Musée,,normale,81BA26,FFFFFF,0
+26,NAV7,Échirolles Colonel Manhès / Échirolles Comboire,,normale,F5D24D,000000,0
+30,NAVD,Grenoble Gares / Saint-Martin-d'Hères Étienne Grappe,,normale,DE9917,FFFFFF,0
 31,NAVE,Grenoble Louise Michel / Fontanil-Cornillon Palluel,,normale,533786,FFFFFF,0

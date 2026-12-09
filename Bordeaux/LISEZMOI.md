@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau TBM (Bor
 - **Source** : TBM / Bordeaux Métropole, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/offres-de-services-bus-tram-et-scolaire-au-format-gtfs-netex-gtfs-rt-siri-lite
 - **Licence de la source** : Licence Ouverte (Etalab) — https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-- **Extraction** : 2026-11-17
-- **Contenu** : 119 lignes de bus, 1991 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 119 lignes de bus, 1983 arrêts regroupés
 
 ## Licence de cette base
 

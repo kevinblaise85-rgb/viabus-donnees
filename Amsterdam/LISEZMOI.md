@@ -15,5 +15,5 @@ extrait le 2026-11-18. Cette base dérivée est mise à disposition sous la mêm
 Seulement des choix et des simplifications, jamais d'invention : cours d'eau (rivières, canaux), plans d'eau d'au moins 1 ha,
 parcs d'au moins 3 ha, contours simplifiés à 25 m, découpés au cadre de la carte du jeu et en triangles ;
 au plus 12 monuments ayant une fiche Wikidata, à moins de 450 m d'un arrêt, classés par nombre d'articles Wikipédia (toutes langues).
-Contenu : 2572 cours d'eau, 80 plans d'eau, 108 parcs, 12 monuments
+Contenu : 2522 cours d'eau, 80 plans d'eau, 104 parcs, 12 monuments
 (propriété `osm` = élément OpenStreetMap d'origine).

@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau Tisséo 
 - **Source** : Tisséo / Toulouse Métropole, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/tisseo-reseau-transport-urbain-toulousain
 - **Licence de la source** : ODbL (Open Database License) — https://opendatacommons.org/licenses/odbl/
-- **Extraction** : 2026-11-17
-- **Contenu** : 119 lignes de bus, 1815 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 121 lignes de bus, 1820 arrêts regroupés
 
 ## Licence de cette base
 

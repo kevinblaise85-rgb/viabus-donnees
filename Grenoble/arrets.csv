@@ -195,7 +195,7 @@ GDG,"Eybens, Général de Gaulle",,45.16202,5.74422
 ILYA,"Eybens, L'Iliade",,45.14704,5.74552
 EBN,"Eybens, Le Bourg",,45.14787,5.75117
 CRET,"Eybens, Le Crêt",,45.14385,5.74856
-VRD,"Eybens, Le Verderet, Régulation",,45.14706,5.75453
+VRD,"Eybens, Le Verderet – Régulation",,45.14706,5.75453
 SJV,"Eybens, Les Javaux",,45.15022,5.74965
 RUIR,"Eybens, Les Ruires – Boétie",,45.14934,5.74118
 SAUL,"Eybens, Les Saules",,45.16226,5.74155
@@ -241,6 +241,7 @@ GISON,"Gières, Le Sonnant",,45.18151,5.7821
 GITER,"Gières, Les Terrats",,45.16903,5.79312
 GIPIE,"Gières, Pied de Gières",,45.18384,5.79852
 PRJR,"Gières, Place de la République",,45.18209,5.79267
+JPS,"Gières, Plaine des Sports",,45.18769,5.78456
 PV,"Gières, Pont de Venon",,45.17773,5.79016
 MHROS,"Gières, Roseraie",,45.17899,5.78101
 BIO,"Gières, Université – Biologie",,45.19177,5.77545
@@ -477,7 +478,6 @@ BOT,"Meylan, Gué du Boutet",,45.2287,5.78472
 ANMA,"Meylan, Haut-Meylan",,45.21814,5.77863
 LCB,"Meylan, La Carronnerie Basse",,45.20104,5.75842
 DET,"Meylan, La Détourbe",,45.22336,5.79358
-MEFLO,"Meylan, La Foy",,45.21696,5.77602
 REV,"Meylan, La Revirée",,45.2075,5.76789
 TRE,"Meylan, La Treille",,45.22633,5.79113
 BEA,"Meylan, Les Béalières",,45.21141,5.79144
@@ -487,7 +487,7 @@ MRR,"Meylan, Les Mûriers",,45.21554,5.77956
 TER,"Meylan, Lionel Terray",,45.20995,5.76696
 LYC,"Meylan, Lycée du Grésivaudan",,45.21356,5.78086
 BACH,"Meylan, Lycée du Grésivaudan – Bachais",,45.2141,5.77908
-LGP,"Meylan, Lycée du Gresivaudan parking",,45.2146,5.78092
+LGP,"Meylan, Lycée du Grésivaudan (parking)",,45.2146,5.78092
 MUS,"Meylan, Maison de la Musique",,45.20978,5.78192
 MAC,"Meylan, Malacher",,45.21123,5.78717
 MO,"Meylan, Maupertuis",,45.21285,5.79719
@@ -631,6 +631,7 @@ CAS,"Saint-Martin-d'Hères, Edmond Rostand",,45.17443,5.7543
 EVA,"Saint-Martin-d'Hères, Édouard Vaillant",,45.17914,5.75522
 MHELS,"Saint-Martin-d'Hères, Elsa triolet",,45.17956,5.77014
 EGP,"Saint-Martin-d'Hères, Étienne Grappe",,45.17215,5.75754
+FA,"Saint-Martin-d'Hères, Gabriel Fauré – MUSE",,45.19232,5.76464
 MHGAL,"Saint-Martin-d'Hères, Galochère",,45.17874,5.77318
 MHGAY,"Saint-Martin-d'Hères, Gay",,45.18464,5.75135
 MHGLA,"Saint-Martin-d'Hères, Glaïeuls",,45.16985,5.7638
@@ -643,6 +644,7 @@ ALPI,"Saint-Martin-d'Hères, Les Alpilles",,45.18851,5.76934
 MC,"Saint-Martin-d'Hères, Maison Communale",,45.18412,5.75421
 NEB,"Saint-Martin-d'Hères, Neyrpic – Belledonne",,45.18662,5.75739
 NED,"Saint-Martin-d'Hères, Pablo Neruda",,45.17409,5.7612
+PJB,"Saint-Martin-d'Hères, Parc Jo Blanchon",,45.17538,5.75723
 MHPED,"Saint-Martin-d'Hères, Paul Eluard",,45.16543,5.74805
 MHPER,"Saint-Martin-d'Hères, Péri – Brossolette",,45.18769,5.75156
 MHPLI,"Saint-Martin-d'Hères, Pierre Loti",,45.16665,5.7465
@@ -653,6 +655,8 @@ POT,"Saint-Martin-d'Hères, Potié",,45.17088,5.75851
 ROH,"Saint-Martin-d'Hères, Rocheplane",,45.17828,5.76233
 SMV,"Saint-Martin-d'Hères, Saint Martin d'Hères Village",,45.16503,5.76541
 BIB,"Saint-Martin-d'Hères, Université – Bibliothèques",,45.19197,5.7709
+CO,"Saint-Martin-d'Hères, Université – Condillac",,45.18934,5.77443
+TA,"Saint-Martin-d'Hères, Université – Les Taillées",,45.19229,5.7579
 MHZEH,"Saint-Martin-d'Hères, Zella Mehlis",,45.1673,5.75387
 SMUAEV,"Saint-Martin-d'Uriage, Ancienne ecole de Villeneuve",,45.14783,5.81785
 CDCH,"Saint-Martin-d'Uriage, Carrefour de Chamrousse",,45.15517,5.84032
@@ -762,7 +766,7 @@ COLFLE,"Sassenage, Collège Fleming",,45.203,5.66946
 SASPO,"Sassenage, Complexe Sportif",,45.21141,5.67264
 SAFBT,"Sassenage, François Blumet",,45.20999,5.67661
 SAHAM,"Sassenage, Hameau de Fontaine",,45.20497,5.66731
-OVA,"Sassenage, L'Ovalie, Régulation",,45.20948,5.66738
+OVA,"Sassenage, L'Ovalie – Régulation",,45.20948,5.66738
 DENT,"Sassenage, La Dent du Loup",,45.21288,5.64581
 SAROL,"Sassenage, La Rollandière",,45.21493,5.66118
 SAGUA,"Sassenage, Le Gua",,45.20972,5.6644
@@ -915,7 +919,6 @@ ALG,"Vif, Allée des Granges",,45.0579,5.68483
 MASE,"Vif, Collège le Masségu",,45.05229,5.6719
 RYE,"Vif, Ecole Reymure",,45.06912,5.69335
 VIFJAC,"Vif, Jacobins",,45.06451,5.69131
-VIFGA2,"Vif, L'Oriel",,45.06317,5.6693
 VIFUN,"Vif, L'Usine Nord",,45.02993,5.65281
 VIFCI,"Vif, La Cime du Bourg",,45.04818,5.66743
 VIFGR,"Vif, La Grange",,45.03949,5.66146
@@ -928,7 +931,7 @@ PBR,"Vif, Le Petit Brion",,45.06226,5.69014
 PTG,"Vif, Le Pont de Genevrey",,45.0282,5.65146
 REF,"Vif, Le Refuge",,45.07318,5.69837
 RIF,"Vif, Le Rif",,45.03243,5.65566
-VIFGA,"Vif, Les Garcins",,45.06459,5.67056
+VIFGA,"Vif, Les Garcins",,45.06388,5.66993
 MAGA,"Vif, Mas Garni",,45.0607,5.68803
 VIFG,"Vif, Rivalta",,45.05298,5.67723
 VIFSAC,"Vif, Rue de la Sacristie",,45.07073,5.69529

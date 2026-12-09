@@ -1,31 +1,31 @@
 ligne,sens,destination,part,longueur_m,position,arret
-line:142,0,Oncopole Courrière,100,7433,1,stop_area:SA_275
-line:142,0,Oncopole Courrière,100,7433,2,stop_area:SA_339
-line:142,0,Oncopole Courrière,100,7433,3,stop_area:SA_189
-line:142,0,Oncopole Courrière,100,7433,4,stop_area:SA_1899
-line:142,0,Oncopole Courrière,100,7433,5,stop_area:SA_308
-line:142,0,Oncopole Courrière,100,7433,6,stop_area:SA_634
-line:142,0,Oncopole Courrière,100,7433,7,stop_area:SA_1311
-line:142,0,Oncopole Courrière,100,7433,8,stop_area:SA_1920
-line:142,0,Oncopole Courrière,100,7433,9,stop_area:SA_4
-line:142,0,Oncopole Courrière,100,7433,10,stop_area:SA_2301
-line:142,0,Oncopole Courrière,100,7433,11,stop_area:SA_943
-line:142,0,Oncopole Courrière,100,7433,12,stop_area:SA_1765
-line:142,0,Oncopole Courrière,100,7433,13,stop_area:SA_1805
-line:142,0,Oncopole Courrière,100,7433,14,stop_area:SA_553
-line:142,0,Oncopole Courrière,100,7433,15,stop_area:SA_89
-line:142,0,Oncopole Courrière,100,7433,16,stop_area:SA_837
-line:142,0,Oncopole Courrière,100,7433,17,stop_area:SA_1572
-line:142,0,Oncopole Courrière,100,7433,18,stop_area:SA_1398
-line:142,0,Oncopole Courrière,100,7433,19,stop_area:SA_415
-line:142,0,Oncopole Courrière,100,7433,20,stop_area:SA_517
-line:142,0,Oncopole Courrière,100,7433,21,stop_area:SA_1479
-line:142,0,Oncopole Courrière,100,7433,22,stop_area:SA_1898
-line:142,0,Oncopole Courrière,100,7433,23,stop_area:SA_834
-line:142,0,Oncopole Courrière,100,7433,24,stop_area:SA_84
-line:142,0,Oncopole Courrière,100,7433,25,stop_area:SA_1377
-line:142,0,Oncopole Courrière,100,7433,26,stop_area:SA_2437
-line:142,0,Oncopole Courrière,100,7433,27,stop_area:SA_1951
+line:142,0,Oncopole Courrière,100,7453,1,stop_area:SA_275
+line:142,0,Oncopole Courrière,100,7453,2,stop_area:SA_339
+line:142,0,Oncopole Courrière,100,7453,3,stop_area:SA_189
+line:142,0,Oncopole Courrière,100,7453,4,stop_area:SA_1899
+line:142,0,Oncopole Courrière,100,7453,5,stop_area:SA_308
+line:142,0,Oncopole Courrière,100,7453,6,stop_area:SA_634
+line:142,0,Oncopole Courrière,100,7453,7,stop_area:SA_1311
+line:142,0,Oncopole Courrière,100,7453,8,stop_area:SA_1920
+line:142,0,Oncopole Courrière,100,7453,9,stop_area:SA_4
+line:142,0,Oncopole Courrière,100,7453,10,stop_area:SA_2301
+line:142,0,Oncopole Courrière,100,7453,11,stop_area:SA_943
+line:142,0,Oncopole Courrière,100,7453,12,stop_area:SA_1765
+line:142,0,Oncopole Courrière,100,7453,13,stop_area:SA_1805
+line:142,0,Oncopole Courrière,100,7453,14,stop_area:SA_553
+line:142,0,Oncopole Courrière,100,7453,15,stop_area:SA_89
+line:142,0,Oncopole Courrière,100,7453,16,stop_area:SA_837
+line:142,0,Oncopole Courrière,100,7453,17,stop_area:SA_1572
+line:142,0,Oncopole Courrière,100,7453,18,stop_area:SA_1398
+line:142,0,Oncopole Courrière,100,7453,19,stop_area:SA_415
+line:142,0,Oncopole Courrière,100,7453,20,stop_area:SA_517
+line:142,0,Oncopole Courrière,100,7453,21,stop_area:SA_1479
+line:142,0,Oncopole Courrière,100,7453,22,stop_area:SA_1898
+line:142,0,Oncopole Courrière,100,7453,23,stop_area:SA_834
+line:142,0,Oncopole Courrière,100,7453,24,stop_area:SA_84
+line:142,0,Oncopole Courrière,100,7453,25,stop_area:SA_1377
+line:142,0,Oncopole Courrière,100,7453,26,stop_area:SA_2437
+line:142,0,Oncopole Courrière,100,7453,27,stop_area:SA_1951
 line:142,1,St Cyprien - République,100,7401,1,stop_area:SA_1951
 line:142,1,St Cyprien - République,100,7401,2,stop_area:SA_2437
 line:142,1,St Cyprien - République,100,7401,3,stop_area:SA_1377
@@ -102,42 +102,42 @@ line:8,1,Jeanne d'Arc,100,7986,21,stop_area:SA_425
 line:8,1,Jeanne d'Arc,100,7986,22,stop_area:SA_76
 line:8,1,Jeanne d'Arc,100,7986,23,stop_area:SA_1707
 line:8,1,Jeanne d'Arc,100,7986,24,stop_area:SA_1546
-line:143,0,Arènes,91,5959,1,stop_area:SA_206
-line:143,0,Arènes,91,5959,2,stop_area:SA_557
-line:143,0,Arènes,91,5959,3,stop_area:SA_903
-line:143,0,Arènes,91,5959,4,stop_area:SA_1412
-line:143,0,Arènes,91,5959,5,stop_area:SA_1102
-line:143,0,Arènes,91,5959,6,stop_area:SA_444
-line:143,0,Arènes,91,5959,7,stop_area:SA_1102
-line:143,0,Arènes,91,5959,8,stop_area:SA_1776
-line:143,0,Arènes,91,5959,9,stop_area:SA_1037
-line:143,0,Arènes,91,5959,10,stop_area:SA_192
-line:143,0,Arènes,91,5959,11,stop_area:SA_1420
-line:143,0,Arènes,91,5959,12,stop_area:SA_860
-line:143,0,Arènes,91,5959,13,stop_area:SA_1792
-line:143,0,Arènes,91,5959,14,stop_area:SA_259
-line:143,0,Arènes,91,5959,15,stop_area:SA_1292
-line:143,0,Arènes,91,5959,16,stop_area:SA_1041
-line:143,0,Arènes,91,5959,17,stop_area:SA_468
-line:143,0,Arènes,91,5959,18,stop_area:SA_364
-line:143,1,Basso Cambo,92,5959,1,stop_area:SA_364
-line:143,1,Basso Cambo,92,5959,2,stop_area:SA_468
-line:143,1,Basso Cambo,92,5959,3,stop_area:SA_1041
-line:143,1,Basso Cambo,92,5959,4,stop_area:SA_1292
-line:143,1,Basso Cambo,92,5959,5,stop_area:SA_259
-line:143,1,Basso Cambo,92,5959,6,stop_area:SA_1792
-line:143,1,Basso Cambo,92,5959,7,stop_area:SA_860
-line:143,1,Basso Cambo,92,5959,8,stop_area:SA_1420
-line:143,1,Basso Cambo,92,5959,9,stop_area:SA_192
-line:143,1,Basso Cambo,92,5959,10,stop_area:SA_1037
-line:143,1,Basso Cambo,92,5959,11,stop_area:SA_1776
-line:143,1,Basso Cambo,92,5959,12,stop_area:SA_1102
-line:143,1,Basso Cambo,92,5959,13,stop_area:SA_444
-line:143,1,Basso Cambo,92,5959,14,stop_area:SA_1102
-line:143,1,Basso Cambo,92,5959,15,stop_area:SA_1412
-line:143,1,Basso Cambo,92,5959,16,stop_area:SA_903
-line:143,1,Basso Cambo,92,5959,17,stop_area:SA_557
-line:143,1,Basso Cambo,92,5959,18,stop_area:SA_206
+line:143,0,Arènes,90,5959,1,stop_area:SA_206
+line:143,0,Arènes,90,5959,2,stop_area:SA_557
+line:143,0,Arènes,90,5959,3,stop_area:SA_903
+line:143,0,Arènes,90,5959,4,stop_area:SA_1412
+line:143,0,Arènes,90,5959,5,stop_area:SA_1102
+line:143,0,Arènes,90,5959,6,stop_area:SA_444
+line:143,0,Arènes,90,5959,7,stop_area:SA_1102
+line:143,0,Arènes,90,5959,8,stop_area:SA_1776
+line:143,0,Arènes,90,5959,9,stop_area:SA_1037
+line:143,0,Arènes,90,5959,10,stop_area:SA_192
+line:143,0,Arènes,90,5959,11,stop_area:SA_1420
+line:143,0,Arènes,90,5959,12,stop_area:SA_860
+line:143,0,Arènes,90,5959,13,stop_area:SA_1792
+line:143,0,Arènes,90,5959,14,stop_area:SA_259
+line:143,0,Arènes,90,5959,15,stop_area:SA_1292
+line:143,0,Arènes,90,5959,16,stop_area:SA_1041
+line:143,0,Arènes,90,5959,17,stop_area:SA_468
+line:143,0,Arènes,90,5959,18,stop_area:SA_364
+line:143,1,Basso Cambo,91,5959,1,stop_area:SA_364
+line:143,1,Basso Cambo,91,5959,2,stop_area:SA_468
+line:143,1,Basso Cambo,91,5959,3,stop_area:SA_1041
+line:143,1,Basso Cambo,91,5959,4,stop_area:SA_1292
+line:143,1,Basso Cambo,91,5959,5,stop_area:SA_259
+line:143,1,Basso Cambo,91,5959,6,stop_area:SA_1792
+line:143,1,Basso Cambo,91,5959,7,stop_area:SA_860
+line:143,1,Basso Cambo,91,5959,8,stop_area:SA_1420
+line:143,1,Basso Cambo,91,5959,9,stop_area:SA_192
+line:143,1,Basso Cambo,91,5959,10,stop_area:SA_1037
+line:143,1,Basso Cambo,91,5959,11,stop_area:SA_1776
+line:143,1,Basso Cambo,91,5959,12,stop_area:SA_1102
+line:143,1,Basso Cambo,91,5959,13,stop_area:SA_444
+line:143,1,Basso Cambo,91,5959,14,stop_area:SA_1102
+line:143,1,Basso Cambo,91,5959,15,stop_area:SA_1412
+line:143,1,Basso Cambo,91,5959,16,stop_area:SA_903
+line:143,1,Basso Cambo,91,5959,17,stop_area:SA_557
+line:143,1,Basso Cambo,91,5959,18,stop_area:SA_206
 line:10,0,Argoulets,100,3369,1,stop_area:SA_1298
 line:10,0,Argoulets,100,3369,2,stop_area:SA_61
 line:10,0,Argoulets,100,3369,3,stop_area:SA_1698
@@ -197,71 +197,71 @@ line:12,1,Balma-Gramont,98,9552,15,stop_area:SA_1553
 line:12,1,Balma-Gramont,98,9552,16,stop_area:SA_1441
 line:12,1,Balma-Gramont,98,9552,17,stop_area:SA_902
 line:12,1,Balma-Gramont,98,9552,18,stop_area:SA_1068
-line:72,0,Colomiers Airbus,91,12564,1,stop_area:SA_206
-line:72,0,Colomiers Airbus,91,12564,2,stop_area:SA_557
-line:72,0,Colomiers Airbus,91,12564,3,stop_area:SA_1369
-line:72,0,Colomiers Airbus,91,12564,4,stop_area:SA_2422
-line:72,0,Colomiers Airbus,91,12564,5,stop_area:SA_1944
-line:72,0,Colomiers Airbus,91,12564,6,stop_area:SA_1000
-line:72,0,Colomiers Airbus,91,12564,7,stop_area:SA_1105
-line:72,0,Colomiers Airbus,91,12564,8,stop_area:SA_1274
-line:72,0,Colomiers Airbus,91,12564,9,stop_area:SA_1875
-line:72,0,Colomiers Airbus,91,12564,10,stop_area:SA_167
-line:72,0,Colomiers Airbus,91,12564,11,stop_area:SA_514
-line:72,0,Colomiers Airbus,91,12564,12,stop_area:SA_1410
-line:72,0,Colomiers Airbus,91,12564,13,stop_area:SA_1710
-line:72,0,Colomiers Airbus,91,12564,14,stop_area:SA_39
-line:72,0,Colomiers Airbus,91,12564,15,stop_area:SA_1339
-line:72,0,Colomiers Airbus,91,12564,16,stop_area:SA_5
-line:72,0,Colomiers Airbus,91,12564,17,stop_area:SA_1620
-line:72,0,Colomiers Airbus,91,12564,18,stop_area:SA_1219
-line:72,0,Colomiers Airbus,91,12564,19,stop_area:SA_1508
-line:72,0,Colomiers Airbus,91,12564,20,stop_area:SA_1172
-line:72,0,Colomiers Airbus,91,12564,21,stop_area:SA_591
-line:72,0,Colomiers Airbus,91,12564,22,stop_area:SA_1084
-line:72,0,Colomiers Airbus,91,12564,23,stop_area:SA_1060
-line:72,0,Colomiers Airbus,91,12564,24,stop_area:SA_1642
-line:72,0,Colomiers Airbus,91,12564,25,stop_area:SA_1539
-line:72,0,Colomiers Airbus,91,12564,26,stop_area:SA_713
-line:72,0,Colomiers Airbus,91,12564,27,stop_area:SA_1187
-line:72,0,Colomiers Airbus,91,12564,28,stop_area:SA_1248
-line:72,0,Colomiers Airbus,91,12564,29,stop_area:SA_1998
-line:72,0,Colomiers Airbus,91,12564,30,stop_area:SA_2000
-line:72,0,Colomiers Airbus,91,12564,31,stop_area:SA_1860
-line:72,0,Colomiers Airbus,91,12564,32,stop_area:SA_971
-line:72,0,Colomiers Airbus,91,12564,33,stop_area:SA_482
-line:72,1,Basso Cambo,91,12517,1,stop_area:SA_482
-line:72,1,Basso Cambo,91,12517,2,stop_area:SA_971
-line:72,1,Basso Cambo,91,12517,3,stop_area:SA_1860
-line:72,1,Basso Cambo,91,12517,4,stop_area:SA_2000
-line:72,1,Basso Cambo,91,12517,5,stop_area:SA_1998
-line:72,1,Basso Cambo,91,12517,6,stop_area:SA_1187
-line:72,1,Basso Cambo,91,12517,7,stop_area:SA_713
-line:72,1,Basso Cambo,91,12517,8,stop_area:SA_1539
-line:72,1,Basso Cambo,91,12517,9,stop_area:SA_1642
-line:72,1,Basso Cambo,91,12517,10,stop_area:SA_1060
-line:72,1,Basso Cambo,91,12517,11,stop_area:SA_1084
-line:72,1,Basso Cambo,91,12517,12,stop_area:SA_591
-line:72,1,Basso Cambo,91,12517,13,stop_area:SA_1172
-line:72,1,Basso Cambo,91,12517,14,stop_area:SA_1508
-line:72,1,Basso Cambo,91,12517,15,stop_area:SA_1219
-line:72,1,Basso Cambo,91,12517,16,stop_area:SA_1620
-line:72,1,Basso Cambo,91,12517,17,stop_area:SA_5
-line:72,1,Basso Cambo,91,12517,18,stop_area:SA_1339
-line:72,1,Basso Cambo,91,12517,19,stop_area:SA_39
-line:72,1,Basso Cambo,91,12517,20,stop_area:SA_1710
-line:72,1,Basso Cambo,91,12517,21,stop_area:SA_1410
-line:72,1,Basso Cambo,91,12517,22,stop_area:SA_514
-line:72,1,Basso Cambo,91,12517,23,stop_area:SA_167
-line:72,1,Basso Cambo,91,12517,24,stop_area:SA_1875
-line:72,1,Basso Cambo,91,12517,25,stop_area:SA_1274
-line:72,1,Basso Cambo,91,12517,26,stop_area:SA_1105
-line:72,1,Basso Cambo,91,12517,27,stop_area:SA_1000
-line:72,1,Basso Cambo,91,12517,28,stop_area:SA_1944
-line:72,1,Basso Cambo,91,12517,29,stop_area:SA_2422
-line:72,1,Basso Cambo,91,12517,30,stop_area:SA_1369
-line:72,1,Basso Cambo,91,12517,31,stop_area:SA_557
-line:72,1,Basso Cambo,91,12517,32,stop_area:SA_206
+line:72,0,Colomiers Airbus,89,12564,1,stop_area:SA_206
+line:72,0,Colomiers Airbus,89,12564,2,stop_area:SA_557
+line:72,0,Colomiers Airbus,89,12564,3,stop_area:SA_1369
+line:72,0,Colomiers Airbus,89,12564,4,stop_area:SA_2422
+line:72,0,Colomiers Airbus,89,12564,5,stop_area:SA_1944
+line:72,0,Colomiers Airbus,89,12564,6,stop_area:SA_1000
+line:72,0,Colomiers Airbus,89,12564,7,stop_area:SA_1105
+line:72,0,Colomiers Airbus,89,12564,8,stop_area:SA_1274
+line:72,0,Colomiers Airbus,89,12564,9,stop_area:SA_1875
+line:72,0,Colomiers Airbus,89,12564,10,stop_area:SA_167
+line:72,0,Colomiers Airbus,89,12564,11,stop_area:SA_514
+line:72,0,Colomiers Airbus,89,12564,12,stop_area:SA_1410
+line:72,0,Colomiers Airbus,89,12564,13,stop_area:SA_1710
+line:72,0,Colomiers Airbus,89,12564,14,stop_area:SA_39
+line:72,0,Colomiers Airbus,89,12564,15,stop_area:SA_1339
+line:72,0,Colomiers Airbus,89,12564,16,stop_area:SA_5
+line:72,0,Colomiers Airbus,89,12564,17,stop_area:SA_1620
+line:72,0,Colomiers Airbus,89,12564,18,stop_area:SA_1219
+line:72,0,Colomiers Airbus,89,12564,19,stop_area:SA_1508
+line:72,0,Colomiers Airbus,89,12564,20,stop_area:SA_1172
+line:72,0,Colomiers Airbus,89,12564,21,stop_area:SA_591
+line:72,0,Colomiers Airbus,89,12564,22,stop_area:SA_1084
+line:72,0,Colomiers Airbus,89,12564,23,stop_area:SA_1060
+line:72,0,Colomiers Airbus,89,12564,24,stop_area:SA_1642
+line:72,0,Colomiers Airbus,89,12564,25,stop_area:SA_1539
+line:72,0,Colomiers Airbus,89,12564,26,stop_area:SA_713
+line:72,0,Colomiers Airbus,89,12564,27,stop_area:SA_1187
+line:72,0,Colomiers Airbus,89,12564,28,stop_area:SA_1248
+line:72,0,Colomiers Airbus,89,12564,29,stop_area:SA_1998
+line:72,0,Colomiers Airbus,89,12564,30,stop_area:SA_2000
+line:72,0,Colomiers Airbus,89,12564,31,stop_area:SA_1860
+line:72,0,Colomiers Airbus,89,12564,32,stop_area:SA_971
+line:72,0,Colomiers Airbus,89,12564,33,stop_area:SA_482
+line:72,1,Basso Cambo,90,12517,1,stop_area:SA_482
+line:72,1,Basso Cambo,90,12517,2,stop_area:SA_971
+line:72,1,Basso Cambo,90,12517,3,stop_area:SA_1860
+line:72,1,Basso Cambo,90,12517,4,stop_area:SA_2000
+line:72,1,Basso Cambo,90,12517,5,stop_area:SA_1998
+line:72,1,Basso Cambo,90,12517,6,stop_area:SA_1187
+line:72,1,Basso Cambo,90,12517,7,stop_area:SA_713
+line:72,1,Basso Cambo,90,12517,8,stop_area:SA_1539
+line:72,1,Basso Cambo,90,12517,9,stop_area:SA_1642
+line:72,1,Basso Cambo,90,12517,10,stop_area:SA_1060
+line:72,1,Basso Cambo,90,12517,11,stop_area:SA_1084
+line:72,1,Basso Cambo,90,12517,12,stop_area:SA_591
+line:72,1,Basso Cambo,90,12517,13,stop_area:SA_1172
+line:72,1,Basso Cambo,90,12517,14,stop_area:SA_1508
+line:72,1,Basso Cambo,90,12517,15,stop_area:SA_1219
+line:72,1,Basso Cambo,90,12517,16,stop_area:SA_1620
+line:72,1,Basso Cambo,90,12517,17,stop_area:SA_5
+line:72,1,Basso Cambo,90,12517,18,stop_area:SA_1339
+line:72,1,Basso Cambo,90,12517,19,stop_area:SA_39
+line:72,1,Basso Cambo,90,12517,20,stop_area:SA_1710
+line:72,1,Basso Cambo,90,12517,21,stop_area:SA_1410
+line:72,1,Basso Cambo,90,12517,22,stop_area:SA_514
+line:72,1,Basso Cambo,90,12517,23,stop_area:SA_167
+line:72,1,Basso Cambo,90,12517,24,stop_area:SA_1875
+line:72,1,Basso Cambo,90,12517,25,stop_area:SA_1274
+line:72,1,Basso Cambo,90,12517,26,stop_area:SA_1105
+line:72,1,Basso Cambo,90,12517,27,stop_area:SA_1000
+line:72,1,Basso Cambo,90,12517,28,stop_area:SA_1944
+line:72,1,Basso Cambo,90,12517,29,stop_area:SA_2422
+line:72,1,Basso Cambo,90,12517,30,stop_area:SA_1369
+line:72,1,Basso Cambo,90,12517,31,stop_area:SA_557
+line:72,1,Basso Cambo,90,12517,32,stop_area:SA_206
 line:74,0,La Terrasse,100,6201,1,stop_area:SA_1546
 line:74,0,La Terrasse,100,6201,2,stop_area:SA_1707
 line:74,0,La Terrasse,100,6201,3,stop_area:SA_76
@@ -374,66 +374,66 @@ line:90,1,Oncopole Courrière,100,12974,28,stop_area:SA_466
 line:90,1,Oncopole Courrière,100,12974,29,stop_area:SA_1377
 line:90,1,Oncopole Courrière,100,12974,30,stop_area:SA_2437
 line:90,1,Oncopole Courrière,100,12974,31,stop_area:SA_1951
-line:75,0,Montberon,81,10972,1,stop_area:SA_1298
-line:75,0,Montberon,81,10972,2,stop_area:SA_1141
-line:75,0,Montberon,81,10972,3,stop_area:SA_2441
-line:75,0,Montberon,81,10972,4,stop_area:SA_2442
-line:75,0,Montberon,81,10972,5,stop_area:SA_2440
-line:75,0,Montberon,81,10972,6,stop_area:SA_670
-line:75,0,Montberon,81,10972,7,stop_area:SA_126
-line:75,0,Montberon,81,10972,8,stop_area:SA_525
-line:75,0,Montberon,81,10972,9,stop_area:SA_1447
-line:75,0,Montberon,81,10972,10,stop_area:SA_684
-line:75,0,Montberon,81,10972,11,stop_area:SA_345
-line:75,0,Montberon,81,10972,12,stop_area:SA_1629
-line:75,0,Montberon,81,10972,13,stop_area:SA_2476
-line:75,0,Montberon,81,10972,14,stop_area:SA_2469
-line:75,0,Montberon,81,10972,15,stop_area:SA_568
-line:75,0,Montberon,81,10972,16,stop_area:SA_24
-line:75,0,Montberon,81,10972,17,stop_area:SA_820
-line:75,0,Montberon,81,10972,18,stop_area:SA_1930
-line:75,0,Montberon,81,10972,19,stop_area:SA_1979
-line:75,0,Montberon,81,10972,20,stop_area:SA_803
-line:75,0,Montberon,81,10972,21,stop_area:SA_1190
-line:75,0,Montberon,81,10972,22,stop_area:SA_1180
-line:75,0,Montberon,81,10972,23,stop_area:SA_342
-line:75,0,Montberon,81,10972,24,stop_area:SA_374
-line:75,0,Montberon,81,10972,25,stop_area:SA_829
-line:75,0,Montberon,81,10972,26,stop_area:SA_1641
-line:75,0,Montberon,81,10972,27,stop_area:SA_1458
-line:75,0,Montberon,81,10972,28,stop_area:SA_852
-line:75,0,Montberon,81,10972,29,stop_area:SA_487
-line:75,0,Montberon,81,10972,30,stop_area:SA_643
-line:75,1,Borderouge,81,10975,1,stop_area:SA_643
-line:75,1,Borderouge,81,10975,2,stop_area:SA_487
-line:75,1,Borderouge,81,10975,3,stop_area:SA_852
-line:75,1,Borderouge,81,10975,4,stop_area:SA_1458
-line:75,1,Borderouge,81,10975,5,stop_area:SA_1641
-line:75,1,Borderouge,81,10975,6,stop_area:SA_829
-line:75,1,Borderouge,81,10975,7,stop_area:SA_374
-line:75,1,Borderouge,81,10975,8,stop_area:SA_342
-line:75,1,Borderouge,81,10975,9,stop_area:SA_1180
-line:75,1,Borderouge,81,10975,10,stop_area:SA_1190
-line:75,1,Borderouge,81,10975,11,stop_area:SA_803
-line:75,1,Borderouge,81,10975,12,stop_area:SA_1979
-line:75,1,Borderouge,81,10975,13,stop_area:SA_1930
-line:75,1,Borderouge,81,10975,14,stop_area:SA_820
-line:75,1,Borderouge,81,10975,15,stop_area:SA_24
-line:75,1,Borderouge,81,10975,16,stop_area:SA_568
-line:75,1,Borderouge,81,10975,17,stop_area:SA_2475
-line:75,1,Borderouge,81,10975,18,stop_area:SA_2476
-line:75,1,Borderouge,81,10975,19,stop_area:SA_1629
-line:75,1,Borderouge,81,10975,20,stop_area:SA_345
-line:75,1,Borderouge,81,10975,21,stop_area:SA_684
-line:75,1,Borderouge,81,10975,22,stop_area:SA_1447
-line:75,1,Borderouge,81,10975,23,stop_area:SA_525
-line:75,1,Borderouge,81,10975,24,stop_area:SA_126
-line:75,1,Borderouge,81,10975,25,stop_area:SA_670
-line:75,1,Borderouge,81,10975,26,stop_area:SA_2440
-line:75,1,Borderouge,81,10975,27,stop_area:SA_2442
-line:75,1,Borderouge,81,10975,28,stop_area:SA_2441
-line:75,1,Borderouge,81,10975,29,stop_area:SA_1141
-line:75,1,Borderouge,81,10975,30,stop_area:SA_1298
+line:75,0,Montberon,88,10972,1,stop_area:SA_1298
+line:75,0,Montberon,88,10972,2,stop_area:SA_1141
+line:75,0,Montberon,88,10972,3,stop_area:SA_2441
+line:75,0,Montberon,88,10972,4,stop_area:SA_2442
+line:75,0,Montberon,88,10972,5,stop_area:SA_2440
+line:75,0,Montberon,88,10972,6,stop_area:SA_670
+line:75,0,Montberon,88,10972,7,stop_area:SA_126
+line:75,0,Montberon,88,10972,8,stop_area:SA_525
+line:75,0,Montberon,88,10972,9,stop_area:SA_1447
+line:75,0,Montberon,88,10972,10,stop_area:SA_684
+line:75,0,Montberon,88,10972,11,stop_area:SA_345
+line:75,0,Montberon,88,10972,12,stop_area:SA_1629
+line:75,0,Montberon,88,10972,13,stop_area:SA_2476
+line:75,0,Montberon,88,10972,14,stop_area:SA_2469
+line:75,0,Montberon,88,10972,15,stop_area:SA_568
+line:75,0,Montberon,88,10972,16,stop_area:SA_24
+line:75,0,Montberon,88,10972,17,stop_area:SA_820
+line:75,0,Montberon,88,10972,18,stop_area:SA_1930
+line:75,0,Montberon,88,10972,19,stop_area:SA_1979
+line:75,0,Montberon,88,10972,20,stop_area:SA_803
+line:75,0,Montberon,88,10972,21,stop_area:SA_1190
+line:75,0,Montberon,88,10972,22,stop_area:SA_1180
+line:75,0,Montberon,88,10972,23,stop_area:SA_342
+line:75,0,Montberon,88,10972,24,stop_area:SA_374
+line:75,0,Montberon,88,10972,25,stop_area:SA_829
+line:75,0,Montberon,88,10972,26,stop_area:SA_1641
+line:75,0,Montberon,88,10972,27,stop_area:SA_1458
+line:75,0,Montberon,88,10972,28,stop_area:SA_852
+line:75,0,Montberon,88,10972,29,stop_area:SA_487
+line:75,0,Montberon,88,10972,30,stop_area:SA_643
+line:75,1,Borderouge,88,10975,1,stop_area:SA_643
+line:75,1,Borderouge,88,10975,2,stop_area:SA_487
+line:75,1,Borderouge,88,10975,3,stop_area:SA_852
+line:75,1,Borderouge,88,10975,4,stop_area:SA_1458
+line:75,1,Borderouge,88,10975,5,stop_area:SA_1641
+line:75,1,Borderouge,88,10975,6,stop_area:SA_829
+line:75,1,Borderouge,88,10975,7,stop_area:SA_374
+line:75,1,Borderouge,88,10975,8,stop_area:SA_342
+line:75,1,Borderouge,88,10975,9,stop_area:SA_1180
+line:75,1,Borderouge,88,10975,10,stop_area:SA_1190
+line:75,1,Borderouge,88,10975,11,stop_area:SA_803
+line:75,1,Borderouge,88,10975,12,stop_area:SA_1979
+line:75,1,Borderouge,88,10975,13,stop_area:SA_1930
+line:75,1,Borderouge,88,10975,14,stop_area:SA_820
+line:75,1,Borderouge,88,10975,15,stop_area:SA_24
+line:75,1,Borderouge,88,10975,16,stop_area:SA_568
+line:75,1,Borderouge,88,10975,17,stop_area:SA_2475
+line:75,1,Borderouge,88,10975,18,stop_area:SA_2476
+line:75,1,Borderouge,88,10975,19,stop_area:SA_1629
+line:75,1,Borderouge,88,10975,20,stop_area:SA_345
+line:75,1,Borderouge,88,10975,21,stop_area:SA_684
+line:75,1,Borderouge,88,10975,22,stop_area:SA_1447
+line:75,1,Borderouge,88,10975,23,stop_area:SA_525
+line:75,1,Borderouge,88,10975,24,stop_area:SA_126
+line:75,1,Borderouge,88,10975,25,stop_area:SA_670
+line:75,1,Borderouge,88,10975,26,stop_area:SA_2440
+line:75,1,Borderouge,88,10975,27,stop_area:SA_2442
+line:75,1,Borderouge,88,10975,28,stop_area:SA_2441
+line:75,1,Borderouge,88,10975,29,stop_area:SA_1141
+line:75,1,Borderouge,88,10975,30,stop_area:SA_1298
 line:76,0,Ramonville,99,10377,1,stop_area:SA_2514
 line:76,0,Ramonville,99,10377,2,stop_area:SA_312
 line:76,0,Ramonville,99,10377,3,stop_area:SA_1688
@@ -557,205 +557,225 @@ line:84,1,Jeanne d'Arc,100,9513,26,stop_area:SA_1724
 line:84,1,Jeanne d'Arc,100,9513,27,stop_area:SA_1637
 line:84,1,Jeanne d'Arc,100,9513,28,stop_area:SA_724
 line:84,1,Jeanne d'Arc,100,9513,29,stop_area:SA_1546
-line:96,0,MEETT,100,6591,1,stop_area:SA_1281
-line:96,0,MEETT,100,6591,2,stop_area:SA_640
-line:96,0,MEETT,100,6591,3,stop_area:SA_682
-line:96,0,MEETT,100,6591,4,stop_area:SA_1370
-line:96,0,MEETT,100,6591,5,stop_area:SA_1839
-line:96,0,MEETT,100,6591,6,stop_area:SA_419
-line:96,0,MEETT,100,6591,7,stop_area:SA_1333
-line:96,0,MEETT,100,6591,8,stop_area:SA_434
-line:96,0,MEETT,100,6591,9,stop_area:SA_1521
-line:96,0,MEETT,100,6591,10,stop_area:SA_310
-line:96,0,MEETT,100,6591,11,stop_area:SA_1657
-line:96,0,MEETT,100,6591,12,stop_area:SA_2403
-line:96,0,MEETT,100,6591,13,stop_area:SA_2405
-line:96,0,MEETT,100,6591,14,stop_area:SA_624
-line:96,0,MEETT,100,6591,15,stop_area:SA_2334
-line:96,1,Aéroport,100,6591,1,stop_area:SA_2334
-line:96,1,Aéroport,100,6591,2,stop_area:SA_624
-line:96,1,Aéroport,100,6591,3,stop_area:SA_2405
-line:96,1,Aéroport,100,6591,4,stop_area:SA_2403
-line:96,1,Aéroport,100,6591,5,stop_area:SA_1657
-line:96,1,Aéroport,100,6591,6,stop_area:SA_310
-line:96,1,Aéroport,100,6591,7,stop_area:SA_1521
-line:96,1,Aéroport,100,6591,8,stop_area:SA_434
-line:96,1,Aéroport,100,6591,9,stop_area:SA_1333
-line:96,1,Aéroport,100,6591,10,stop_area:SA_419
-line:96,1,Aéroport,100,6591,11,stop_area:SA_1839
-line:96,1,Aéroport,100,6591,12,stop_area:SA_1370
-line:96,1,Aéroport,100,6591,13,stop_area:SA_682
-line:96,1,Aéroport,100,6591,14,stop_area:SA_640
-line:96,1,Aéroport,100,6591,15,stop_area:SA_1281
-line:139,0,Aéroport,100,1831,1,stop_area:SA_1531
-line:139,0,Aéroport,100,1831,2,stop_area:SA_2015
-line:139,0,Aéroport,100,1831,3,stop_area:SA_1602
-line:139,0,Aéroport,100,1831,4,stop_area:SA_1281
-line:139,1,Guyenne-Berry,100,2454,1,stop_area:SA_1281
-line:139,1,Guyenne-Berry,100,2454,2,stop_area:SA_1602
-line:139,1,Guyenne-Berry,100,2454,3,stop_area:SA_2015
-line:139,1,Guyenne-Berry,100,2454,4,stop_area:SA_1229
-line:139,1,Guyenne-Berry,100,2454,5,stop_area:SA_1531
-line:14,0,Léguevin Collège,96,17031,1,stop_area:SA_1230
-line:14,0,Léguevin Collège,96,17031,2,stop_area:SA_970
-line:14,0,Léguevin Collège,96,17031,3,stop_area:SA_2141
-line:14,0,Léguevin Collège,96,17031,4,stop_area:SA_2166
-line:14,0,Léguevin Collège,96,17031,5,stop_area:SA_2118
-line:14,0,Léguevin Collège,96,17031,6,stop_area:SA_2150
-line:14,0,Léguevin Collège,96,17031,7,stop_area:SA_2167
-line:14,0,Léguevin Collège,96,17031,8,stop_area:SA_2144
-line:14,0,Léguevin Collège,96,17031,9,stop_area:SA_2132
-line:14,0,Léguevin Collège,96,17031,10,stop_area:SA_2119
-line:14,0,Léguevin Collège,96,17031,11,stop_area:SA_713
-line:14,0,Léguevin Collège,96,17031,12,stop_area:SA_2489
-line:14,0,Léguevin Collège,96,17031,13,stop_area:SA_1295
-line:14,0,Léguevin Collège,96,17031,14,stop_area:SA_294
-line:14,0,Léguevin Collège,96,17031,15,stop_area:SA_1709
-line:14,0,Léguevin Collège,96,17031,16,stop_area:SA_2100
-line:14,0,Léguevin Collège,96,17031,17,stop_area:SA_2094
-line:14,0,Léguevin Collège,96,17031,18,stop_area:SA_2096
-line:14,0,Léguevin Collège,96,17031,19,stop_area:SA_1777
-line:14,0,Léguevin Collège,96,17031,20,stop_area:SA_1471
-line:14,0,Léguevin Collège,96,17031,21,stop_area:SA_626
-line:14,0,Léguevin Collège,96,17031,22,stop_area:SA_1133
-line:14,0,Léguevin Collège,96,17031,23,stop_area:SA_2445
-line:14,0,Léguevin Collège,96,17031,24,stop_area:SA_2439
-line:14,0,Léguevin Collège,96,17031,25,stop_area:SA_2447
-line:14,0,Léguevin Collège,96,17031,26,stop_area:SA_2446
-line:14,0,Léguevin Collège,96,17031,27,stop_area:SA_1567
-line:14,0,Léguevin Collège,96,17031,28,stop_area:SA_2356
-line:14,0,Léguevin Collège,96,17031,29,stop_area:SA_2354
-line:14,0,Léguevin Collège,96,17031,30,stop_area:SA_2436
-line:14,0,Léguevin Collège,96,17031,31,stop_area:SA_2438
-line:14,0,Léguevin Collège,96,17031,32,stop_area:SA_2623
-line:14,0,Léguevin Collège,96,17031,33,stop_area:SA_2592
-line:14,0,Léguevin Collège,96,17031,34,stop_area:SA_2593
-line:14,0,Léguevin Collège,96,17031,35,stop_area:SA_2594
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,1,stop_area:SA_2594
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,2,stop_area:SA_2593
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,3,stop_area:SA_2595
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,4,stop_area:SA_2623
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,5,stop_area:SA_2438
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,6,stop_area:SA_2436
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,7,stop_area:SA_2354
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,8,stop_area:SA_2356
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,9,stop_area:SA_1567
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,10,stop_area:SA_2446
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,11,stop_area:SA_2447
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,12,stop_area:SA_2439
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,13,stop_area:SA_2445
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,14,stop_area:SA_1133
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,15,stop_area:SA_626
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,16,stop_area:SA_1471
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,17,stop_area:SA_1777
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,18,stop_area:SA_2096
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,19,stop_area:SA_2094
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,20,stop_area:SA_2100
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,21,stop_area:SA_1709
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,22,stop_area:SA_294
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,23,stop_area:SA_1295
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,24,stop_area:SA_2489
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,25,stop_area:SA_713
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,26,stop_area:SA_2119
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,27,stop_area:SA_2132
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,28,stop_area:SA_2144
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,29,stop_area:SA_2167
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,30,stop_area:SA_2150
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,31,stop_area:SA_2118
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,32,stop_area:SA_2166
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,33,stop_area:SA_2141
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,34,stop_area:SA_970
-line:14,1,Colomiers Ramassiers Gare SNCF,96,16979,35,stop_area:SA_1230
-line:63,0,Gratentour Gravette,95,18497,1,stop_area:SA_25
-line:63,0,Gratentour Gravette,95,18497,2,stop_area:SA_1717
-line:63,0,Gratentour Gravette,95,18497,3,stop_area:SA_1600
-line:63,0,Gratentour Gravette,95,18497,4,stop_area:SA_146
-line:63,0,Gratentour Gravette,95,18497,5,stop_area:SA_15
-line:63,0,Gratentour Gravette,95,18497,6,stop_area:SA_293
-line:63,0,Gratentour Gravette,95,18497,7,stop_area:SA_698
-line:63,0,Gratentour Gravette,95,18497,8,stop_area:SA_1381
-line:63,0,Gratentour Gravette,95,18497,9,stop_area:SA_1298
-line:63,0,Gratentour Gravette,95,18497,10,stop_area:SA_2200
-line:63,0,Gratentour Gravette,95,18497,11,stop_area:SA_1192
-line:63,0,Gratentour Gravette,95,18497,12,stop_area:SA_2524
-line:63,0,Gratentour Gravette,95,18497,13,stop_area:SA_2201
-line:63,0,Gratentour Gravette,95,18497,14,stop_area:SA_2527
-line:63,0,Gratentour Gravette,95,18497,15,stop_area:SA_2528
-line:63,0,Gratentour Gravette,95,18497,16,stop_area:SA_1466
-line:63,0,Gratentour Gravette,95,18497,17,stop_area:SA_1453
-line:63,0,Gratentour Gravette,95,18497,18,stop_area:SA_494
-line:63,0,Gratentour Gravette,95,18497,19,stop_area:SA_1890
-line:63,0,Gratentour Gravette,95,18497,20,stop_area:SA_503
-line:63,0,Gratentour Gravette,95,18497,21,stop_area:SA_738
-line:63,0,Gratentour Gravette,95,18497,22,stop_area:SA_1671
-line:63,0,Gratentour Gravette,95,18497,23,stop_area:SA_1024
-line:63,0,Gratentour Gravette,95,18497,24,stop_area:SA_480
-line:63,0,Gratentour Gravette,95,18497,25,stop_area:SA_1137
-line:63,0,Gratentour Gravette,95,18497,26,stop_area:SA_474
-line:63,0,Gratentour Gravette,95,18497,27,stop_area:SA_414
-line:63,0,Gratentour Gravette,95,18497,28,stop_area:SA_1353
-line:63,0,Gratentour Gravette,95,18497,29,stop_area:SA_1958
-line:63,0,Gratentour Gravette,95,18497,30,stop_area:SA_843
-line:63,0,Gratentour Gravette,95,18497,31,stop_area:SA_1180
-line:63,0,Gratentour Gravette,95,18497,32,stop_area:SA_342
-line:63,0,Gratentour Gravette,95,18497,33,stop_area:SA_374
-line:63,0,Gratentour Gravette,95,18497,34,stop_area:SA_829
-line:63,0,Gratentour Gravette,95,18497,35,stop_area:SA_179
-line:63,0,Gratentour Gravette,95,18497,36,stop_area:SA_1322
-line:63,0,Gratentour Gravette,95,18497,37,stop_area:SA_1300
-line:63,0,Gratentour Gravette,95,18497,38,stop_area:SA_115
-line:63,0,Gratentour Gravette,95,18497,39,stop_area:SA_450
-line:63,0,Gratentour Gravette,95,18497,40,stop_area:SA_1835
-line:63,0,Gratentour Gravette,95,18497,41,stop_area:SA_1344
-line:63,0,Gratentour Gravette,95,18497,42,stop_area:SA_1157
-line:63,0,Gratentour Gravette,95,18497,43,stop_area:SA_1622
-line:63,0,Gratentour Gravette,95,18497,44,stop_area:SA_97
-line:63,0,Gratentour Gravette,95,18497,45,stop_area:SA_1964
-line:63,1,Argoulets,92,18497,1,stop_area:SA_1964
-line:63,1,Argoulets,92,18497,2,stop_area:SA_97
-line:63,1,Argoulets,92,18497,3,stop_area:SA_1622
-line:63,1,Argoulets,92,18497,4,stop_area:SA_1157
-line:63,1,Argoulets,92,18497,5,stop_area:SA_1344
-line:63,1,Argoulets,92,18497,6,stop_area:SA_1835
-line:63,1,Argoulets,92,18497,7,stop_area:SA_450
-line:63,1,Argoulets,92,18497,8,stop_area:SA_115
-line:63,1,Argoulets,92,18497,9,stop_area:SA_1300
-line:63,1,Argoulets,92,18497,10,stop_area:SA_1322
-line:63,1,Argoulets,92,18497,11,stop_area:SA_179
-line:63,1,Argoulets,92,18497,12,stop_area:SA_829
-line:63,1,Argoulets,92,18497,13,stop_area:SA_374
-line:63,1,Argoulets,92,18497,14,stop_area:SA_342
-line:63,1,Argoulets,92,18497,15,stop_area:SA_1180
-line:63,1,Argoulets,92,18497,16,stop_area:SA_843
-line:63,1,Argoulets,92,18497,17,stop_area:SA_1958
-line:63,1,Argoulets,92,18497,18,stop_area:SA_1353
-line:63,1,Argoulets,92,18497,19,stop_area:SA_414
-line:63,1,Argoulets,92,18497,20,stop_area:SA_474
-line:63,1,Argoulets,92,18497,21,stop_area:SA_1137
-line:63,1,Argoulets,92,18497,22,stop_area:SA_480
-line:63,1,Argoulets,92,18497,23,stop_area:SA_1024
-line:63,1,Argoulets,92,18497,24,stop_area:SA_1671
-line:63,1,Argoulets,92,18497,25,stop_area:SA_738
-line:63,1,Argoulets,92,18497,26,stop_area:SA_503
-line:63,1,Argoulets,92,18497,27,stop_area:SA_1890
-line:63,1,Argoulets,92,18497,28,stop_area:SA_494
-line:63,1,Argoulets,92,18497,29,stop_area:SA_1453
-line:63,1,Argoulets,92,18497,30,stop_area:SA_1466
-line:63,1,Argoulets,92,18497,31,stop_area:SA_2528
-line:63,1,Argoulets,92,18497,32,stop_area:SA_2527
-line:63,1,Argoulets,92,18497,33,stop_area:SA_2201
-line:63,1,Argoulets,92,18497,34,stop_area:SA_2524
-line:63,1,Argoulets,92,18497,35,stop_area:SA_1192
-line:63,1,Argoulets,92,18497,36,stop_area:SA_2200
-line:63,1,Argoulets,92,18497,37,stop_area:SA_1298
-line:63,1,Argoulets,92,18497,38,stop_area:SA_1381
-line:63,1,Argoulets,92,18497,39,stop_area:SA_698
-line:63,1,Argoulets,92,18497,40,stop_area:SA_293
-line:63,1,Argoulets,92,18497,41,stop_area:SA_15
-line:63,1,Argoulets,92,18497,42,stop_area:SA_146
-line:63,1,Argoulets,92,18497,43,stop_area:SA_1600
-line:63,1,Argoulets,92,18497,44,stop_area:SA_1717
-line:63,1,Argoulets,92,18497,45,stop_area:SA_25
+line:96,0,MEETT,100,6750,1,stop_area:SA_1281
+line:96,0,MEETT,100,6750,2,stop_area:SA_640
+line:96,0,MEETT,100,6750,3,stop_area:SA_682
+line:96,0,MEETT,100,6750,4,stop_area:SA_1370
+line:96,0,MEETT,100,6750,5,stop_area:SA_1839
+line:96,0,MEETT,100,6750,6,stop_area:SA_419
+line:96,0,MEETT,100,6750,7,stop_area:SA_1333
+line:96,0,MEETT,100,6750,8,stop_area:SA_434
+line:96,0,MEETT,100,6750,9,stop_area:SA_1521
+line:96,0,MEETT,100,6750,10,stop_area:SA_310
+line:96,0,MEETT,100,6750,11,stop_area:SA_1657
+line:96,0,MEETT,100,6750,12,stop_area:SA_2403
+line:96,0,MEETT,100,6750,13,stop_area:SA_2405
+line:96,0,MEETT,100,6750,14,stop_area:SA_624
+line:96,0,MEETT,100,6750,15,stop_area:SA_2334
+line:96,1,Aéroport,100,6750,1,stop_area:SA_2334
+line:96,1,Aéroport,100,6750,2,stop_area:SA_624
+line:96,1,Aéroport,100,6750,3,stop_area:SA_2405
+line:96,1,Aéroport,100,6750,4,stop_area:SA_2403
+line:96,1,Aéroport,100,6750,5,stop_area:SA_1657
+line:96,1,Aéroport,100,6750,6,stop_area:SA_310
+line:96,1,Aéroport,100,6750,7,stop_area:SA_1521
+line:96,1,Aéroport,100,6750,8,stop_area:SA_434
+line:96,1,Aéroport,100,6750,9,stop_area:SA_1333
+line:96,1,Aéroport,100,6750,10,stop_area:SA_419
+line:96,1,Aéroport,100,6750,11,stop_area:SA_1839
+line:96,1,Aéroport,100,6750,12,stop_area:SA_1370
+line:96,1,Aéroport,100,6750,13,stop_area:SA_682
+line:96,1,Aéroport,100,6750,14,stop_area:SA_640
+line:96,1,Aéroport,100,6750,15,stop_area:SA_1281
+line:139,0,Aéroport,100,1753,1,stop_area:SA_1531
+line:139,0,Aéroport,100,1753,2,stop_area:SA_2015
+line:139,0,Aéroport,100,1753,3,stop_area:SA_1602
+line:139,0,Aéroport,100,1753,4,stop_area:SA_1281
+line:139,1,Guyenne-Berry,100,2305,1,stop_area:SA_1281
+line:139,1,Guyenne-Berry,100,2305,2,stop_area:SA_1602
+line:139,1,Guyenne-Berry,100,2305,3,stop_area:SA_2015
+line:139,1,Guyenne-Berry,100,2305,4,stop_area:SA_1229
+line:139,1,Guyenne-Berry,100,2305,5,stop_area:SA_1531
+line:225,0,Aéroport,100,5997,1,stop_area:SA_364
+line:225,0,Aéroport,100,5997,2,stop_area:SA_987
+line:225,0,Aéroport,100,5997,3,stop_area:SA_653
+line:225,0,Aéroport,100,5997,4,stop_area:SA_1938
+line:225,0,Aéroport,100,5997,5,stop_area:SA_1742
+line:225,0,Aéroport,100,5997,6,stop_area:SA_95
+line:225,0,Aéroport,100,5997,7,stop_area:SA_730
+line:225,0,Aéroport,100,5997,8,stop_area:SA_2015
+line:225,0,Aéroport,100,5997,9,stop_area:SA_1602
+line:225,0,Aéroport,100,5997,10,stop_area:SA_1281
+line:225,1,Arènes,100,5765,1,stop_area:SA_1281
+line:225,1,Arènes,100,5765,2,stop_area:SA_1602
+line:225,1,Arènes,100,5765,3,stop_area:SA_2015
+line:225,1,Arènes,100,5765,4,stop_area:SA_1401
+line:225,1,Arènes,100,5765,5,stop_area:SA_95
+line:225,1,Arènes,100,5765,6,stop_area:SA_1742
+line:225,1,Arènes,100,5765,7,stop_area:SA_1938
+line:225,1,Arènes,100,5765,8,stop_area:SA_653
+line:225,1,Arènes,100,5765,9,stop_area:SA_987
+line:225,1,Arènes,100,5765,10,stop_area:SA_364
+line:14,0,Léguevin Collège,98,17031,1,stop_area:SA_1230
+line:14,0,Léguevin Collège,98,17031,2,stop_area:SA_970
+line:14,0,Léguevin Collège,98,17031,3,stop_area:SA_2141
+line:14,0,Léguevin Collège,98,17031,4,stop_area:SA_2166
+line:14,0,Léguevin Collège,98,17031,5,stop_area:SA_2118
+line:14,0,Léguevin Collège,98,17031,6,stop_area:SA_2150
+line:14,0,Léguevin Collège,98,17031,7,stop_area:SA_2167
+line:14,0,Léguevin Collège,98,17031,8,stop_area:SA_2144
+line:14,0,Léguevin Collège,98,17031,9,stop_area:SA_2132
+line:14,0,Léguevin Collège,98,17031,10,stop_area:SA_2119
+line:14,0,Léguevin Collège,98,17031,11,stop_area:SA_713
+line:14,0,Léguevin Collège,98,17031,12,stop_area:SA_2489
+line:14,0,Léguevin Collège,98,17031,13,stop_area:SA_1295
+line:14,0,Léguevin Collège,98,17031,14,stop_area:SA_294
+line:14,0,Léguevin Collège,98,17031,15,stop_area:SA_1709
+line:14,0,Léguevin Collège,98,17031,16,stop_area:SA_2100
+line:14,0,Léguevin Collège,98,17031,17,stop_area:SA_2094
+line:14,0,Léguevin Collège,98,17031,18,stop_area:SA_2096
+line:14,0,Léguevin Collège,98,17031,19,stop_area:SA_1777
+line:14,0,Léguevin Collège,98,17031,20,stop_area:SA_1471
+line:14,0,Léguevin Collège,98,17031,21,stop_area:SA_626
+line:14,0,Léguevin Collège,98,17031,22,stop_area:SA_1133
+line:14,0,Léguevin Collège,98,17031,23,stop_area:SA_2445
+line:14,0,Léguevin Collège,98,17031,24,stop_area:SA_2439
+line:14,0,Léguevin Collège,98,17031,25,stop_area:SA_2447
+line:14,0,Léguevin Collège,98,17031,26,stop_area:SA_2446
+line:14,0,Léguevin Collège,98,17031,27,stop_area:SA_1567
+line:14,0,Léguevin Collège,98,17031,28,stop_area:SA_2356
+line:14,0,Léguevin Collège,98,17031,29,stop_area:SA_2354
+line:14,0,Léguevin Collège,98,17031,30,stop_area:SA_2436
+line:14,0,Léguevin Collège,98,17031,31,stop_area:SA_2438
+line:14,0,Léguevin Collège,98,17031,32,stop_area:SA_2623
+line:14,0,Léguevin Collège,98,17031,33,stop_area:SA_2592
+line:14,0,Léguevin Collège,98,17031,34,stop_area:SA_2593
+line:14,0,Léguevin Collège,98,17031,35,stop_area:SA_2594
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,1,stop_area:SA_2594
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,2,stop_area:SA_2593
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,3,stop_area:SA_2595
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,4,stop_area:SA_2623
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,5,stop_area:SA_2438
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,6,stop_area:SA_2436
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,7,stop_area:SA_2354
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,8,stop_area:SA_2356
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,9,stop_area:SA_1567
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,10,stop_area:SA_2446
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,11,stop_area:SA_2447
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,12,stop_area:SA_2439
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,13,stop_area:SA_2445
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,14,stop_area:SA_1133
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,15,stop_area:SA_626
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,16,stop_area:SA_1471
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,17,stop_area:SA_1777
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,18,stop_area:SA_2096
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,19,stop_area:SA_2094
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,20,stop_area:SA_2100
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,21,stop_area:SA_1709
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,22,stop_area:SA_294
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,23,stop_area:SA_1295
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,24,stop_area:SA_2489
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,25,stop_area:SA_713
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,26,stop_area:SA_2119
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,27,stop_area:SA_2132
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,28,stop_area:SA_2144
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,29,stop_area:SA_2167
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,30,stop_area:SA_2150
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,31,stop_area:SA_2118
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,32,stop_area:SA_2166
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,33,stop_area:SA_2141
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,34,stop_area:SA_970
+line:14,1,Colomiers Ramassiers Gare SNCF,98,16979,35,stop_area:SA_1230
+line:63,0,Gratentour Gravette,92,18585,1,stop_area:SA_25
+line:63,0,Gratentour Gravette,92,18585,2,stop_area:SA_1717
+line:63,0,Gratentour Gravette,92,18585,3,stop_area:SA_1600
+line:63,0,Gratentour Gravette,92,18585,4,stop_area:SA_146
+line:63,0,Gratentour Gravette,92,18585,5,stop_area:SA_15
+line:63,0,Gratentour Gravette,92,18585,6,stop_area:SA_293
+line:63,0,Gratentour Gravette,92,18585,7,stop_area:SA_698
+line:63,0,Gratentour Gravette,92,18585,8,stop_area:SA_1381
+line:63,0,Gratentour Gravette,92,18585,9,stop_area:SA_1298
+line:63,0,Gratentour Gravette,92,18585,10,stop_area:SA_2200
+line:63,0,Gratentour Gravette,92,18585,11,stop_area:SA_1192
+line:63,0,Gratentour Gravette,92,18585,12,stop_area:SA_2524
+line:63,0,Gratentour Gravette,92,18585,13,stop_area:SA_2201
+line:63,0,Gratentour Gravette,92,18585,14,stop_area:SA_2527
+line:63,0,Gratentour Gravette,92,18585,15,stop_area:SA_2528
+line:63,0,Gratentour Gravette,92,18585,16,stop_area:SA_1466
+line:63,0,Gratentour Gravette,92,18585,17,stop_area:SA_1453
+line:63,0,Gratentour Gravette,92,18585,18,stop_area:SA_494
+line:63,0,Gratentour Gravette,92,18585,19,stop_area:SA_1890
+line:63,0,Gratentour Gravette,92,18585,20,stop_area:SA_503
+line:63,0,Gratentour Gravette,92,18585,21,stop_area:SA_738
+line:63,0,Gratentour Gravette,92,18585,22,stop_area:SA_1671
+line:63,0,Gratentour Gravette,92,18585,23,stop_area:SA_1024
+line:63,0,Gratentour Gravette,92,18585,24,stop_area:SA_480
+line:63,0,Gratentour Gravette,92,18585,25,stop_area:SA_1137
+line:63,0,Gratentour Gravette,92,18585,26,stop_area:SA_474
+line:63,0,Gratentour Gravette,92,18585,27,stop_area:SA_414
+line:63,0,Gratentour Gravette,92,18585,28,stop_area:SA_1353
+line:63,0,Gratentour Gravette,92,18585,29,stop_area:SA_1958
+line:63,0,Gratentour Gravette,92,18585,30,stop_area:SA_843
+line:63,0,Gratentour Gravette,92,18585,31,stop_area:SA_1180
+line:63,0,Gratentour Gravette,92,18585,32,stop_area:SA_342
+line:63,0,Gratentour Gravette,92,18585,33,stop_area:SA_374
+line:63,0,Gratentour Gravette,92,18585,34,stop_area:SA_829
+line:63,0,Gratentour Gravette,92,18585,35,stop_area:SA_179
+line:63,0,Gratentour Gravette,92,18585,36,stop_area:SA_1322
+line:63,0,Gratentour Gravette,92,18585,37,stop_area:SA_1300
+line:63,0,Gratentour Gravette,92,18585,38,stop_area:SA_115
+line:63,0,Gratentour Gravette,92,18585,39,stop_area:SA_450
+line:63,0,Gratentour Gravette,92,18585,40,stop_area:SA_1835
+line:63,0,Gratentour Gravette,92,18585,41,stop_area:SA_1344
+line:63,0,Gratentour Gravette,92,18585,42,stop_area:SA_1157
+line:63,0,Gratentour Gravette,92,18585,43,stop_area:SA_1622
+line:63,0,Gratentour Gravette,92,18585,44,stop_area:SA_97
+line:63,0,Gratentour Gravette,92,18585,45,stop_area:SA_1964
+line:63,1,Argoulets,90,18585,1,stop_area:SA_1964
+line:63,1,Argoulets,90,18585,2,stop_area:SA_97
+line:63,1,Argoulets,90,18585,3,stop_area:SA_1622
+line:63,1,Argoulets,90,18585,4,stop_area:SA_1157
+line:63,1,Argoulets,90,18585,5,stop_area:SA_1344
+line:63,1,Argoulets,90,18585,6,stop_area:SA_1835
+line:63,1,Argoulets,90,18585,7,stop_area:SA_450
+line:63,1,Argoulets,90,18585,8,stop_area:SA_115
+line:63,1,Argoulets,90,18585,9,stop_area:SA_1300
+line:63,1,Argoulets,90,18585,10,stop_area:SA_1322
+line:63,1,Argoulets,90,18585,11,stop_area:SA_179
+line:63,1,Argoulets,90,18585,12,stop_area:SA_829
+line:63,1,Argoulets,90,18585,13,stop_area:SA_374
+line:63,1,Argoulets,90,18585,14,stop_area:SA_342
+line:63,1,Argoulets,90,18585,15,stop_area:SA_1180
+line:63,1,Argoulets,90,18585,16,stop_area:SA_843
+line:63,1,Argoulets,90,18585,17,stop_area:SA_1958
+line:63,1,Argoulets,90,18585,18,stop_area:SA_1353
+line:63,1,Argoulets,90,18585,19,stop_area:SA_414
+line:63,1,Argoulets,90,18585,20,stop_area:SA_474
+line:63,1,Argoulets,90,18585,21,stop_area:SA_1137
+line:63,1,Argoulets,90,18585,22,stop_area:SA_480
+line:63,1,Argoulets,90,18585,23,stop_area:SA_1024
+line:63,1,Argoulets,90,18585,24,stop_area:SA_1671
+line:63,1,Argoulets,90,18585,25,stop_area:SA_738
+line:63,1,Argoulets,90,18585,26,stop_area:SA_503
+line:63,1,Argoulets,90,18585,27,stop_area:SA_1890
+line:63,1,Argoulets,90,18585,28,stop_area:SA_494
+line:63,1,Argoulets,90,18585,29,stop_area:SA_1453
+line:63,1,Argoulets,90,18585,30,stop_area:SA_1466
+line:63,1,Argoulets,90,18585,31,stop_area:SA_2528
+line:63,1,Argoulets,90,18585,32,stop_area:SA_2527
+line:63,1,Argoulets,90,18585,33,stop_area:SA_2201
+line:63,1,Argoulets,90,18585,34,stop_area:SA_2524
+line:63,1,Argoulets,90,18585,35,stop_area:SA_1192
+line:63,1,Argoulets,90,18585,36,stop_area:SA_2200
+line:63,1,Argoulets,90,18585,37,stop_area:SA_1298
+line:63,1,Argoulets,90,18585,38,stop_area:SA_1381
+line:63,1,Argoulets,90,18585,39,stop_area:SA_698
+line:63,1,Argoulets,90,18585,40,stop_area:SA_293
+line:63,1,Argoulets,90,18585,41,stop_area:SA_15
+line:63,1,Argoulets,90,18585,42,stop_area:SA_146
+line:63,1,Argoulets,90,18585,43,stop_area:SA_1600
+line:63,1,Argoulets,90,18585,44,stop_area:SA_1717
+line:63,1,Argoulets,90,18585,45,stop_area:SA_25
 line:73,0,Arènes,100,5712,1,stop_area:SA_130
 line:73,0,Arènes,100,5712,2,stop_area:SA_311
 line:73,0,Arènes,100,5712,3,stop_area:SA_53
@@ -790,34 +810,34 @@ line:73,1,Université Paul Sabatier,100,5712,14,stop_area:SA_749
 line:73,1,Université Paul Sabatier,100,5712,15,stop_area:SA_53
 line:73,1,Université Paul Sabatier,100,5712,16,stop_area:SA_311
 line:73,1,Université Paul Sabatier,100,5712,17,stop_area:SA_130
-line:64,0,Arènes Romaines,100,5070,1,stop_area:SA_1230
-line:64,0,Arènes Romaines,100,5070,2,stop_area:SA_2369
-line:64,0,Arènes Romaines,100,5070,3,stop_area:SA_2370
-line:64,0,Arènes Romaines,100,5070,4,stop_area:SA_2618
-line:64,0,Arènes Romaines,100,5070,5,stop_area:SA_2619
-line:64,0,Arènes Romaines,100,5070,6,stop_area:SA_2620
-line:64,0,Arènes Romaines,100,5070,7,stop_area:SA_2621
-line:64,0,Arènes Romaines,100,5070,8,stop_area:SA_2622
-line:64,0,Arènes Romaines,100,5070,9,stop_area:SA_1148
-line:64,0,Arènes Romaines,100,5070,10,stop_area:SA_1878
-line:64,0,Arènes Romaines,100,5070,11,stop_area:SA_1713
-line:64,0,Arènes Romaines,100,5070,12,stop_area:SA_1030
-line:64,0,Arènes Romaines,100,5070,13,stop_area:SA_1894
-line:64,0,Arènes Romaines,100,5070,14,stop_area:SA_1742
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,1,stop_area:SA_1742
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,2,stop_area:SA_1894
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,3,stop_area:SA_1030
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,4,stop_area:SA_1713
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,5,stop_area:SA_1878
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,6,stop_area:SA_1148
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,7,stop_area:SA_2622
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,8,stop_area:SA_2621
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,9,stop_area:SA_2620
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,10,stop_area:SA_2619
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,11,stop_area:SA_2618
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,12,stop_area:SA_2370
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,13,stop_area:SA_2369
-line:64,1,Colomiers Ramassiers Gare SNCF,100,5070,14,stop_area:SA_1230
+line:64,0,Arènes Romaines,100,5071,1,stop_area:SA_1230
+line:64,0,Arènes Romaines,100,5071,2,stop_area:SA_2369
+line:64,0,Arènes Romaines,100,5071,3,stop_area:SA_2370
+line:64,0,Arènes Romaines,100,5071,4,stop_area:SA_2618
+line:64,0,Arènes Romaines,100,5071,5,stop_area:SA_2619
+line:64,0,Arènes Romaines,100,5071,6,stop_area:SA_2620
+line:64,0,Arènes Romaines,100,5071,7,stop_area:SA_2621
+line:64,0,Arènes Romaines,100,5071,8,stop_area:SA_2622
+line:64,0,Arènes Romaines,100,5071,9,stop_area:SA_1148
+line:64,0,Arènes Romaines,100,5071,10,stop_area:SA_1878
+line:64,0,Arènes Romaines,100,5071,11,stop_area:SA_1713
+line:64,0,Arènes Romaines,100,5071,12,stop_area:SA_1030
+line:64,0,Arènes Romaines,100,5071,13,stop_area:SA_1894
+line:64,0,Arènes Romaines,100,5071,14,stop_area:SA_1742
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,1,stop_area:SA_1742
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,2,stop_area:SA_1894
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,3,stop_area:SA_1030
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,4,stop_area:SA_1713
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,5,stop_area:SA_1878
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,6,stop_area:SA_1148
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,7,stop_area:SA_2622
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,8,stop_area:SA_2621
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,9,stop_area:SA_2620
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,10,stop_area:SA_2619
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,11,stop_area:SA_2618
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,12,stop_area:SA_2370
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,13,stop_area:SA_2369
+line:64,1,Colomiers Ramassiers Gare SNCF,100,5071,14,stop_area:SA_1230
 line:65,0,Ramonville,100,10563,1,stop_area:SA_1517
 line:65,0,Ramonville,100,10563,2,stop_area:SA_1260
 line:65,0,Ramonville,100,10563,3,stop_area:SA_1662
@@ -992,56 +1012,62 @@ line:18,1,Borderouge,100,5514,17,stop_area:SA_722
 line:18,1,Borderouge,100,5514,18,stop_area:SA_1511
 line:18,1,Borderouge,100,5514,19,stop_area:SA_778
 line:18,1,Borderouge,100,5514,20,stop_area:SA_1298
-line:19,0,St-Jean Clinique de L'Union,100,8961,1,stop_area:SA_1298
-line:19,0,St-Jean Clinique de L'Union,100,8961,2,stop_area:SA_2200
-line:19,0,St-Jean Clinique de L'Union,100,8961,3,stop_area:SA_1192
-line:19,0,St-Jean Clinique de L'Union,100,8961,4,stop_area:SA_2524
-line:19,0,St-Jean Clinique de L'Union,100,8961,5,stop_area:SA_2201
-line:19,0,St-Jean Clinique de L'Union,100,8961,6,stop_area:SA_2527
-line:19,0,St-Jean Clinique de L'Union,100,8961,7,stop_area:SA_2528
-line:19,0,St-Jean Clinique de L'Union,100,8961,8,stop_area:SA_1466
-line:19,0,St-Jean Clinique de L'Union,100,8961,9,stop_area:SA_1740
-line:19,0,St-Jean Clinique de L'Union,100,8961,10,stop_area:SA_904
-line:19,0,St-Jean Clinique de L'Union,100,8961,11,stop_area:SA_1791
-line:19,0,St-Jean Clinique de L'Union,100,8961,12,stop_area:SA_1486
-line:19,0,St-Jean Clinique de L'Union,100,8961,13,stop_area:SA_2335
-line:19,0,St-Jean Clinique de L'Union,100,8961,14,stop_area:SA_1843
-line:19,0,St-Jean Clinique de L'Union,100,8961,15,stop_area:SA_1684
-line:19,0,St-Jean Clinique de L'Union,100,8961,16,stop_area:SA_1158
-line:19,0,St-Jean Clinique de L'Union,100,8961,17,stop_area:SA_1454
-line:19,0,St-Jean Clinique de L'Union,100,8961,18,stop_area:SA_1134
-line:19,0,St-Jean Clinique de L'Union,100,8961,19,stop_area:SA_348
-line:19,0,St-Jean Clinique de L'Union,100,8961,20,stop_area:SA_1576
-line:19,0,St-Jean Clinique de L'Union,100,8961,21,stop_area:SA_1445
-line:19,0,St-Jean Clinique de L'Union,100,8961,22,stop_area:SA_320
-line:19,0,St-Jean Clinique de L'Union,100,8961,23,stop_area:SA_266
-line:19,0,St-Jean Clinique de L'Union,100,8961,24,stop_area:SA_841
-line:19,0,St-Jean Clinique de L'Union,100,8961,25,stop_area:SA_1309
-line:19,1,Borderouge,100,8961,1,stop_area:SA_1309
-line:19,1,Borderouge,100,8961,2,stop_area:SA_841
-line:19,1,Borderouge,100,8961,3,stop_area:SA_266
-line:19,1,Borderouge,100,8961,4,stop_area:SA_320
-line:19,1,Borderouge,100,8961,5,stop_area:SA_1445
-line:19,1,Borderouge,100,8961,6,stop_area:SA_1576
-line:19,1,Borderouge,100,8961,7,stop_area:SA_348
-line:19,1,Borderouge,100,8961,8,stop_area:SA_1134
-line:19,1,Borderouge,100,8961,9,stop_area:SA_1454
-line:19,1,Borderouge,100,8961,10,stop_area:SA_1158
-line:19,1,Borderouge,100,8961,11,stop_area:SA_1684
-line:19,1,Borderouge,100,8961,12,stop_area:SA_1843
-line:19,1,Borderouge,100,8961,13,stop_area:SA_2335
-line:19,1,Borderouge,100,8961,14,stop_area:SA_1486
-line:19,1,Borderouge,100,8961,15,stop_area:SA_1791
-line:19,1,Borderouge,100,8961,16,stop_area:SA_904
-line:19,1,Borderouge,100,8961,17,stop_area:SA_1740
-line:19,1,Borderouge,100,8961,18,stop_area:SA_1466
-line:19,1,Borderouge,100,8961,19,stop_area:SA_2528
-line:19,1,Borderouge,100,8961,20,stop_area:SA_2527
-line:19,1,Borderouge,100,8961,21,stop_area:SA_2201
-line:19,1,Borderouge,100,8961,22,stop_area:SA_2524
-line:19,1,Borderouge,100,8961,23,stop_area:SA_1192
-line:19,1,Borderouge,100,8961,24,stop_area:SA_2200
-line:19,1,Borderouge,100,8961,25,stop_area:SA_1298
+line:19,0,St-Jean Clinique de L'Union,100,9294,1,stop_area:SA_1298
+line:19,0,St-Jean Clinique de L'Union,100,9294,2,stop_area:SA_2200
+line:19,0,St-Jean Clinique de L'Union,100,9294,3,stop_area:SA_1192
+line:19,0,St-Jean Clinique de L'Union,100,9294,4,stop_area:SA_2524
+line:19,0,St-Jean Clinique de L'Union,100,9294,5,stop_area:SA_2201
+line:19,0,St-Jean Clinique de L'Union,100,9294,6,stop_area:SA_2527
+line:19,0,St-Jean Clinique de L'Union,100,9294,7,stop_area:SA_2528
+line:19,0,St-Jean Clinique de L'Union,100,9294,8,stop_area:SA_1466
+line:19,0,St-Jean Clinique de L'Union,100,9294,9,stop_area:SA_496
+line:19,0,St-Jean Clinique de L'Union,100,9294,10,stop_area:SA_2373
+line:19,0,St-Jean Clinique de L'Union,100,9294,11,stop_area:SA_184
+line:19,0,St-Jean Clinique de L'Union,100,9294,12,stop_area:SA_299
+line:19,0,St-Jean Clinique de L'Union,100,9294,13,stop_area:SA_904
+line:19,0,St-Jean Clinique de L'Union,100,9294,14,stop_area:SA_1791
+line:19,0,St-Jean Clinique de L'Union,100,9294,15,stop_area:SA_1486
+line:19,0,St-Jean Clinique de L'Union,100,9294,16,stop_area:SA_2335
+line:19,0,St-Jean Clinique de L'Union,100,9294,17,stop_area:SA_1843
+line:19,0,St-Jean Clinique de L'Union,100,9294,18,stop_area:SA_1684
+line:19,0,St-Jean Clinique de L'Union,100,9294,19,stop_area:SA_1158
+line:19,0,St-Jean Clinique de L'Union,100,9294,20,stop_area:SA_1454
+line:19,0,St-Jean Clinique de L'Union,100,9294,21,stop_area:SA_1134
+line:19,0,St-Jean Clinique de L'Union,100,9294,22,stop_area:SA_348
+line:19,0,St-Jean Clinique de L'Union,100,9294,23,stop_area:SA_1576
+line:19,0,St-Jean Clinique de L'Union,100,9294,24,stop_area:SA_1445
+line:19,0,St-Jean Clinique de L'Union,100,9294,25,stop_area:SA_320
+line:19,0,St-Jean Clinique de L'Union,100,9294,26,stop_area:SA_266
+line:19,0,St-Jean Clinique de L'Union,100,9294,27,stop_area:SA_841
+line:19,0,St-Jean Clinique de L'Union,100,9294,28,stop_area:SA_1309
+line:19,1,Borderouge,100,9294,1,stop_area:SA_1309
+line:19,1,Borderouge,100,9294,2,stop_area:SA_841
+line:19,1,Borderouge,100,9294,3,stop_area:SA_266
+line:19,1,Borderouge,100,9294,4,stop_area:SA_320
+line:19,1,Borderouge,100,9294,5,stop_area:SA_1445
+line:19,1,Borderouge,100,9294,6,stop_area:SA_1576
+line:19,1,Borderouge,100,9294,7,stop_area:SA_348
+line:19,1,Borderouge,100,9294,8,stop_area:SA_1134
+line:19,1,Borderouge,100,9294,9,stop_area:SA_1454
+line:19,1,Borderouge,100,9294,10,stop_area:SA_1158
+line:19,1,Borderouge,100,9294,11,stop_area:SA_1684
+line:19,1,Borderouge,100,9294,12,stop_area:SA_1843
+line:19,1,Borderouge,100,9294,13,stop_area:SA_2335
+line:19,1,Borderouge,100,9294,14,stop_area:SA_1486
+line:19,1,Borderouge,100,9294,15,stop_area:SA_1791
+line:19,1,Borderouge,100,9294,16,stop_area:SA_904
+line:19,1,Borderouge,100,9294,17,stop_area:SA_299
+line:19,1,Borderouge,100,9294,18,stop_area:SA_184
+line:19,1,Borderouge,100,9294,19,stop_area:SA_2373
+line:19,1,Borderouge,100,9294,20,stop_area:SA_496
+line:19,1,Borderouge,100,9294,21,stop_area:SA_1466
+line:19,1,Borderouge,100,9294,22,stop_area:SA_2528
+line:19,1,Borderouge,100,9294,23,stop_area:SA_2527
+line:19,1,Borderouge,100,9294,24,stop_area:SA_2201
+line:19,1,Borderouge,100,9294,25,stop_area:SA_2524
+line:19,1,Borderouge,100,9294,26,stop_area:SA_1192
+line:19,1,Borderouge,100,9294,27,stop_area:SA_2200
+line:19,1,Borderouge,100,9294,28,stop_area:SA_1298
 line:62,0,St-Jean Clinique de L'Union,100,8219,1,stop_area:SA_25
 line:62,0,St-Jean Clinique de L'Union,100,8219,2,stop_area:SA_1717
 line:62,0,St-Jean Clinique de L'Union,100,8219,3,stop_area:SA_1600
@@ -1396,77 +1422,46 @@ line:24,1,Basso Cambo,100,9668,27,stop_area:SA_681
 line:24,1,Basso Cambo,100,9668,28,stop_area:SA_781
 line:24,1,Basso Cambo,100,9668,29,stop_area:SA_2008
 line:24,1,Basso Cambo,100,9668,30,stop_area:SA_206
-line:25,0,La Terrasse,100,9978,1,stop_area:SA_1068
-line:25,0,La Terrasse,100,9978,2,stop_area:SA_471
-line:25,0,La Terrasse,100,9978,3,stop_area:SA_1296
-line:25,0,La Terrasse,100,9978,4,stop_area:SA_692
-line:25,0,La Terrasse,100,9978,5,stop_area:SA_69
-line:25,0,La Terrasse,100,9978,6,stop_area:SA_2589
-line:25,0,La Terrasse,100,9978,7,stop_area:SA_828
-line:25,0,La Terrasse,100,9978,8,stop_area:SA_88
-line:25,0,La Terrasse,100,9978,9,stop_area:SA_1687
-line:25,0,La Terrasse,100,9978,10,stop_area:SA_287
-line:25,0,La Terrasse,100,9978,11,stop_area:SA_635
-line:25,0,La Terrasse,100,9978,12,stop_area:SA_1978
-line:25,0,La Terrasse,100,9978,13,stop_area:SA_1589
-line:25,0,La Terrasse,100,9978,14,stop_area:SA_752
-line:25,0,La Terrasse,100,9978,15,stop_area:SA_1439
-line:25,0,La Terrasse,100,9978,16,stop_area:SA_346
-line:25,0,La Terrasse,100,9978,17,stop_area:SA_1276
-line:25,0,La Terrasse,100,9978,18,stop_area:SA_252
-line:25,0,La Terrasse,100,9978,19,stop_area:SA_13
-line:25,0,La Terrasse,100,9978,20,stop_area:SA_1443
-line:25,0,La Terrasse,100,9978,21,stop_area:SA_159
-line:25,0,La Terrasse,100,9978,22,stop_area:SA_982
-line:25,0,La Terrasse,100,9978,23,stop_area:SA_1689
-line:25,0,La Terrasse,100,9978,24,stop_area:SA_234
-line:25,0,La Terrasse,100,9978,25,stop_area:SA_770
-line:25,0,La Terrasse,100,9978,26,stop_area:SA_651
-line:25,0,La Terrasse,100,9978,27,stop_area:SA_691
-line:25,0,La Terrasse,100,9978,28,stop_area:SA_880
-line:25,0,La Terrasse,100,9978,29,stop_area:SA_701
-line:25,0,La Terrasse,100,9978,30,stop_area:SA_113
-line:25,0,La Terrasse,100,9978,31,stop_area:SA_1168
-line:25,0,La Terrasse,100,9978,32,stop_area:SA_1437
-line:25,0,La Terrasse,100,9978,33,stop_area:SA_448
-line:25,0,La Terrasse,100,9978,34,stop_area:SA_201
-line:25,0,La Terrasse,100,9978,35,stop_area:SA_1850
-line:25,0,La Terrasse,100,9978,36,stop_area:SA_224
-line:25,1,Balma-Gramont,100,9866,1,stop_area:SA_224
-line:25,1,Balma-Gramont,100,9866,2,stop_area:SA_1850
-line:25,1,Balma-Gramont,100,9866,3,stop_area:SA_201
-line:25,1,Balma-Gramont,100,9866,4,stop_area:SA_448
-line:25,1,Balma-Gramont,100,9866,5,stop_area:SA_1437
-line:25,1,Balma-Gramont,100,9866,6,stop_area:SA_1168
-line:25,1,Balma-Gramont,100,9866,7,stop_area:SA_113
-line:25,1,Balma-Gramont,100,9866,8,stop_area:SA_701
-line:25,1,Balma-Gramont,100,9866,9,stop_area:SA_880
-line:25,1,Balma-Gramont,100,9866,10,stop_area:SA_691
-line:25,1,Balma-Gramont,100,9866,11,stop_area:SA_651
-line:25,1,Balma-Gramont,100,9866,12,stop_area:SA_770
-line:25,1,Balma-Gramont,100,9866,13,stop_area:SA_1689
-line:25,1,Balma-Gramont,100,9866,14,stop_area:SA_982
-line:25,1,Balma-Gramont,100,9866,15,stop_area:SA_159
-line:25,1,Balma-Gramont,100,9866,16,stop_area:SA_1443
-line:25,1,Balma-Gramont,100,9866,17,stop_area:SA_13
-line:25,1,Balma-Gramont,100,9866,18,stop_area:SA_21
-line:25,1,Balma-Gramont,100,9866,19,stop_area:SA_252
-line:25,1,Balma-Gramont,100,9866,20,stop_area:SA_1276
-line:25,1,Balma-Gramont,100,9866,21,stop_area:SA_1439
-line:25,1,Balma-Gramont,100,9866,22,stop_area:SA_752
-line:25,1,Balma-Gramont,100,9866,23,stop_area:SA_1589
-line:25,1,Balma-Gramont,100,9866,24,stop_area:SA_1978
-line:25,1,Balma-Gramont,100,9866,25,stop_area:SA_635
-line:25,1,Balma-Gramont,100,9866,26,stop_area:SA_287
-line:25,1,Balma-Gramont,100,9866,27,stop_area:SA_1687
-line:25,1,Balma-Gramont,100,9866,28,stop_area:SA_88
-line:25,1,Balma-Gramont,100,9866,29,stop_area:SA_828
-line:25,1,Balma-Gramont,100,9866,30,stop_area:SA_2589
-line:25,1,Balma-Gramont,100,9866,31,stop_area:SA_69
-line:25,1,Balma-Gramont,100,9866,32,stop_area:SA_692
-line:25,1,Balma-Gramont,100,9866,33,stop_area:SA_1296
-line:25,1,Balma-Gramont,100,9866,34,stop_area:SA_471
-line:25,1,Balma-Gramont,100,9866,35,stop_area:SA_1068
+line:25,0,Stade,52,4991,1,stop_area:SA_1068
+line:25,0,Stade,52,4991,2,stop_area:SA_471
+line:25,0,Stade,52,4991,3,stop_area:SA_1296
+line:25,0,Stade,52,4991,4,stop_area:SA_692
+line:25,0,Stade,52,4991,5,stop_area:SA_69
+line:25,0,Stade,52,4991,6,stop_area:SA_2589
+line:25,0,Stade,52,4991,7,stop_area:SA_828
+line:25,0,Stade,52,4991,8,stop_area:SA_88
+line:25,0,Stade,52,4991,9,stop_area:SA_1687
+line:25,0,Stade,52,4991,10,stop_area:SA_287
+line:25,0,Stade,52,4991,11,stop_area:SA_635
+line:25,0,Stade,52,4991,12,stop_area:SA_1978
+line:25,0,Stade,52,4991,13,stop_area:SA_1589
+line:25,0,Stade,52,4991,14,stop_area:SA_752
+line:25,0,Stade,52,4991,15,stop_area:SA_1439
+line:25,0,Stade,52,4991,16,stop_area:SA_346
+line:25,0,Stade,52,4991,17,stop_area:SA_1276
+line:25,0,Stade,52,4991,18,stop_area:SA_252
+line:25,0,Stade,52,4991,19,stop_area:SA_13
+line:25,0,Stade,52,4991,20,stop_area:SA_1443
+line:25,1,Balma-Gramont,52,4986,1,stop_area:SA_1443
+line:25,1,Balma-Gramont,52,4986,2,stop_area:SA_13
+line:25,1,Balma-Gramont,52,4986,3,stop_area:SA_21
+line:25,1,Balma-Gramont,52,4986,4,stop_area:SA_252
+line:25,1,Balma-Gramont,52,4986,5,stop_area:SA_1276
+line:25,1,Balma-Gramont,52,4986,6,stop_area:SA_1439
+line:25,1,Balma-Gramont,52,4986,7,stop_area:SA_752
+line:25,1,Balma-Gramont,52,4986,8,stop_area:SA_1589
+line:25,1,Balma-Gramont,52,4986,9,stop_area:SA_1978
+line:25,1,Balma-Gramont,52,4986,10,stop_area:SA_635
+line:25,1,Balma-Gramont,52,4986,11,stop_area:SA_287
+line:25,1,Balma-Gramont,52,4986,12,stop_area:SA_1687
+line:25,1,Balma-Gramont,52,4986,13,stop_area:SA_88
+line:25,1,Balma-Gramont,52,4986,14,stop_area:SA_828
+line:25,1,Balma-Gramont,52,4986,15,stop_area:SA_2589
+line:25,1,Balma-Gramont,52,4986,16,stop_area:SA_69
+line:25,1,Balma-Gramont,52,4986,17,stop_area:SA_692
+line:25,1,Balma-Gramont,52,4986,18,stop_area:SA_1296
+line:25,1,Balma-Gramont,52,4986,19,stop_area:SA_471
+line:25,1,Balma-Gramont,52,4986,20,stop_area:SA_1068
 line:104,0,Tibaous,100,5173,1,stop_area:SA_206
 line:104,0,Tibaous,100,5173,2,stop_area:SA_557
 line:104,0,Tibaous,100,5173,3,stop_area:SA_1363
@@ -1639,237 +1634,212 @@ line:29,1,Université Paul Sabatier,100,5055,13,stop_area:SA_989
 line:29,1,Université Paul Sabatier,100,5055,14,stop_area:SA_965
 line:29,1,Université Paul Sabatier,100,5055,15,stop_area:SA_1911
 line:29,1,Université Paul Sabatier,100,5055,16,stop_area:SA_130
-line:31,0,Muret Lycée,36,19036,1,stop_area:SA_206
-line:31,0,Muret Lycée,36,19036,2,stop_area:SA_2008
-line:31,0,Muret Lycée,36,19036,3,stop_area:SA_781
-line:31,0,Muret Lycée,36,19036,4,stop_area:SA_681
-line:31,0,Muret Lycée,36,19036,5,stop_area:SA_1555
-line:31,0,Muret Lycée,36,19036,6,stop_area:SA_387
-line:31,0,Muret Lycée,36,19036,7,stop_area:SA_1214
-line:31,0,Muret Lycée,36,19036,8,stop_area:SA_615
-line:31,0,Muret Lycée,36,19036,9,stop_area:SA_630
-line:31,0,Muret Lycée,36,19036,10,stop_area:SA_337
-line:31,0,Muret Lycée,36,19036,11,stop_area:SA_51
-line:31,0,Muret Lycée,36,19036,12,stop_area:SA_421
-line:31,0,Muret Lycée,36,19036,13,stop_area:SA_8
-line:31,0,Muret Lycée,36,19036,14,stop_area:SA_1402
-line:31,0,Muret Lycée,36,19036,15,stop_area:SA_809
-line:31,0,Muret Lycée,36,19036,16,stop_area:SA_1046
-line:31,0,Muret Lycée,36,19036,17,stop_area:SA_418
-line:31,0,Muret Lycée,36,19036,18,stop_area:SA_759
-line:31,0,Muret Lycée,36,19036,19,stop_area:SA_613
-line:31,0,Muret Lycée,36,19036,20,stop_area:SA_1421
-line:31,0,Muret Lycée,36,19036,21,stop_area:SA_1823
-line:31,0,Muret Lycée,36,19036,22,stop_area:SA_909
-line:31,0,Muret Lycée,36,19036,23,stop_area:SA_262
-line:31,0,Muret Lycée,36,19036,24,stop_area:SA_523
-line:31,0,Muret Lycée,36,19036,25,stop_area:SA_413
-line:31,0,Muret Lycée,36,19036,26,stop_area:SA_1888
-line:31,0,Muret Lycée,36,19036,27,stop_area:SA_1416
-line:31,0,Muret Lycée,36,19036,28,stop_area:SA_1234
-line:31,0,Muret Lycée,36,19036,29,stop_area:SA_26
-line:31,0,Muret Lycée,36,19036,30,stop_area:SA_232
-line:31,0,Muret Lycée,36,19036,31,stop_area:SA_1067
-line:31,0,Muret Lycée,36,19036,32,stop_area:SA_1852
-line:31,0,Muret Lycée,36,19036,33,stop_area:SA_1578
-line:31,0,Muret Lycée,36,19036,34,stop_area:SA_1639
-line:31,0,Muret Lycée,36,19036,35,stop_area:SA_1558
-line:31,0,Muret Lycée,36,19036,36,stop_area:SA_854
-line:31,0,Muret Lycée,36,19036,37,stop_area:SA_917
-line:31,0,Muret Lycée,36,19036,38,stop_area:SA_83
-line:31,0,Muret Lycée,36,19036,39,stop_area:SA_1036
-line:31,0,Muret Lycée,36,19036,40,stop_area:SA_2085
-line:31,0,Muret Lycée,36,19036,41,stop_area:SA_928
-line:31,0,Muret Lycée,36,19036,42,stop_area:SA_1760
-line:31,0,Muret Lycée,36,19036,43,stop_area:SA_1028
-line:31,0,Muret Lycée,36,19036,44,stop_area:SA_2653
-line:31,0,Muret Lycée,36,19036,45,stop_area:SA_475
-line:31,0,Muret Lycée,36,19036,46,stop_area:SA_1995
-line:31,0,Muret Lycée,36,19036,47,stop_area:SA_696
-line:31,0,Muret Lycée,36,19036,48,stop_area:SA_1778
-line:31,0,Muret Lycée,36,19036,49,stop_area:SA_1123
-line:31,1,Basso Cambo,31,18970,1,stop_area:SA_1123
-line:31,1,Basso Cambo,31,18970,2,stop_area:SA_1778
-line:31,1,Basso Cambo,31,18970,3,stop_area:SA_696
-line:31,1,Basso Cambo,31,18970,4,stop_area:SA_1995
-line:31,1,Basso Cambo,31,18970,5,stop_area:SA_475
-line:31,1,Basso Cambo,31,18970,6,stop_area:SA_1028
-line:31,1,Basso Cambo,31,18970,7,stop_area:SA_1760
-line:31,1,Basso Cambo,31,18970,8,stop_area:SA_928
-line:31,1,Basso Cambo,31,18970,9,stop_area:SA_2085
-line:31,1,Basso Cambo,31,18970,10,stop_area:SA_1036
-line:31,1,Basso Cambo,31,18970,11,stop_area:SA_83
-line:31,1,Basso Cambo,31,18970,12,stop_area:SA_917
-line:31,1,Basso Cambo,31,18970,13,stop_area:SA_854
-line:31,1,Basso Cambo,31,18970,14,stop_area:SA_917
-line:31,1,Basso Cambo,31,18970,15,stop_area:SA_1852
-line:31,1,Basso Cambo,31,18970,16,stop_area:SA_1067
-line:31,1,Basso Cambo,31,18970,17,stop_area:SA_232
-line:31,1,Basso Cambo,31,18970,18,stop_area:SA_26
-line:31,1,Basso Cambo,31,18970,19,stop_area:SA_1234
-line:31,1,Basso Cambo,31,18970,20,stop_area:SA_1416
-line:31,1,Basso Cambo,31,18970,21,stop_area:SA_1888
-line:31,1,Basso Cambo,31,18970,22,stop_area:SA_413
-line:31,1,Basso Cambo,31,18970,23,stop_area:SA_523
-line:31,1,Basso Cambo,31,18970,24,stop_area:SA_909
-line:31,1,Basso Cambo,31,18970,25,stop_area:SA_1823
-line:31,1,Basso Cambo,31,18970,26,stop_area:SA_1421
-line:31,1,Basso Cambo,31,18970,27,stop_area:SA_613
-line:31,1,Basso Cambo,31,18970,28,stop_area:SA_759
-line:31,1,Basso Cambo,31,18970,29,stop_area:SA_418
-line:31,1,Basso Cambo,31,18970,30,stop_area:SA_1046
-line:31,1,Basso Cambo,31,18970,31,stop_area:SA_809
-line:31,1,Basso Cambo,31,18970,32,stop_area:SA_1402
-line:31,1,Basso Cambo,31,18970,33,stop_area:SA_8
-line:31,1,Basso Cambo,31,18970,34,stop_area:SA_421
-line:31,1,Basso Cambo,31,18970,35,stop_area:SA_51
-line:31,1,Basso Cambo,31,18970,36,stop_area:SA_337
-line:31,1,Basso Cambo,31,18970,37,stop_area:SA_630
-line:31,1,Basso Cambo,31,18970,38,stop_area:SA_615
-line:31,1,Basso Cambo,31,18970,39,stop_area:SA_1214
-line:31,1,Basso Cambo,31,18970,40,stop_area:SA_387
-line:31,1,Basso Cambo,31,18970,41,stop_area:SA_1555
-line:31,1,Basso Cambo,31,18970,42,stop_area:SA_681
-line:31,1,Basso Cambo,31,18970,43,stop_area:SA_781
-line:31,1,Basso Cambo,31,18970,44,stop_area:SA_2008
-line:31,1,Basso Cambo,31,18970,45,stop_area:SA_206
-line:32,0,Saint-Jory Collège,95,18195,1,stop_area:SA_332
-line:32,0,Saint-Jory Collège,95,18195,2,stop_area:SA_1802
-line:32,0,Saint-Jory Collège,95,18195,3,stop_area:SA_933
-line:32,0,Saint-Jory Collège,95,18195,4,stop_area:SA_1700
-line:32,0,Saint-Jory Collège,95,18195,5,stop_area:SA_1871
-line:32,0,Saint-Jory Collège,95,18195,6,stop_area:SA_1111
-line:32,0,Saint-Jory Collège,95,18195,7,stop_area:SA_1064
-line:32,0,Saint-Jory Collège,95,18195,8,stop_area:SA_147
-line:32,0,Saint-Jory Collège,95,18195,9,stop_area:SA_906
-line:32,0,Saint-Jory Collège,95,18195,10,stop_area:SA_1197
-line:32,0,Saint-Jory Collège,95,18195,11,stop_area:SA_585
-line:32,0,Saint-Jory Collège,95,18195,12,stop_area:SA_1722
-line:32,0,Saint-Jory Collège,95,18195,13,stop_area:SA_1259
-line:32,0,Saint-Jory Collège,95,18195,14,stop_area:SA_678
-line:32,0,Saint-Jory Collège,95,18195,15,stop_area:SA_208
-line:32,0,Saint-Jory Collège,95,18195,16,stop_area:SA_851
-line:32,0,Saint-Jory Collège,95,18195,17,stop_area:SA_810
-line:32,0,Saint-Jory Collège,95,18195,18,stop_area:SA_515
-line:32,0,Saint-Jory Collège,95,18195,19,stop_area:SA_117
-line:32,0,Saint-Jory Collège,95,18195,20,stop_area:SA_2368
-line:32,0,Saint-Jory Collège,95,18195,21,stop_area:SA_1275
-line:32,0,Saint-Jory Collège,95,18195,22,stop_area:SA_60
-line:32,0,Saint-Jory Collège,95,18195,23,stop_area:SA_1990
-line:32,0,Saint-Jory Collège,95,18195,24,stop_area:SA_845
-line:32,0,Saint-Jory Collège,95,18195,25,stop_area:SA_654
-line:32,0,Saint-Jory Collège,95,18195,26,stop_area:SA_219
-line:32,0,Saint-Jory Collège,95,18195,27,stop_area:SA_28
-line:32,0,Saint-Jory Collège,95,18195,28,stop_area:SA_398
-line:32,0,Saint-Jory Collège,95,18195,29,stop_area:SA_1681
-line:32,0,Saint-Jory Collège,95,18195,30,stop_area:SA_616
-line:32,0,Saint-Jory Collège,95,18195,31,stop_area:SA_465
-line:32,0,Saint-Jory Collège,95,18195,32,stop_area:SA_2367
-line:32,0,Saint-Jory Collège,95,18195,33,stop_area:SA_331
-line:32,0,Saint-Jory Collège,95,18195,34,stop_area:SA_1817
-line:32,0,Saint-Jory Collège,95,18195,35,stop_area:SA_2484
-line:32,0,Saint-Jory Collège,95,18195,36,stop_area:SA_2482
-line:32,0,Saint-Jory Collège,95,18195,37,stop_area:SA_2483
-line:32,0,Saint-Jory Collège,95,18195,38,stop_area:SA_1272
-line:32,0,Saint-Jory Collège,95,18195,39,stop_area:SA_2481
-line:32,0,Saint-Jory Collège,95,18195,40,stop_area:SA_2453
-line:32,1,La Vache,93,18030,1,stop_area:SA_2453
-line:32,1,La Vache,93,18030,2,stop_area:SA_2481
-line:32,1,La Vache,93,18030,3,stop_area:SA_1272
-line:32,1,La Vache,93,18030,4,stop_area:SA_2483
-line:32,1,La Vache,93,18030,5,stop_area:SA_2482
-line:32,1,La Vache,93,18030,6,stop_area:SA_2484
-line:32,1,La Vache,93,18030,7,stop_area:SA_1817
-line:32,1,La Vache,93,18030,8,stop_area:SA_331
-line:32,1,La Vache,93,18030,9,stop_area:SA_2367
-line:32,1,La Vache,93,18030,10,stop_area:SA_465
-line:32,1,La Vache,93,18030,11,stop_area:SA_616
-line:32,1,La Vache,93,18030,12,stop_area:SA_1681
-line:32,1,La Vache,93,18030,13,stop_area:SA_398
-line:32,1,La Vache,93,18030,14,stop_area:SA_28
-line:32,1,La Vache,93,18030,15,stop_area:SA_219
-line:32,1,La Vache,93,18030,16,stop_area:SA_654
-line:32,1,La Vache,93,18030,17,stop_area:SA_845
-line:32,1,La Vache,93,18030,18,stop_area:SA_1990
-line:32,1,La Vache,93,18030,19,stop_area:SA_60
-line:32,1,La Vache,93,18030,20,stop_area:SA_1275
-line:32,1,La Vache,93,18030,21,stop_area:SA_2368
-line:32,1,La Vache,93,18030,22,stop_area:SA_117
-line:32,1,La Vache,93,18030,23,stop_area:SA_515
-line:32,1,La Vache,93,18030,24,stop_area:SA_810
-line:32,1,La Vache,93,18030,25,stop_area:SA_851
-line:32,1,La Vache,93,18030,26,stop_area:SA_678
-line:32,1,La Vache,93,18030,27,stop_area:SA_1259
-line:32,1,La Vache,93,18030,28,stop_area:SA_1722
-line:32,1,La Vache,93,18030,29,stop_area:SA_585
-line:32,1,La Vache,93,18030,30,stop_area:SA_1197
-line:32,1,La Vache,93,18030,31,stop_area:SA_906
-line:32,1,La Vache,93,18030,32,stop_area:SA_147
-line:32,1,La Vache,93,18030,33,stop_area:SA_1064
-line:32,1,La Vache,93,18030,34,stop_area:SA_1111
-line:32,1,La Vache,93,18030,35,stop_area:SA_1700
-line:32,1,La Vache,93,18030,36,stop_area:SA_933
-line:32,1,La Vache,93,18030,37,stop_area:SA_1802
-line:32,1,La Vache,93,18030,38,stop_area:SA_332
-line:33,0,St-Alban Ctre Cial,97,9599,1,stop_area:SA_801
-line:33,0,St-Alban Ctre Cial,97,9599,2,stop_area:SA_858
-line:33,0,St-Alban Ctre Cial,97,9599,3,stop_area:SA_151
-line:33,0,St-Alban Ctre Cial,97,9599,4,stop_area:SA_1758
-line:33,0,St-Alban Ctre Cial,97,9599,5,stop_area:SA_440
-line:33,0,St-Alban Ctre Cial,97,9599,6,stop_area:SA_716
-line:33,0,St-Alban Ctre Cial,97,9599,7,stop_area:SA_1840
-line:33,0,St-Alban Ctre Cial,97,9599,8,stop_area:SA_1987
-line:33,0,St-Alban Ctre Cial,97,9599,9,stop_area:SA_1575
-line:33,0,St-Alban Ctre Cial,97,9599,10,stop_area:SA_1110
-line:33,0,St-Alban Ctre Cial,97,9599,11,stop_area:SA_345
-line:33,0,St-Alban Ctre Cial,97,9599,12,stop_area:SA_1629
-line:33,0,St-Alban Ctre Cial,97,9599,13,stop_area:SA_1074
-line:33,0,St-Alban Ctre Cial,97,9599,14,stop_area:SA_889
-line:33,0,St-Alban Ctre Cial,97,9599,15,stop_area:SA_981
-line:33,0,St-Alban Ctre Cial,97,9599,16,stop_area:SA_1529
-line:33,0,St-Alban Ctre Cial,97,9599,17,stop_area:SA_139
-line:33,0,St-Alban Ctre Cial,97,9599,18,stop_area:SA_164
-line:33,0,St-Alban Ctre Cial,97,9599,19,stop_area:SA_568
-line:33,0,St-Alban Ctre Cial,97,9599,20,stop_area:SA_24
-line:33,0,St-Alban Ctre Cial,97,9599,21,stop_area:SA_292
-line:33,0,St-Alban Ctre Cial,97,9599,22,stop_area:SA_1574
-line:33,0,St-Alban Ctre Cial,97,9599,23,stop_area:SA_149
-line:33,0,St-Alban Ctre Cial,97,9599,24,stop_area:SA_649
-line:33,0,St-Alban Ctre Cial,97,9599,25,stop_area:SA_1316
-line:33,0,St-Alban Ctre Cial,97,9599,26,stop_area:SA_363
-line:33,0,St-Alban Ctre Cial,97,9599,27,stop_area:SA_1280
-line:33,0,St-Alban Ctre Cial,97,9599,28,stop_area:SA_1170
-line:33,0,St-Alban Ctre Cial,97,9599,29,stop_area:SA_407
-line:33,0,St-Alban Ctre Cial,97,9599,30,stop_area:SA_111
-line:33,1,Trois Cocus,95,9286,1,stop_area:SA_111
-line:33,1,Trois Cocus,95,9286,2,stop_area:SA_407
-line:33,1,Trois Cocus,95,9286,3,stop_area:SA_1170
-line:33,1,Trois Cocus,95,9286,4,stop_area:SA_1280
-line:33,1,Trois Cocus,95,9286,5,stop_area:SA_363
-line:33,1,Trois Cocus,95,9286,6,stop_area:SA_1316
-line:33,1,Trois Cocus,95,9286,7,stop_area:SA_649
-line:33,1,Trois Cocus,95,9286,8,stop_area:SA_149
-line:33,1,Trois Cocus,95,9286,9,stop_area:SA_1574
-line:33,1,Trois Cocus,95,9286,10,stop_area:SA_292
-line:33,1,Trois Cocus,95,9286,11,stop_area:SA_24
-line:33,1,Trois Cocus,95,9286,12,stop_area:SA_568
-line:33,1,Trois Cocus,95,9286,13,stop_area:SA_164
-line:33,1,Trois Cocus,95,9286,14,stop_area:SA_139
-line:33,1,Trois Cocus,95,9286,15,stop_area:SA_1529
-line:33,1,Trois Cocus,95,9286,16,stop_area:SA_981
-line:33,1,Trois Cocus,95,9286,17,stop_area:SA_889
-line:33,1,Trois Cocus,95,9286,18,stop_area:SA_1074
-line:33,1,Trois Cocus,95,9286,19,stop_area:SA_1629
-line:33,1,Trois Cocus,95,9286,20,stop_area:SA_345
-line:33,1,Trois Cocus,95,9286,21,stop_area:SA_1110
-line:33,1,Trois Cocus,95,9286,22,stop_area:SA_1575
-line:33,1,Trois Cocus,95,9286,23,stop_area:SA_1987
-line:33,1,Trois Cocus,95,9286,24,stop_area:SA_1840
-line:33,1,Trois Cocus,95,9286,25,stop_area:SA_716
-line:33,1,Trois Cocus,95,9286,26,stop_area:SA_440
-line:33,1,Trois Cocus,95,9286,27,stop_area:SA_1758
-line:33,1,Trois Cocus,95,9286,28,stop_area:SA_151
-line:33,1,Trois Cocus,95,9286,29,stop_area:SA_801
+line:31,0,Seysses Gay,30,12826,1,stop_area:SA_206
+line:31,0,Seysses Gay,30,12826,2,stop_area:SA_2008
+line:31,0,Seysses Gay,30,12826,3,stop_area:SA_781
+line:31,0,Seysses Gay,30,12826,4,stop_area:SA_681
+line:31,0,Seysses Gay,30,12826,5,stop_area:SA_1555
+line:31,0,Seysses Gay,30,12826,6,stop_area:SA_387
+line:31,0,Seysses Gay,30,12826,7,stop_area:SA_1214
+line:31,0,Seysses Gay,30,12826,8,stop_area:SA_615
+line:31,0,Seysses Gay,30,12826,9,stop_area:SA_630
+line:31,0,Seysses Gay,30,12826,10,stop_area:SA_337
+line:31,0,Seysses Gay,30,12826,11,stop_area:SA_51
+line:31,0,Seysses Gay,30,12826,12,stop_area:SA_421
+line:31,0,Seysses Gay,30,12826,13,stop_area:SA_8
+line:31,0,Seysses Gay,30,12826,14,stop_area:SA_1402
+line:31,0,Seysses Gay,30,12826,15,stop_area:SA_809
+line:31,0,Seysses Gay,30,12826,16,stop_area:SA_1046
+line:31,0,Seysses Gay,30,12826,17,stop_area:SA_418
+line:31,0,Seysses Gay,30,12826,18,stop_area:SA_759
+line:31,0,Seysses Gay,30,12826,19,stop_area:SA_613
+line:31,0,Seysses Gay,30,12826,20,stop_area:SA_1421
+line:31,0,Seysses Gay,30,12826,21,stop_area:SA_1823
+line:31,0,Seysses Gay,30,12826,22,stop_area:SA_909
+line:31,0,Seysses Gay,30,12826,23,stop_area:SA_262
+line:31,0,Seysses Gay,30,12826,24,stop_area:SA_523
+line:31,0,Seysses Gay,30,12826,25,stop_area:SA_413
+line:31,0,Seysses Gay,30,12826,26,stop_area:SA_1888
+line:31,0,Seysses Gay,30,12826,27,stop_area:SA_1416
+line:31,0,Seysses Gay,30,12826,28,stop_area:SA_1234
+line:31,0,Seysses Gay,30,12826,29,stop_area:SA_26
+line:31,0,Seysses Gay,30,12826,30,stop_area:SA_232
+line:31,0,Seysses Gay,30,12826,31,stop_area:SA_1067
+line:31,0,Seysses Gay,30,12826,32,stop_area:SA_1852
+line:31,0,Seysses Gay,30,12826,33,stop_area:SA_1578
+line:31,0,Seysses Gay,30,12826,34,stop_area:SA_1639
+line:31,0,Seysses Gay,30,12826,35,stop_area:SA_1558
+line:31,0,Seysses Gay,30,12826,36,stop_area:SA_854
+line:31,1,Basso Cambo,28,12776,1,stop_area:SA_854
+line:31,1,Basso Cambo,28,12776,2,stop_area:SA_917
+line:31,1,Basso Cambo,28,12776,3,stop_area:SA_1852
+line:31,1,Basso Cambo,28,12776,4,stop_area:SA_1067
+line:31,1,Basso Cambo,28,12776,5,stop_area:SA_232
+line:31,1,Basso Cambo,28,12776,6,stop_area:SA_26
+line:31,1,Basso Cambo,28,12776,7,stop_area:SA_1234
+line:31,1,Basso Cambo,28,12776,8,stop_area:SA_1416
+line:31,1,Basso Cambo,28,12776,9,stop_area:SA_1888
+line:31,1,Basso Cambo,28,12776,10,stop_area:SA_413
+line:31,1,Basso Cambo,28,12776,11,stop_area:SA_523
+line:31,1,Basso Cambo,28,12776,12,stop_area:SA_909
+line:31,1,Basso Cambo,28,12776,13,stop_area:SA_1823
+line:31,1,Basso Cambo,28,12776,14,stop_area:SA_1421
+line:31,1,Basso Cambo,28,12776,15,stop_area:SA_613
+line:31,1,Basso Cambo,28,12776,16,stop_area:SA_759
+line:31,1,Basso Cambo,28,12776,17,stop_area:SA_418
+line:31,1,Basso Cambo,28,12776,18,stop_area:SA_1046
+line:31,1,Basso Cambo,28,12776,19,stop_area:SA_809
+line:31,1,Basso Cambo,28,12776,20,stop_area:SA_1402
+line:31,1,Basso Cambo,28,12776,21,stop_area:SA_8
+line:31,1,Basso Cambo,28,12776,22,stop_area:SA_421
+line:31,1,Basso Cambo,28,12776,23,stop_area:SA_51
+line:31,1,Basso Cambo,28,12776,24,stop_area:SA_337
+line:31,1,Basso Cambo,28,12776,25,stop_area:SA_630
+line:31,1,Basso Cambo,28,12776,26,stop_area:SA_615
+line:31,1,Basso Cambo,28,12776,27,stop_area:SA_1214
+line:31,1,Basso Cambo,28,12776,28,stop_area:SA_387
+line:31,1,Basso Cambo,28,12776,29,stop_area:SA_1555
+line:31,1,Basso Cambo,28,12776,30,stop_area:SA_681
+line:31,1,Basso Cambo,28,12776,31,stop_area:SA_781
+line:31,1,Basso Cambo,28,12776,32,stop_area:SA_2008
+line:31,1,Basso Cambo,28,12776,33,stop_area:SA_206
+line:32,0,Saint-Jory Collège,97,18195,1,stop_area:SA_332
+line:32,0,Saint-Jory Collège,97,18195,2,stop_area:SA_1802
+line:32,0,Saint-Jory Collège,97,18195,3,stop_area:SA_933
+line:32,0,Saint-Jory Collège,97,18195,4,stop_area:SA_1700
+line:32,0,Saint-Jory Collège,97,18195,5,stop_area:SA_1871
+line:32,0,Saint-Jory Collège,97,18195,6,stop_area:SA_1111
+line:32,0,Saint-Jory Collège,97,18195,7,stop_area:SA_1064
+line:32,0,Saint-Jory Collège,97,18195,8,stop_area:SA_147
+line:32,0,Saint-Jory Collège,97,18195,9,stop_area:SA_906
+line:32,0,Saint-Jory Collège,97,18195,10,stop_area:SA_1197
+line:32,0,Saint-Jory Collège,97,18195,11,stop_area:SA_585
+line:32,0,Saint-Jory Collège,97,18195,12,stop_area:SA_1722
+line:32,0,Saint-Jory Collège,97,18195,13,stop_area:SA_1259
+line:32,0,Saint-Jory Collège,97,18195,14,stop_area:SA_678
+line:32,0,Saint-Jory Collège,97,18195,15,stop_area:SA_208
+line:32,0,Saint-Jory Collège,97,18195,16,stop_area:SA_851
+line:32,0,Saint-Jory Collège,97,18195,17,stop_area:SA_810
+line:32,0,Saint-Jory Collège,97,18195,18,stop_area:SA_515
+line:32,0,Saint-Jory Collège,97,18195,19,stop_area:SA_117
+line:32,0,Saint-Jory Collège,97,18195,20,stop_area:SA_2368
+line:32,0,Saint-Jory Collège,97,18195,21,stop_area:SA_1275
+line:32,0,Saint-Jory Collège,97,18195,22,stop_area:SA_60
+line:32,0,Saint-Jory Collège,97,18195,23,stop_area:SA_1990
+line:32,0,Saint-Jory Collège,97,18195,24,stop_area:SA_845
+line:32,0,Saint-Jory Collège,97,18195,25,stop_area:SA_654
+line:32,0,Saint-Jory Collège,97,18195,26,stop_area:SA_219
+line:32,0,Saint-Jory Collège,97,18195,27,stop_area:SA_28
+line:32,0,Saint-Jory Collège,97,18195,28,stop_area:SA_398
+line:32,0,Saint-Jory Collège,97,18195,29,stop_area:SA_1681
+line:32,0,Saint-Jory Collège,97,18195,30,stop_area:SA_616
+line:32,0,Saint-Jory Collège,97,18195,31,stop_area:SA_465
+line:32,0,Saint-Jory Collège,97,18195,32,stop_area:SA_2367
+line:32,0,Saint-Jory Collège,97,18195,33,stop_area:SA_331
+line:32,0,Saint-Jory Collège,97,18195,34,stop_area:SA_1817
+line:32,0,Saint-Jory Collège,97,18195,35,stop_area:SA_2484
+line:32,0,Saint-Jory Collège,97,18195,36,stop_area:SA_2482
+line:32,0,Saint-Jory Collège,97,18195,37,stop_area:SA_2483
+line:32,0,Saint-Jory Collège,97,18195,38,stop_area:SA_1272
+line:32,0,Saint-Jory Collège,97,18195,39,stop_area:SA_2481
+line:32,0,Saint-Jory Collège,97,18195,40,stop_area:SA_2453
+line:32,1,La Vache,96,18030,1,stop_area:SA_2453
+line:32,1,La Vache,96,18030,2,stop_area:SA_2481
+line:32,1,La Vache,96,18030,3,stop_area:SA_1272
+line:32,1,La Vache,96,18030,4,stop_area:SA_2483
+line:32,1,La Vache,96,18030,5,stop_area:SA_2482
+line:32,1,La Vache,96,18030,6,stop_area:SA_2484
+line:32,1,La Vache,96,18030,7,stop_area:SA_1817
+line:32,1,La Vache,96,18030,8,stop_area:SA_331
+line:32,1,La Vache,96,18030,9,stop_area:SA_2367
+line:32,1,La Vache,96,18030,10,stop_area:SA_465
+line:32,1,La Vache,96,18030,11,stop_area:SA_616
+line:32,1,La Vache,96,18030,12,stop_area:SA_1681
+line:32,1,La Vache,96,18030,13,stop_area:SA_398
+line:32,1,La Vache,96,18030,14,stop_area:SA_28
+line:32,1,La Vache,96,18030,15,stop_area:SA_219
+line:32,1,La Vache,96,18030,16,stop_area:SA_654
+line:32,1,La Vache,96,18030,17,stop_area:SA_845
+line:32,1,La Vache,96,18030,18,stop_area:SA_1990
+line:32,1,La Vache,96,18030,19,stop_area:SA_60
+line:32,1,La Vache,96,18030,20,stop_area:SA_1275
+line:32,1,La Vache,96,18030,21,stop_area:SA_2368
+line:32,1,La Vache,96,18030,22,stop_area:SA_117
+line:32,1,La Vache,96,18030,23,stop_area:SA_515
+line:32,1,La Vache,96,18030,24,stop_area:SA_810
+line:32,1,La Vache,96,18030,25,stop_area:SA_851
+line:32,1,La Vache,96,18030,26,stop_area:SA_678
+line:32,1,La Vache,96,18030,27,stop_area:SA_1259
+line:32,1,La Vache,96,18030,28,stop_area:SA_1722
+line:32,1,La Vache,96,18030,29,stop_area:SA_585
+line:32,1,La Vache,96,18030,30,stop_area:SA_1197
+line:32,1,La Vache,96,18030,31,stop_area:SA_906
+line:32,1,La Vache,96,18030,32,stop_area:SA_147
+line:32,1,La Vache,96,18030,33,stop_area:SA_1064
+line:32,1,La Vache,96,18030,34,stop_area:SA_1111
+line:32,1,La Vache,96,18030,35,stop_area:SA_1700
+line:32,1,La Vache,96,18030,36,stop_area:SA_933
+line:32,1,La Vache,96,18030,37,stop_area:SA_1802
+line:32,1,La Vache,96,18030,38,stop_area:SA_332
+line:33,0,St-Alban Ctre Cial,98,9599,1,stop_area:SA_801
+line:33,0,St-Alban Ctre Cial,98,9599,2,stop_area:SA_858
+line:33,0,St-Alban Ctre Cial,98,9599,3,stop_area:SA_151
+line:33,0,St-Alban Ctre Cial,98,9599,4,stop_area:SA_1758
+line:33,0,St-Alban Ctre Cial,98,9599,5,stop_area:SA_440
+line:33,0,St-Alban Ctre Cial,98,9599,6,stop_area:SA_716
+line:33,0,St-Alban Ctre Cial,98,9599,7,stop_area:SA_1840
+line:33,0,St-Alban Ctre Cial,98,9599,8,stop_area:SA_1987
+line:33,0,St-Alban Ctre Cial,98,9599,9,stop_area:SA_1575
+line:33,0,St-Alban Ctre Cial,98,9599,10,stop_area:SA_1110
+line:33,0,St-Alban Ctre Cial,98,9599,11,stop_area:SA_345
+line:33,0,St-Alban Ctre Cial,98,9599,12,stop_area:SA_1629
+line:33,0,St-Alban Ctre Cial,98,9599,13,stop_area:SA_1074
+line:33,0,St-Alban Ctre Cial,98,9599,14,stop_area:SA_889
+line:33,0,St-Alban Ctre Cial,98,9599,15,stop_area:SA_981
+line:33,0,St-Alban Ctre Cial,98,9599,16,stop_area:SA_1529
+line:33,0,St-Alban Ctre Cial,98,9599,17,stop_area:SA_139
+line:33,0,St-Alban Ctre Cial,98,9599,18,stop_area:SA_164
+line:33,0,St-Alban Ctre Cial,98,9599,19,stop_area:SA_568
+line:33,0,St-Alban Ctre Cial,98,9599,20,stop_area:SA_24
+line:33,0,St-Alban Ctre Cial,98,9599,21,stop_area:SA_292
+line:33,0,St-Alban Ctre Cial,98,9599,22,stop_area:SA_1574
+line:33,0,St-Alban Ctre Cial,98,9599,23,stop_area:SA_149
+line:33,0,St-Alban Ctre Cial,98,9599,24,stop_area:SA_649
+line:33,0,St-Alban Ctre Cial,98,9599,25,stop_area:SA_1316
+line:33,0,St-Alban Ctre Cial,98,9599,26,stop_area:SA_363
+line:33,0,St-Alban Ctre Cial,98,9599,27,stop_area:SA_1280
+line:33,0,St-Alban Ctre Cial,98,9599,28,stop_area:SA_1170
+line:33,0,St-Alban Ctre Cial,98,9599,29,stop_area:SA_407
+line:33,0,St-Alban Ctre Cial,98,9599,30,stop_area:SA_111
+line:33,1,Trois Cocus,97,9286,1,stop_area:SA_111
+line:33,1,Trois Cocus,97,9286,2,stop_area:SA_407
+line:33,1,Trois Cocus,97,9286,3,stop_area:SA_1170
+line:33,1,Trois Cocus,97,9286,4,stop_area:SA_1280
+line:33,1,Trois Cocus,97,9286,5,stop_area:SA_363
+line:33,1,Trois Cocus,97,9286,6,stop_area:SA_1316
+line:33,1,Trois Cocus,97,9286,7,stop_area:SA_649
+line:33,1,Trois Cocus,97,9286,8,stop_area:SA_149
+line:33,1,Trois Cocus,97,9286,9,stop_area:SA_1574
+line:33,1,Trois Cocus,97,9286,10,stop_area:SA_292
+line:33,1,Trois Cocus,97,9286,11,stop_area:SA_24
+line:33,1,Trois Cocus,97,9286,12,stop_area:SA_568
+line:33,1,Trois Cocus,97,9286,13,stop_area:SA_164
+line:33,1,Trois Cocus,97,9286,14,stop_area:SA_139
+line:33,1,Trois Cocus,97,9286,15,stop_area:SA_1529
+line:33,1,Trois Cocus,97,9286,16,stop_area:SA_981
+line:33,1,Trois Cocus,97,9286,17,stop_area:SA_889
+line:33,1,Trois Cocus,97,9286,18,stop_area:SA_1074
+line:33,1,Trois Cocus,97,9286,19,stop_area:SA_1629
+line:33,1,Trois Cocus,97,9286,20,stop_area:SA_345
+line:33,1,Trois Cocus,97,9286,21,stop_area:SA_1110
+line:33,1,Trois Cocus,97,9286,22,stop_area:SA_1575
+line:33,1,Trois Cocus,97,9286,23,stop_area:SA_1987
+line:33,1,Trois Cocus,97,9286,24,stop_area:SA_1840
+line:33,1,Trois Cocus,97,9286,25,stop_area:SA_716
+line:33,1,Trois Cocus,97,9286,26,stop_area:SA_440
+line:33,1,Trois Cocus,97,9286,27,stop_area:SA_1758
+line:33,1,Trois Cocus,97,9286,28,stop_area:SA_151
+line:33,1,Trois Cocus,97,9286,29,stop_area:SA_801
 line:94,0,Compans-Caffarelli,100,13116,1,stop_area:SA_1800
 line:94,0,Compans-Caffarelli,100,13116,2,stop_area:SA_2348
 line:94,0,Compans-Caffarelli,100,13116,3,stop_area:SA_486
@@ -1947,57 +1917,57 @@ line:94,1,Tournefeuille Lycée,100,13472,37,stop_area:SA_1355
 line:94,1,Tournefeuille Lycée,100,13472,38,stop_area:SA_486
 line:94,1,Tournefeuille Lycée,100,13472,39,stop_area:SA_2348
 line:94,1,Tournefeuille Lycée,100,13472,40,stop_area:SA_1800
-line:38,0,Grand Rond,100,7617,1,stop_area:SA_1175
-line:38,0,Grand Rond,100,7617,2,stop_area:SA_1894
-line:38,0,Grand Rond,100,7617,3,stop_area:SA_1742
-line:38,0,Grand Rond,100,7617,4,stop_area:SA_95
-line:38,0,Grand Rond,100,7617,5,stop_area:SA_578
-line:38,0,Grand Rond,100,7617,6,stop_area:SA_136
-line:38,0,Grand Rond,100,7617,7,stop_area:SA_209
-line:38,0,Grand Rond,100,7617,8,stop_area:SA_1202
-line:38,0,Grand Rond,100,7617,9,stop_area:SA_605
-line:38,0,Grand Rond,100,7617,10,stop_area:SA_1019
-line:38,0,Grand Rond,100,7617,11,stop_area:SA_1625
-line:38,0,Grand Rond,100,7617,12,stop_area:SA_1886
-line:38,0,Grand Rond,100,7617,13,stop_area:SA_728
-line:38,0,Grand Rond,100,7617,14,stop_area:SA_1109
-line:38,0,Grand Rond,100,7617,15,stop_area:SA_574
-line:38,0,Grand Rond,100,7617,16,stop_area:SA_1626
-line:38,0,Grand Rond,100,7617,17,stop_area:SA_669
-line:38,0,Grand Rond,100,7617,18,stop_area:SA_1786
-line:38,0,Grand Rond,100,7617,19,stop_area:SA_275
-line:38,0,Grand Rond,100,7617,20,stop_area:SA_339
-line:38,0,Grand Rond,100,7617,21,stop_area:SA_189
-line:38,0,Grand Rond,100,7617,22,stop_area:SA_998
-line:38,0,Grand Rond,100,7617,23,stop_area:SA_774
-line:38,0,Grand Rond,100,7617,24,stop_area:SA_380
-line:38,0,Grand Rond,100,7617,25,stop_area:SA_830
-line:38,1,Pelletier Purpan,100,7775,1,stop_area:SA_830
-line:38,1,Pelletier Purpan,100,7775,2,stop_area:SA_380
-line:38,1,Pelletier Purpan,100,7775,3,stop_area:SA_774
-line:38,1,Pelletier Purpan,100,7775,4,stop_area:SA_998
-line:38,1,Pelletier Purpan,100,7775,5,stop_area:SA_189
-line:38,1,Pelletier Purpan,100,7775,6,stop_area:SA_339
-line:38,1,Pelletier Purpan,100,7775,7,stop_area:SA_275
-line:38,1,Pelletier Purpan,100,7775,8,stop_area:SA_1786
-line:38,1,Pelletier Purpan,100,7775,9,stop_area:SA_669
-line:38,1,Pelletier Purpan,100,7775,10,stop_area:SA_1626
-line:38,1,Pelletier Purpan,100,7775,11,stop_area:SA_574
-line:38,1,Pelletier Purpan,100,7775,12,stop_area:SA_1177
-line:38,1,Pelletier Purpan,100,7775,13,stop_area:SA_195
-line:38,1,Pelletier Purpan,100,7775,14,stop_area:SA_1757
-line:38,1,Pelletier Purpan,100,7775,15,stop_area:SA_188
-line:38,1,Pelletier Purpan,100,7775,16,stop_area:SA_921
-line:38,1,Pelletier Purpan,100,7775,17,stop_area:SA_1019
-line:38,1,Pelletier Purpan,100,7775,18,stop_area:SA_605
-line:38,1,Pelletier Purpan,100,7775,19,stop_area:SA_1202
-line:38,1,Pelletier Purpan,100,7775,20,stop_area:SA_209
-line:38,1,Pelletier Purpan,100,7775,21,stop_area:SA_136
-line:38,1,Pelletier Purpan,100,7775,22,stop_area:SA_578
-line:38,1,Pelletier Purpan,100,7775,23,stop_area:SA_95
-line:38,1,Pelletier Purpan,100,7775,24,stop_area:SA_1742
-line:38,1,Pelletier Purpan,100,7775,25,stop_area:SA_1894
-line:38,1,Pelletier Purpan,100,7775,26,stop_area:SA_1175
+line:38,0,Grand Rond,100,7650,1,stop_area:SA_1175
+line:38,0,Grand Rond,100,7650,2,stop_area:SA_1894
+line:38,0,Grand Rond,100,7650,3,stop_area:SA_1742
+line:38,0,Grand Rond,100,7650,4,stop_area:SA_95
+line:38,0,Grand Rond,100,7650,5,stop_area:SA_578
+line:38,0,Grand Rond,100,7650,6,stop_area:SA_136
+line:38,0,Grand Rond,100,7650,7,stop_area:SA_209
+line:38,0,Grand Rond,100,7650,8,stop_area:SA_1202
+line:38,0,Grand Rond,100,7650,9,stop_area:SA_605
+line:38,0,Grand Rond,100,7650,10,stop_area:SA_1019
+line:38,0,Grand Rond,100,7650,11,stop_area:SA_1625
+line:38,0,Grand Rond,100,7650,12,stop_area:SA_1886
+line:38,0,Grand Rond,100,7650,13,stop_area:SA_728
+line:38,0,Grand Rond,100,7650,14,stop_area:SA_1109
+line:38,0,Grand Rond,100,7650,15,stop_area:SA_574
+line:38,0,Grand Rond,100,7650,16,stop_area:SA_1626
+line:38,0,Grand Rond,100,7650,17,stop_area:SA_669
+line:38,0,Grand Rond,100,7650,18,stop_area:SA_1786
+line:38,0,Grand Rond,100,7650,19,stop_area:SA_275
+line:38,0,Grand Rond,100,7650,20,stop_area:SA_339
+line:38,0,Grand Rond,100,7650,21,stop_area:SA_189
+line:38,0,Grand Rond,100,7650,22,stop_area:SA_998
+line:38,0,Grand Rond,100,7650,23,stop_area:SA_774
+line:38,0,Grand Rond,100,7650,24,stop_area:SA_380
+line:38,0,Grand Rond,100,7650,25,stop_area:SA_830
+line:38,1,Pelletier Purpan,100,7808,1,stop_area:SA_830
+line:38,1,Pelletier Purpan,100,7808,2,stop_area:SA_380
+line:38,1,Pelletier Purpan,100,7808,3,stop_area:SA_774
+line:38,1,Pelletier Purpan,100,7808,4,stop_area:SA_998
+line:38,1,Pelletier Purpan,100,7808,5,stop_area:SA_189
+line:38,1,Pelletier Purpan,100,7808,6,stop_area:SA_339
+line:38,1,Pelletier Purpan,100,7808,7,stop_area:SA_275
+line:38,1,Pelletier Purpan,100,7808,8,stop_area:SA_1786
+line:38,1,Pelletier Purpan,100,7808,9,stop_area:SA_669
+line:38,1,Pelletier Purpan,100,7808,10,stop_area:SA_1626
+line:38,1,Pelletier Purpan,100,7808,11,stop_area:SA_574
+line:38,1,Pelletier Purpan,100,7808,12,stop_area:SA_1177
+line:38,1,Pelletier Purpan,100,7808,13,stop_area:SA_195
+line:38,1,Pelletier Purpan,100,7808,14,stop_area:SA_1757
+line:38,1,Pelletier Purpan,100,7808,15,stop_area:SA_188
+line:38,1,Pelletier Purpan,100,7808,16,stop_area:SA_921
+line:38,1,Pelletier Purpan,100,7808,17,stop_area:SA_1019
+line:38,1,Pelletier Purpan,100,7808,18,stop_area:SA_605
+line:38,1,Pelletier Purpan,100,7808,19,stop_area:SA_1202
+line:38,1,Pelletier Purpan,100,7808,20,stop_area:SA_209
+line:38,1,Pelletier Purpan,100,7808,21,stop_area:SA_136
+line:38,1,Pelletier Purpan,100,7808,22,stop_area:SA_578
+line:38,1,Pelletier Purpan,100,7808,23,stop_area:SA_95
+line:38,1,Pelletier Purpan,100,7808,24,stop_area:SA_1742
+line:38,1,Pelletier Purpan,100,7808,25,stop_area:SA_1894
+line:38,1,Pelletier Purpan,100,7808,26,stop_area:SA_1175
 line:39,0,Plaisance Monestié,100,12144,1,stop_area:SA_364
 line:39,0,Plaisance Monestié,100,12144,2,stop_area:SA_594
 line:39,0,Plaisance Monestié,100,12144,3,stop_area:SA_1257
@@ -2181,130 +2151,130 @@ line:41,1,La Vache,100,13705,29,stop_area:SA_763
 line:41,1,La Vache,100,13705,30,stop_area:SA_1080
 line:41,1,La Vache,100,13705,31,stop_area:SA_1802
 line:41,1,La Vache,100,13705,32,stop_area:SA_332
-line:42,0,Aéroconstellation,89,13582,1,stop_area:SA_1546
-line:42,0,Aéroconstellation,89,13582,2,stop_area:SA_724
-line:42,0,Aéroconstellation,89,13582,3,stop_area:SA_1637
-line:42,0,Aéroconstellation,89,13582,4,stop_area:SA_1724
-line:42,0,Aéroconstellation,89,13582,5,stop_area:SA_1459
-line:42,0,Aéroconstellation,89,13582,6,stop_area:SA_581
-line:42,0,Aéroconstellation,89,13582,7,stop_area:SA_1467
-line:42,0,Aéroconstellation,89,13582,8,stop_area:SA_694
-line:42,0,Aéroconstellation,89,13582,9,stop_area:SA_173
-line:42,0,Aéroconstellation,89,13582,10,stop_area:SA_771
-line:42,0,Aéroconstellation,89,13582,11,stop_area:SA_1570
-line:42,0,Aéroconstellation,89,13582,12,stop_area:SA_1631
-line:42,0,Aéroconstellation,89,13582,13,stop_area:SA_1551
-line:42,0,Aéroconstellation,89,13582,14,stop_area:SA_62
-line:42,0,Aéroconstellation,89,13582,15,stop_area:SA_1801
-line:42,0,Aéroconstellation,89,13582,16,stop_area:SA_964
-line:42,0,Aéroconstellation,89,13582,17,stop_area:SA_1883
-line:42,0,Aéroconstellation,89,13582,18,stop_area:SA_566
-line:42,0,Aéroconstellation,89,13582,19,stop_area:SA_1368
-line:42,0,Aéroconstellation,89,13582,20,stop_area:SA_888
-line:42,0,Aéroconstellation,89,13582,21,stop_area:SA_447
-line:42,0,Aéroconstellation,89,13582,22,stop_area:SA_171
-line:42,0,Aéroconstellation,89,13582,23,stop_area:SA_1329
-line:42,0,Aéroconstellation,89,13582,24,stop_area:SA_567
-line:42,0,Aéroconstellation,89,13582,25,stop_area:SA_1816
-line:42,0,Aéroconstellation,89,13582,26,stop_area:SA_138
-line:42,0,Aéroconstellation,89,13582,27,stop_area:SA_636
-line:42,0,Aéroconstellation,89,13582,28,stop_area:SA_1514
-line:42,0,Aéroconstellation,89,13582,29,stop_area:SA_783
-line:42,0,Aéroconstellation,89,13582,30,stop_area:SA_1201
-line:42,0,Aéroconstellation,89,13582,31,stop_area:SA_598
-line:42,0,Aéroconstellation,89,13582,32,stop_area:SA_313
-line:42,0,Aéroconstellation,89,13582,33,stop_area:SA_481
-line:42,0,Aéroconstellation,89,13582,34,stop_area:SA_377
-line:42,0,Aéroconstellation,89,13582,35,stop_area:SA_1965
-line:42,0,Aéroconstellation,89,13582,36,stop_area:SA_1785
-line:42,0,Aéroconstellation,89,13582,37,stop_area:SA_508
-line:42,0,Aéroconstellation,89,13582,38,stop_area:SA_472
-line:42,0,Aéroconstellation,89,13582,39,stop_area:SA_624
-line:42,1,Jeanne d'Arc,91,13571,1,stop_area:SA_624
-line:42,1,Jeanne d'Arc,91,13571,2,stop_area:SA_472
-line:42,1,Jeanne d'Arc,91,13571,3,stop_area:SA_508
-line:42,1,Jeanne d'Arc,91,13571,4,stop_area:SA_1785
-line:42,1,Jeanne d'Arc,91,13571,5,stop_area:SA_1965
-line:42,1,Jeanne d'Arc,91,13571,6,stop_area:SA_377
-line:42,1,Jeanne d'Arc,91,13571,7,stop_area:SA_481
-line:42,1,Jeanne d'Arc,91,13571,8,stop_area:SA_313
-line:42,1,Jeanne d'Arc,91,13571,9,stop_area:SA_598
-line:42,1,Jeanne d'Arc,91,13571,10,stop_area:SA_1201
-line:42,1,Jeanne d'Arc,91,13571,11,stop_area:SA_783
-line:42,1,Jeanne d'Arc,91,13571,12,stop_area:SA_1514
-line:42,1,Jeanne d'Arc,91,13571,13,stop_area:SA_636
-line:42,1,Jeanne d'Arc,91,13571,14,stop_area:SA_138
-line:42,1,Jeanne d'Arc,91,13571,15,stop_area:SA_1816
-line:42,1,Jeanne d'Arc,91,13571,16,stop_area:SA_567
-line:42,1,Jeanne d'Arc,91,13571,17,stop_area:SA_1329
-line:42,1,Jeanne d'Arc,91,13571,18,stop_area:SA_171
-line:42,1,Jeanne d'Arc,91,13571,19,stop_area:SA_447
-line:42,1,Jeanne d'Arc,91,13571,20,stop_area:SA_888
-line:42,1,Jeanne d'Arc,91,13571,21,stop_area:SA_1368
-line:42,1,Jeanne d'Arc,91,13571,22,stop_area:SA_566
-line:42,1,Jeanne d'Arc,91,13571,23,stop_area:SA_1883
-line:42,1,Jeanne d'Arc,91,13571,24,stop_area:SA_1801
-line:42,1,Jeanne d'Arc,91,13571,25,stop_area:SA_62
-line:42,1,Jeanne d'Arc,91,13571,26,stop_area:SA_1551
-line:42,1,Jeanne d'Arc,91,13571,27,stop_area:SA_1631
-line:42,1,Jeanne d'Arc,91,13571,28,stop_area:SA_1570
-line:42,1,Jeanne d'Arc,91,13571,29,stop_area:SA_771
-line:42,1,Jeanne d'Arc,91,13571,30,stop_area:SA_694
-line:42,1,Jeanne d'Arc,91,13571,31,stop_area:SA_1467
-line:42,1,Jeanne d'Arc,91,13571,32,stop_area:SA_581
-line:42,1,Jeanne d'Arc,91,13571,33,stop_area:SA_1459
-line:42,1,Jeanne d'Arc,91,13571,34,stop_area:SA_1724
-line:42,1,Jeanne d'Arc,91,13571,35,stop_area:SA_1637
-line:42,1,Jeanne d'Arc,91,13571,36,stop_area:SA_724
-line:42,1,Jeanne d'Arc,91,13571,37,stop_area:SA_1546
-line:43,0,Aussonne Agassines,96,12977,1,stop_area:SA_362
-line:43,0,Aussonne Agassines,96,12977,2,stop_area:SA_1799
-line:43,0,Aussonne Agassines,96,12977,3,stop_area:SA_1787
-line:43,0,Aussonne Agassines,96,12977,4,stop_area:SA_901
-line:43,0,Aussonne Agassines,96,12977,5,stop_area:SA_2503
-line:43,0,Aussonne Agassines,96,12977,6,stop_area:SA_1935
-line:43,0,Aussonne Agassines,96,12977,7,stop_area:SA_646
-line:43,0,Aussonne Agassines,96,12977,8,stop_area:SA_508
-line:43,0,Aussonne Agassines,96,12977,9,stop_area:SA_1645
-line:43,0,Aussonne Agassines,96,12977,10,stop_area:SA_2500
-line:43,0,Aussonne Agassines,96,12977,11,stop_area:SA_2502
-line:43,0,Aussonne Agassines,96,12977,12,stop_area:SA_2499
-line:43,0,Aussonne Agassines,96,12977,13,stop_area:SA_2498
-line:43,0,Aussonne Agassines,96,12977,14,stop_area:SA_636
-line:43,0,Aussonne Agassines,96,12977,15,stop_area:SA_2525
-line:43,0,Aussonne Agassines,96,12977,16,stop_area:SA_624
-line:43,0,Aussonne Agassines,96,12977,17,stop_area:SA_1481
-line:43,0,Aussonne Agassines,96,12977,18,stop_area:SA_55
-line:43,0,Aussonne Agassines,96,12977,19,stop_area:SA_1162
-line:43,0,Aussonne Agassines,96,12977,20,stop_area:SA_144
-line:43,0,Aussonne Agassines,96,12977,21,stop_area:SA_1856
-line:43,0,Aussonne Agassines,96,12977,22,stop_area:SA_1270
-line:43,0,Aussonne Agassines,96,12977,23,stop_area:SA_699
-line:43,0,Aussonne Agassines,96,12977,24,stop_area:SA_769
-line:43,1,Seilh Mairie,96,12977,1,stop_area:SA_769
-line:43,1,Seilh Mairie,96,12977,2,stop_area:SA_699
-line:43,1,Seilh Mairie,96,12977,3,stop_area:SA_1270
-line:43,1,Seilh Mairie,96,12977,4,stop_area:SA_1856
-line:43,1,Seilh Mairie,96,12977,5,stop_area:SA_144
-line:43,1,Seilh Mairie,96,12977,6,stop_area:SA_1162
-line:43,1,Seilh Mairie,96,12977,7,stop_area:SA_55
-line:43,1,Seilh Mairie,96,12977,8,stop_area:SA_1481
-line:43,1,Seilh Mairie,96,12977,9,stop_area:SA_624
-line:43,1,Seilh Mairie,96,12977,10,stop_area:SA_2525
-line:43,1,Seilh Mairie,96,12977,11,stop_area:SA_636
-line:43,1,Seilh Mairie,96,12977,12,stop_area:SA_2498
-line:43,1,Seilh Mairie,96,12977,13,stop_area:SA_2499
-line:43,1,Seilh Mairie,96,12977,14,stop_area:SA_2502
-line:43,1,Seilh Mairie,96,12977,15,stop_area:SA_2500
-line:43,1,Seilh Mairie,96,12977,16,stop_area:SA_1645
-line:43,1,Seilh Mairie,96,12977,17,stop_area:SA_508
-line:43,1,Seilh Mairie,96,12977,18,stop_area:SA_646
-line:43,1,Seilh Mairie,96,12977,19,stop_area:SA_1935
-line:43,1,Seilh Mairie,96,12977,20,stop_area:SA_2503
-line:43,1,Seilh Mairie,96,12977,21,stop_area:SA_901
-line:43,1,Seilh Mairie,96,12977,22,stop_area:SA_1787
-line:43,1,Seilh Mairie,96,12977,23,stop_area:SA_1799
-line:43,1,Seilh Mairie,96,12977,24,stop_area:SA_362
+line:42,0,Aéroconstellation,93,13583,1,stop_area:SA_1546
+line:42,0,Aéroconstellation,93,13583,2,stop_area:SA_724
+line:42,0,Aéroconstellation,93,13583,3,stop_area:SA_1637
+line:42,0,Aéroconstellation,93,13583,4,stop_area:SA_1724
+line:42,0,Aéroconstellation,93,13583,5,stop_area:SA_1459
+line:42,0,Aéroconstellation,93,13583,6,stop_area:SA_581
+line:42,0,Aéroconstellation,93,13583,7,stop_area:SA_1467
+line:42,0,Aéroconstellation,93,13583,8,stop_area:SA_694
+line:42,0,Aéroconstellation,93,13583,9,stop_area:SA_173
+line:42,0,Aéroconstellation,93,13583,10,stop_area:SA_771
+line:42,0,Aéroconstellation,93,13583,11,stop_area:SA_1570
+line:42,0,Aéroconstellation,93,13583,12,stop_area:SA_1631
+line:42,0,Aéroconstellation,93,13583,13,stop_area:SA_1551
+line:42,0,Aéroconstellation,93,13583,14,stop_area:SA_62
+line:42,0,Aéroconstellation,93,13583,15,stop_area:SA_1801
+line:42,0,Aéroconstellation,93,13583,16,stop_area:SA_964
+line:42,0,Aéroconstellation,93,13583,17,stop_area:SA_1883
+line:42,0,Aéroconstellation,93,13583,18,stop_area:SA_566
+line:42,0,Aéroconstellation,93,13583,19,stop_area:SA_1368
+line:42,0,Aéroconstellation,93,13583,20,stop_area:SA_888
+line:42,0,Aéroconstellation,93,13583,21,stop_area:SA_447
+line:42,0,Aéroconstellation,93,13583,22,stop_area:SA_171
+line:42,0,Aéroconstellation,93,13583,23,stop_area:SA_1329
+line:42,0,Aéroconstellation,93,13583,24,stop_area:SA_567
+line:42,0,Aéroconstellation,93,13583,25,stop_area:SA_1816
+line:42,0,Aéroconstellation,93,13583,26,stop_area:SA_138
+line:42,0,Aéroconstellation,93,13583,27,stop_area:SA_636
+line:42,0,Aéroconstellation,93,13583,28,stop_area:SA_1514
+line:42,0,Aéroconstellation,93,13583,29,stop_area:SA_783
+line:42,0,Aéroconstellation,93,13583,30,stop_area:SA_1201
+line:42,0,Aéroconstellation,93,13583,31,stop_area:SA_598
+line:42,0,Aéroconstellation,93,13583,32,stop_area:SA_313
+line:42,0,Aéroconstellation,93,13583,33,stop_area:SA_481
+line:42,0,Aéroconstellation,93,13583,34,stop_area:SA_377
+line:42,0,Aéroconstellation,93,13583,35,stop_area:SA_1965
+line:42,0,Aéroconstellation,93,13583,36,stop_area:SA_1785
+line:42,0,Aéroconstellation,93,13583,37,stop_area:SA_508
+line:42,0,Aéroconstellation,93,13583,38,stop_area:SA_472
+line:42,0,Aéroconstellation,93,13583,39,stop_area:SA_624
+line:42,1,Jeanne d'Arc,95,13572,1,stop_area:SA_624
+line:42,1,Jeanne d'Arc,95,13572,2,stop_area:SA_472
+line:42,1,Jeanne d'Arc,95,13572,3,stop_area:SA_508
+line:42,1,Jeanne d'Arc,95,13572,4,stop_area:SA_1785
+line:42,1,Jeanne d'Arc,95,13572,5,stop_area:SA_1965
+line:42,1,Jeanne d'Arc,95,13572,6,stop_area:SA_377
+line:42,1,Jeanne d'Arc,95,13572,7,stop_area:SA_481
+line:42,1,Jeanne d'Arc,95,13572,8,stop_area:SA_313
+line:42,1,Jeanne d'Arc,95,13572,9,stop_area:SA_598
+line:42,1,Jeanne d'Arc,95,13572,10,stop_area:SA_1201
+line:42,1,Jeanne d'Arc,95,13572,11,stop_area:SA_783
+line:42,1,Jeanne d'Arc,95,13572,12,stop_area:SA_1514
+line:42,1,Jeanne d'Arc,95,13572,13,stop_area:SA_636
+line:42,1,Jeanne d'Arc,95,13572,14,stop_area:SA_138
+line:42,1,Jeanne d'Arc,95,13572,15,stop_area:SA_1816
+line:42,1,Jeanne d'Arc,95,13572,16,stop_area:SA_567
+line:42,1,Jeanne d'Arc,95,13572,17,stop_area:SA_1329
+line:42,1,Jeanne d'Arc,95,13572,18,stop_area:SA_171
+line:42,1,Jeanne d'Arc,95,13572,19,stop_area:SA_447
+line:42,1,Jeanne d'Arc,95,13572,20,stop_area:SA_888
+line:42,1,Jeanne d'Arc,95,13572,21,stop_area:SA_1368
+line:42,1,Jeanne d'Arc,95,13572,22,stop_area:SA_566
+line:42,1,Jeanne d'Arc,95,13572,23,stop_area:SA_1883
+line:42,1,Jeanne d'Arc,95,13572,24,stop_area:SA_1801
+line:42,1,Jeanne d'Arc,95,13572,25,stop_area:SA_62
+line:42,1,Jeanne d'Arc,95,13572,26,stop_area:SA_1551
+line:42,1,Jeanne d'Arc,95,13572,27,stop_area:SA_1631
+line:42,1,Jeanne d'Arc,95,13572,28,stop_area:SA_1570
+line:42,1,Jeanne d'Arc,95,13572,29,stop_area:SA_771
+line:42,1,Jeanne d'Arc,95,13572,30,stop_area:SA_694
+line:42,1,Jeanne d'Arc,95,13572,31,stop_area:SA_1467
+line:42,1,Jeanne d'Arc,95,13572,32,stop_area:SA_581
+line:42,1,Jeanne d'Arc,95,13572,33,stop_area:SA_1459
+line:42,1,Jeanne d'Arc,95,13572,34,stop_area:SA_1724
+line:42,1,Jeanne d'Arc,95,13572,35,stop_area:SA_1637
+line:42,1,Jeanne d'Arc,95,13572,36,stop_area:SA_724
+line:42,1,Jeanne d'Arc,95,13572,37,stop_area:SA_1546
+line:43,0,Aussonne Agassines,96,12997,1,stop_area:SA_362
+line:43,0,Aussonne Agassines,96,12997,2,stop_area:SA_1799
+line:43,0,Aussonne Agassines,96,12997,3,stop_area:SA_1787
+line:43,0,Aussonne Agassines,96,12997,4,stop_area:SA_901
+line:43,0,Aussonne Agassines,96,12997,5,stop_area:SA_2503
+line:43,0,Aussonne Agassines,96,12997,6,stop_area:SA_1935
+line:43,0,Aussonne Agassines,96,12997,7,stop_area:SA_646
+line:43,0,Aussonne Agassines,96,12997,8,stop_area:SA_508
+line:43,0,Aussonne Agassines,96,12997,9,stop_area:SA_1645
+line:43,0,Aussonne Agassines,96,12997,10,stop_area:SA_2500
+line:43,0,Aussonne Agassines,96,12997,11,stop_area:SA_2502
+line:43,0,Aussonne Agassines,96,12997,12,stop_area:SA_2499
+line:43,0,Aussonne Agassines,96,12997,13,stop_area:SA_2498
+line:43,0,Aussonne Agassines,96,12997,14,stop_area:SA_636
+line:43,0,Aussonne Agassines,96,12997,15,stop_area:SA_2525
+line:43,0,Aussonne Agassines,96,12997,16,stop_area:SA_624
+line:43,0,Aussonne Agassines,96,12997,17,stop_area:SA_1481
+line:43,0,Aussonne Agassines,96,12997,18,stop_area:SA_55
+line:43,0,Aussonne Agassines,96,12997,19,stop_area:SA_1162
+line:43,0,Aussonne Agassines,96,12997,20,stop_area:SA_144
+line:43,0,Aussonne Agassines,96,12997,21,stop_area:SA_1856
+line:43,0,Aussonne Agassines,96,12997,22,stop_area:SA_1270
+line:43,0,Aussonne Agassines,96,12997,23,stop_area:SA_699
+line:43,0,Aussonne Agassines,96,12997,24,stop_area:SA_769
+line:43,1,Seilh Mairie,96,12997,1,stop_area:SA_769
+line:43,1,Seilh Mairie,96,12997,2,stop_area:SA_699
+line:43,1,Seilh Mairie,96,12997,3,stop_area:SA_1270
+line:43,1,Seilh Mairie,96,12997,4,stop_area:SA_1856
+line:43,1,Seilh Mairie,96,12997,5,stop_area:SA_144
+line:43,1,Seilh Mairie,96,12997,6,stop_area:SA_1162
+line:43,1,Seilh Mairie,96,12997,7,stop_area:SA_55
+line:43,1,Seilh Mairie,96,12997,8,stop_area:SA_1481
+line:43,1,Seilh Mairie,96,12997,9,stop_area:SA_624
+line:43,1,Seilh Mairie,96,12997,10,stop_area:SA_2525
+line:43,1,Seilh Mairie,96,12997,11,stop_area:SA_636
+line:43,1,Seilh Mairie,96,12997,12,stop_area:SA_2498
+line:43,1,Seilh Mairie,96,12997,13,stop_area:SA_2499
+line:43,1,Seilh Mairie,96,12997,14,stop_area:SA_2502
+line:43,1,Seilh Mairie,96,12997,15,stop_area:SA_2500
+line:43,1,Seilh Mairie,96,12997,16,stop_area:SA_1645
+line:43,1,Seilh Mairie,96,12997,17,stop_area:SA_508
+line:43,1,Seilh Mairie,96,12997,18,stop_area:SA_646
+line:43,1,Seilh Mairie,96,12997,19,stop_area:SA_1935
+line:43,1,Seilh Mairie,96,12997,20,stop_area:SA_2503
+line:43,1,Seilh Mairie,96,12997,21,stop_area:SA_901
+line:43,1,Seilh Mairie,96,12997,22,stop_area:SA_1787
+line:43,1,Seilh Mairie,96,12997,23,stop_area:SA_1799
+line:43,1,Seilh Mairie,96,12997,24,stop_area:SA_362
 line:44,0,Balma Lasbordes,100,8390,1,stop_area:SA_1068
 line:44,0,Balma Lasbordes,100,8390,2,stop_area:SA_46
 line:44,0,Balma Lasbordes,100,8390,3,stop_area:SA_1296
@@ -2400,51 +2370,51 @@ line:45,1,Borderouge,100,6088,15,stop_area:SA_293
 line:45,1,Borderouge,100,6088,16,stop_area:SA_698
 line:45,1,Borderouge,100,6088,17,stop_area:SA_1381
 line:45,1,Borderouge,100,6088,18,stop_area:SA_1298
-line:46,0,Mondonville Moulis,82,11259,1,stop_area:SA_636
-line:46,0,Mondonville Moulis,82,11259,2,stop_area:SA_1237
-line:46,0,Mondonville Moulis,82,11259,3,stop_area:SA_1826
-line:46,0,Mondonville Moulis,82,11259,4,stop_area:SA_434
-line:46,0,Mondonville Moulis,82,11259,5,stop_area:SA_82
-line:46,0,Mondonville Moulis,82,11259,6,stop_area:SA_1340
-line:46,0,Mondonville Moulis,82,11259,7,stop_area:SA_1335
-line:46,0,Mondonville Moulis,82,11259,8,stop_area:SA_1992
-line:46,0,Mondonville Moulis,82,11259,9,stop_area:SA_1647
-line:46,0,Mondonville Moulis,82,11259,10,stop_area:SA_463
-line:46,0,Mondonville Moulis,82,11259,11,stop_area:SA_2374
-line:46,0,Mondonville Moulis,82,11259,12,stop_area:SA_278
-line:46,0,Mondonville Moulis,82,11259,13,stop_area:SA_542
-line:46,0,Mondonville Moulis,82,11259,14,stop_area:SA_633
-line:46,0,Mondonville Moulis,82,11259,15,stop_area:SA_1032
-line:46,0,Mondonville Moulis,82,11259,16,stop_area:SA_1892
-line:46,0,Mondonville Moulis,82,11259,17,stop_area:SA_1310
-line:46,0,Mondonville Moulis,82,11259,18,stop_area:SA_2508
-line:46,0,Mondonville Moulis,82,11259,19,stop_area:SA_1947
-line:46,0,Mondonville Moulis,82,11259,20,stop_area:SA_162
-line:46,0,Mondonville Moulis,82,11259,21,stop_area:SA_441
-line:46,0,Mondonville Moulis,82,11259,22,stop_area:SA_1089
-line:46,1,Andromède-Lycée,79,11334,1,stop_area:SA_1089
-line:46,1,Andromède-Lycée,79,11334,2,stop_area:SA_441
-line:46,1,Andromède-Lycée,79,11334,3,stop_area:SA_162
-line:46,1,Andromède-Lycée,79,11334,4,stop_area:SA_1947
-line:46,1,Andromède-Lycée,79,11334,5,stop_area:SA_2508
-line:46,1,Andromède-Lycée,79,11334,6,stop_area:SA_1310
-line:46,1,Andromède-Lycée,79,11334,7,stop_area:SA_1892
-line:46,1,Andromède-Lycée,79,11334,8,stop_area:SA_1032
-line:46,1,Andromède-Lycée,79,11334,9,stop_area:SA_633
-line:46,1,Andromède-Lycée,79,11334,10,stop_area:SA_542
-line:46,1,Andromède-Lycée,79,11334,11,stop_area:SA_278
-line:46,1,Andromède-Lycée,79,11334,12,stop_area:SA_2374
-line:46,1,Andromède-Lycée,79,11334,13,stop_area:SA_463
-line:46,1,Andromède-Lycée,79,11334,14,stop_area:SA_1647
-line:46,1,Andromède-Lycée,79,11334,15,stop_area:SA_2506
-line:46,1,Andromède-Lycée,79,11334,16,stop_area:SA_1992
-line:46,1,Andromède-Lycée,79,11334,17,stop_area:SA_1335
-line:46,1,Andromède-Lycée,79,11334,18,stop_area:SA_1340
-line:46,1,Andromède-Lycée,79,11334,19,stop_area:SA_82
-line:46,1,Andromède-Lycée,79,11334,20,stop_area:SA_434
-line:46,1,Andromède-Lycée,79,11334,21,stop_area:SA_1826
-line:46,1,Andromède-Lycée,79,11334,22,stop_area:SA_1237
-line:46,1,Andromède-Lycée,79,11334,23,stop_area:SA_636
+line:46,0,Mondonville Moulis,88,11243,1,stop_area:SA_636
+line:46,0,Mondonville Moulis,88,11243,2,stop_area:SA_1237
+line:46,0,Mondonville Moulis,88,11243,3,stop_area:SA_1826
+line:46,0,Mondonville Moulis,88,11243,4,stop_area:SA_434
+line:46,0,Mondonville Moulis,88,11243,5,stop_area:SA_82
+line:46,0,Mondonville Moulis,88,11243,6,stop_area:SA_1340
+line:46,0,Mondonville Moulis,88,11243,7,stop_area:SA_1335
+line:46,0,Mondonville Moulis,88,11243,8,stop_area:SA_1992
+line:46,0,Mondonville Moulis,88,11243,9,stop_area:SA_1647
+line:46,0,Mondonville Moulis,88,11243,10,stop_area:SA_463
+line:46,0,Mondonville Moulis,88,11243,11,stop_area:SA_2374
+line:46,0,Mondonville Moulis,88,11243,12,stop_area:SA_278
+line:46,0,Mondonville Moulis,88,11243,13,stop_area:SA_542
+line:46,0,Mondonville Moulis,88,11243,14,stop_area:SA_633
+line:46,0,Mondonville Moulis,88,11243,15,stop_area:SA_1032
+line:46,0,Mondonville Moulis,88,11243,16,stop_area:SA_1892
+line:46,0,Mondonville Moulis,88,11243,17,stop_area:SA_1310
+line:46,0,Mondonville Moulis,88,11243,18,stop_area:SA_2508
+line:46,0,Mondonville Moulis,88,11243,19,stop_area:SA_1947
+line:46,0,Mondonville Moulis,88,11243,20,stop_area:SA_162
+line:46,0,Mondonville Moulis,88,11243,21,stop_area:SA_441
+line:46,0,Mondonville Moulis,88,11243,22,stop_area:SA_1089
+line:46,1,Andromède-Lycée,86,11318,1,stop_area:SA_1089
+line:46,1,Andromède-Lycée,86,11318,2,stop_area:SA_441
+line:46,1,Andromède-Lycée,86,11318,3,stop_area:SA_162
+line:46,1,Andromède-Lycée,86,11318,4,stop_area:SA_1947
+line:46,1,Andromède-Lycée,86,11318,5,stop_area:SA_2508
+line:46,1,Andromède-Lycée,86,11318,6,stop_area:SA_1310
+line:46,1,Andromède-Lycée,86,11318,7,stop_area:SA_1892
+line:46,1,Andromède-Lycée,86,11318,8,stop_area:SA_1032
+line:46,1,Andromède-Lycée,86,11318,9,stop_area:SA_633
+line:46,1,Andromède-Lycée,86,11318,10,stop_area:SA_542
+line:46,1,Andromède-Lycée,86,11318,11,stop_area:SA_278
+line:46,1,Andromède-Lycée,86,11318,12,stop_area:SA_2374
+line:46,1,Andromède-Lycée,86,11318,13,stop_area:SA_463
+line:46,1,Andromède-Lycée,86,11318,14,stop_area:SA_1647
+line:46,1,Andromède-Lycée,86,11318,15,stop_area:SA_2506
+line:46,1,Andromède-Lycée,86,11318,16,stop_area:SA_1992
+line:46,1,Andromède-Lycée,86,11318,17,stop_area:SA_1335
+line:46,1,Andromède-Lycée,86,11318,18,stop_area:SA_1340
+line:46,1,Andromède-Lycée,86,11318,19,stop_area:SA_82
+line:46,1,Andromède-Lycée,86,11318,20,stop_area:SA_434
+line:46,1,Andromède-Lycée,86,11318,21,stop_area:SA_1826
+line:46,1,Andromède-Lycée,86,11318,22,stop_area:SA_1237
+line:46,1,Andromède-Lycée,86,11318,23,stop_area:SA_636
 line:47,0,Mondonville Moulis,100,12200,1,stop_area:SA_713
 line:47,0,Mondonville Moulis,100,12200,2,stop_area:SA_1187
 line:47,0,Mondonville Moulis,100,12200,3,stop_area:SA_1248
@@ -2543,82 +2513,82 @@ line:48,1,Argoulets,100,11021,24,stop_area:SA_146
 line:48,1,Argoulets,100,11021,25,stop_area:SA_1600
 line:48,1,Argoulets,100,11021,26,stop_area:SA_1717
 line:48,1,Argoulets,100,11021,27,stop_area:SA_25
-line:51,0,St-Orens Lycée,58,13570,1,stop_area:SA_213
-line:51,0,St-Orens Lycée,58,13570,2,stop_area:SA_1411
-line:51,0,St-Orens Lycée,58,13570,3,stop_area:SA_134
-line:51,0,St-Orens Lycée,58,13570,4,stop_area:SA_881
-line:51,0,St-Orens Lycée,58,13570,5,stop_area:SA_663
-line:51,0,St-Orens Lycée,58,13570,6,stop_area:SA_255
-line:51,0,St-Orens Lycée,58,13570,7,stop_area:SA_993
-line:51,0,St-Orens Lycée,58,13570,8,stop_area:SA_1513
-line:51,0,St-Orens Lycée,58,13570,9,stop_area:SA_806
-line:51,0,St-Orens Lycée,58,13570,10,stop_area:SA_1345
-line:51,0,St-Orens Lycée,58,13570,11,stop_area:SA_512
-line:51,0,St-Orens Lycée,58,13570,12,stop_area:SA_947
-line:51,0,St-Orens Lycée,58,13570,13,stop_area:SA_1549
-line:51,0,St-Orens Lycée,58,13570,14,stop_area:SA_99
-line:51,0,St-Orens Lycée,58,13570,15,stop_area:SA_1560
-line:51,0,St-Orens Lycée,58,13570,16,stop_area:SA_1586
-line:51,0,St-Orens Lycée,58,13570,17,stop_area:SA_857
-line:51,0,St-Orens Lycée,58,13570,18,stop_area:SA_87
-line:51,0,St-Orens Lycée,58,13570,19,stop_area:SA_1483
-line:51,0,St-Orens Lycée,58,13570,20,stop_area:SA_1968
-line:51,0,St-Orens Lycée,58,13570,21,stop_area:SA_268
-line:51,0,St-Orens Lycée,58,13570,22,stop_area:SA_258
-line:51,0,St-Orens Lycée,58,13570,23,stop_area:SA_642
-line:51,0,St-Orens Lycée,58,13570,24,stop_area:SA_2377
-line:51,0,St-Orens Lycée,58,13570,25,stop_area:SA_754
-line:51,0,St-Orens Lycée,58,13570,26,stop_area:SA_1747
-line:51,0,St-Orens Lycée,58,13570,27,stop_area:SA_1699
-line:51,0,St-Orens Lycée,58,13570,28,stop_area:SA_1018
-line:51,0,St-Orens Lycée,58,13570,29,stop_area:SA_974
-line:51,0,St-Orens Lycée,58,13570,30,stop_area:SA_1367
-line:51,0,St-Orens Lycée,58,13570,31,stop_area:SA_519
-line:51,0,St-Orens Lycée,58,13570,32,stop_area:SA_2448
-line:51,0,St-Orens Lycée,58,13570,33,stop_area:SA_990
-line:51,0,St-Orens Lycée,58,13570,34,stop_area:SA_1566
-line:51,0,St-Orens Lycée,58,13570,35,stop_area:SA_1596
-line:51,0,St-Orens Lycée,58,13570,36,stop_area:SA_1584
-line:51,0,St-Orens Lycée,58,13570,37,stop_area:SA_822
-line:51,0,St-Orens Lycée,58,13570,38,stop_area:SA_462
-line:51,1,Ramonville,57,13570,1,stop_area:SA_462
-line:51,1,Ramonville,57,13570,2,stop_area:SA_822
-line:51,1,Ramonville,57,13570,3,stop_area:SA_1584
-line:51,1,Ramonville,57,13570,4,stop_area:SA_1596
-line:51,1,Ramonville,57,13570,5,stop_area:SA_1566
-line:51,1,Ramonville,57,13570,6,stop_area:SA_990
-line:51,1,Ramonville,57,13570,7,stop_area:SA_2448
-line:51,1,Ramonville,57,13570,8,stop_area:SA_519
-line:51,1,Ramonville,57,13570,9,stop_area:SA_1367
-line:51,1,Ramonville,57,13570,10,stop_area:SA_974
-line:51,1,Ramonville,57,13570,11,stop_area:SA_1018
-line:51,1,Ramonville,57,13570,12,stop_area:SA_1699
-line:51,1,Ramonville,57,13570,13,stop_area:SA_1747
-line:51,1,Ramonville,57,13570,14,stop_area:SA_754
-line:51,1,Ramonville,57,13570,15,stop_area:SA_2377
-line:51,1,Ramonville,57,13570,16,stop_area:SA_642
-line:51,1,Ramonville,57,13570,17,stop_area:SA_258
-line:51,1,Ramonville,57,13570,18,stop_area:SA_268
-line:51,1,Ramonville,57,13570,19,stop_area:SA_1968
-line:51,1,Ramonville,57,13570,20,stop_area:SA_1483
-line:51,1,Ramonville,57,13570,21,stop_area:SA_87
-line:51,1,Ramonville,57,13570,22,stop_area:SA_857
-line:51,1,Ramonville,57,13570,23,stop_area:SA_1586
-line:51,1,Ramonville,57,13570,24,stop_area:SA_1560
-line:51,1,Ramonville,57,13570,25,stop_area:SA_99
-line:51,1,Ramonville,57,13570,26,stop_area:SA_1549
-line:51,1,Ramonville,57,13570,27,stop_area:SA_947
-line:51,1,Ramonville,57,13570,28,stop_area:SA_512
-line:51,1,Ramonville,57,13570,29,stop_area:SA_1345
-line:51,1,Ramonville,57,13570,30,stop_area:SA_806
-line:51,1,Ramonville,57,13570,31,stop_area:SA_1513
-line:51,1,Ramonville,57,13570,32,stop_area:SA_993
-line:51,1,Ramonville,57,13570,33,stop_area:SA_255
-line:51,1,Ramonville,57,13570,34,stop_area:SA_663
-line:51,1,Ramonville,57,13570,35,stop_area:SA_881
-line:51,1,Ramonville,57,13570,36,stop_area:SA_134
-line:51,1,Ramonville,57,13570,37,stop_area:SA_1411
-line:51,1,Ramonville,57,13570,38,stop_area:SA_213
+line:51,0,St-Orens Lycée,61,13570,1,stop_area:SA_213
+line:51,0,St-Orens Lycée,61,13570,2,stop_area:SA_1411
+line:51,0,St-Orens Lycée,61,13570,3,stop_area:SA_134
+line:51,0,St-Orens Lycée,61,13570,4,stop_area:SA_881
+line:51,0,St-Orens Lycée,61,13570,5,stop_area:SA_663
+line:51,0,St-Orens Lycée,61,13570,6,stop_area:SA_255
+line:51,0,St-Orens Lycée,61,13570,7,stop_area:SA_993
+line:51,0,St-Orens Lycée,61,13570,8,stop_area:SA_1513
+line:51,0,St-Orens Lycée,61,13570,9,stop_area:SA_806
+line:51,0,St-Orens Lycée,61,13570,10,stop_area:SA_1345
+line:51,0,St-Orens Lycée,61,13570,11,stop_area:SA_512
+line:51,0,St-Orens Lycée,61,13570,12,stop_area:SA_947
+line:51,0,St-Orens Lycée,61,13570,13,stop_area:SA_1549
+line:51,0,St-Orens Lycée,61,13570,14,stop_area:SA_99
+line:51,0,St-Orens Lycée,61,13570,15,stop_area:SA_1560
+line:51,0,St-Orens Lycée,61,13570,16,stop_area:SA_1586
+line:51,0,St-Orens Lycée,61,13570,17,stop_area:SA_857
+line:51,0,St-Orens Lycée,61,13570,18,stop_area:SA_87
+line:51,0,St-Orens Lycée,61,13570,19,stop_area:SA_1483
+line:51,0,St-Orens Lycée,61,13570,20,stop_area:SA_1968
+line:51,0,St-Orens Lycée,61,13570,21,stop_area:SA_268
+line:51,0,St-Orens Lycée,61,13570,22,stop_area:SA_258
+line:51,0,St-Orens Lycée,61,13570,23,stop_area:SA_642
+line:51,0,St-Orens Lycée,61,13570,24,stop_area:SA_2377
+line:51,0,St-Orens Lycée,61,13570,25,stop_area:SA_754
+line:51,0,St-Orens Lycée,61,13570,26,stop_area:SA_1747
+line:51,0,St-Orens Lycée,61,13570,27,stop_area:SA_1699
+line:51,0,St-Orens Lycée,61,13570,28,stop_area:SA_1018
+line:51,0,St-Orens Lycée,61,13570,29,stop_area:SA_974
+line:51,0,St-Orens Lycée,61,13570,30,stop_area:SA_1367
+line:51,0,St-Orens Lycée,61,13570,31,stop_area:SA_519
+line:51,0,St-Orens Lycée,61,13570,32,stop_area:SA_2448
+line:51,0,St-Orens Lycée,61,13570,33,stop_area:SA_990
+line:51,0,St-Orens Lycée,61,13570,34,stop_area:SA_1566
+line:51,0,St-Orens Lycée,61,13570,35,stop_area:SA_1596
+line:51,0,St-Orens Lycée,61,13570,36,stop_area:SA_1584
+line:51,0,St-Orens Lycée,61,13570,37,stop_area:SA_822
+line:51,0,St-Orens Lycée,61,13570,38,stop_area:SA_462
+line:51,1,Ramonville,60,13570,1,stop_area:SA_462
+line:51,1,Ramonville,60,13570,2,stop_area:SA_822
+line:51,1,Ramonville,60,13570,3,stop_area:SA_1584
+line:51,1,Ramonville,60,13570,4,stop_area:SA_1596
+line:51,1,Ramonville,60,13570,5,stop_area:SA_1566
+line:51,1,Ramonville,60,13570,6,stop_area:SA_990
+line:51,1,Ramonville,60,13570,7,stop_area:SA_2448
+line:51,1,Ramonville,60,13570,8,stop_area:SA_519
+line:51,1,Ramonville,60,13570,9,stop_area:SA_1367
+line:51,1,Ramonville,60,13570,10,stop_area:SA_974
+line:51,1,Ramonville,60,13570,11,stop_area:SA_1018
+line:51,1,Ramonville,60,13570,12,stop_area:SA_1699
+line:51,1,Ramonville,60,13570,13,stop_area:SA_1747
+line:51,1,Ramonville,60,13570,14,stop_area:SA_754
+line:51,1,Ramonville,60,13570,15,stop_area:SA_2377
+line:51,1,Ramonville,60,13570,16,stop_area:SA_642
+line:51,1,Ramonville,60,13570,17,stop_area:SA_258
+line:51,1,Ramonville,60,13570,18,stop_area:SA_268
+line:51,1,Ramonville,60,13570,19,stop_area:SA_1968
+line:51,1,Ramonville,60,13570,20,stop_area:SA_1483
+line:51,1,Ramonville,60,13570,21,stop_area:SA_87
+line:51,1,Ramonville,60,13570,22,stop_area:SA_857
+line:51,1,Ramonville,60,13570,23,stop_area:SA_1586
+line:51,1,Ramonville,60,13570,24,stop_area:SA_1560
+line:51,1,Ramonville,60,13570,25,stop_area:SA_99
+line:51,1,Ramonville,60,13570,26,stop_area:SA_1549
+line:51,1,Ramonville,60,13570,27,stop_area:SA_947
+line:51,1,Ramonville,60,13570,28,stop_area:SA_512
+line:51,1,Ramonville,60,13570,29,stop_area:SA_1345
+line:51,1,Ramonville,60,13570,30,stop_area:SA_806
+line:51,1,Ramonville,60,13570,31,stop_area:SA_1513
+line:51,1,Ramonville,60,13570,32,stop_area:SA_993
+line:51,1,Ramonville,60,13570,33,stop_area:SA_255
+line:51,1,Ramonville,60,13570,34,stop_area:SA_663
+line:51,1,Ramonville,60,13570,35,stop_area:SA_881
+line:51,1,Ramonville,60,13570,36,stop_area:SA_134
+line:51,1,Ramonville,60,13570,37,stop_area:SA_1411
+line:51,1,Ramonville,60,13570,38,stop_area:SA_213
 line:52,0,Belberaud La Balme,100,14672,1,stop_area:SA_402
 line:52,0,Belberaud La Balme,100,14672,2,stop_area:SA_1921
 line:52,0,Belberaud La Balme,100,14672,3,stop_area:SA_869
@@ -2736,32 +2706,32 @@ line:58,1,Université Paul Sabatier,100,6839,17,stop_area:SA_989
 line:58,1,Université Paul Sabatier,100,6839,18,stop_area:SA_965
 line:58,1,Université Paul Sabatier,100,6839,19,stop_area:SA_1911
 line:58,1,Université Paul Sabatier,100,6839,20,stop_area:SA_130
-line:59,0,Ramonville Port Sud,84,3886,1,stop_area:SA_130
-line:59,0,Ramonville Port Sud,84,3886,2,stop_area:SA_1911
-line:59,0,Ramonville Port Sud,84,3886,3,stop_area:SA_965
-line:59,0,Ramonville Port Sud,84,3886,4,stop_area:SA_2019
-line:59,0,Ramonville Port Sud,84,3886,5,stop_area:SA_1284
-line:59,0,Ramonville Port Sud,84,3886,6,stop_area:SA_1836
-line:59,0,Ramonville Port Sud,84,3886,7,stop_area:SA_50
-line:59,0,Ramonville Port Sud,84,3886,8,stop_area:SA_1557
-line:59,0,Ramonville Port Sud,84,3886,9,stop_area:SA_586
-line:59,0,Ramonville Port Sud,84,3886,10,stop_area:SA_850
-line:59,0,Ramonville Port Sud,84,3886,11,stop_area:SA_2003
-line:59,0,Ramonville Port Sud,84,3886,12,stop_area:SA_1269
-line:59,0,Ramonville Port Sud,84,3886,13,stop_area:SA_1732
-line:59,1,Université Paul Sabatier,84,3933,1,stop_area:SA_1732
-line:59,1,Université Paul Sabatier,84,3933,2,stop_area:SA_1269
-line:59,1,Université Paul Sabatier,84,3933,3,stop_area:SA_2003
-line:59,1,Université Paul Sabatier,84,3933,4,stop_area:SA_850
-line:59,1,Université Paul Sabatier,84,3933,5,stop_area:SA_586
-line:59,1,Université Paul Sabatier,84,3933,6,stop_area:SA_1557
-line:59,1,Université Paul Sabatier,84,3933,7,stop_area:SA_50
-line:59,1,Université Paul Sabatier,84,3933,8,stop_area:SA_1836
-line:59,1,Université Paul Sabatier,84,3933,9,stop_area:SA_824
-line:59,1,Université Paul Sabatier,84,3933,10,stop_area:SA_989
-line:59,1,Université Paul Sabatier,84,3933,11,stop_area:SA_965
-line:59,1,Université Paul Sabatier,84,3933,12,stop_area:SA_1911
-line:59,1,Université Paul Sabatier,84,3933,13,stop_area:SA_130
+line:59,0,Ramonville Port Sud,81,3886,1,stop_area:SA_130
+line:59,0,Ramonville Port Sud,81,3886,2,stop_area:SA_1911
+line:59,0,Ramonville Port Sud,81,3886,3,stop_area:SA_965
+line:59,0,Ramonville Port Sud,81,3886,4,stop_area:SA_2019
+line:59,0,Ramonville Port Sud,81,3886,5,stop_area:SA_1284
+line:59,0,Ramonville Port Sud,81,3886,6,stop_area:SA_1836
+line:59,0,Ramonville Port Sud,81,3886,7,stop_area:SA_50
+line:59,0,Ramonville Port Sud,81,3886,8,stop_area:SA_1557
+line:59,0,Ramonville Port Sud,81,3886,9,stop_area:SA_586
+line:59,0,Ramonville Port Sud,81,3886,10,stop_area:SA_850
+line:59,0,Ramonville Port Sud,81,3886,11,stop_area:SA_2003
+line:59,0,Ramonville Port Sud,81,3886,12,stop_area:SA_1269
+line:59,0,Ramonville Port Sud,81,3886,13,stop_area:SA_1732
+line:59,1,Université Paul Sabatier,81,3933,1,stop_area:SA_1732
+line:59,1,Université Paul Sabatier,81,3933,2,stop_area:SA_1269
+line:59,1,Université Paul Sabatier,81,3933,3,stop_area:SA_2003
+line:59,1,Université Paul Sabatier,81,3933,4,stop_area:SA_850
+line:59,1,Université Paul Sabatier,81,3933,5,stop_area:SA_586
+line:59,1,Université Paul Sabatier,81,3933,6,stop_area:SA_1557
+line:59,1,Université Paul Sabatier,81,3933,7,stop_area:SA_50
+line:59,1,Université Paul Sabatier,81,3933,8,stop_area:SA_1836
+line:59,1,Université Paul Sabatier,81,3933,9,stop_area:SA_824
+line:59,1,Université Paul Sabatier,81,3933,10,stop_area:SA_989
+line:59,1,Université Paul Sabatier,81,3933,11,stop_area:SA_965
+line:59,1,Université Paul Sabatier,81,3933,12,stop_area:SA_1911
+line:59,1,Université Paul Sabatier,81,3933,13,stop_area:SA_130
 line:60,0,St-Orens Lycée,100,14301,1,stop_area:SA_1068
 line:60,0,St-Orens Lycée,100,14301,2,stop_area:SA_1243
 line:60,0,St-Orens Lycée,100,14301,3,stop_area:SA_606
@@ -3110,64 +3080,64 @@ line:183,1,Balma-Gramont,100,13428,27,stop_area:SA_692
 line:183,1,Balma-Gramont,100,13428,28,stop_area:SA_1296
 line:183,1,Balma-Gramont,100,13428,29,stop_area:SA_471
 line:183,1,Balma-Gramont,100,13428,30,stop_area:SA_1068
-line:184,0,Drémil Le Colombier,91,14641,1,stop_area:SA_1068
-line:184,0,Drémil Le Colombier,91,14641,2,stop_area:SA_471
-line:184,0,Drémil Le Colombier,91,14641,3,stop_area:SA_2364
-line:184,0,Drémil Le Colombier,91,14641,4,stop_area:SA_2589
-line:184,0,Drémil Le Colombier,91,14641,5,stop_area:SA_828
-line:184,0,Drémil Le Colombier,91,14641,6,stop_area:SA_88
-line:184,0,Drémil Le Colombier,91,14641,7,stop_area:SA_817
-line:184,0,Drémil Le Colombier,91,14641,8,stop_area:SA_1770
-line:184,0,Drémil Le Colombier,91,14641,9,stop_area:SA_460
-line:184,0,Drémil Le Colombier,91,14641,10,stop_area:SA_1232
-line:184,0,Drémil Le Colombier,91,14641,11,stop_area:SA_620
-line:184,0,Drémil Le Colombier,91,14641,12,stop_area:SA_1643
-line:184,0,Drémil Le Colombier,91,14641,13,stop_area:SA_999
-line:184,0,Drémil Le Colombier,91,14641,14,stop_area:SA_1258
-line:184,0,Drémil Le Colombier,91,14641,15,stop_area:SA_528
-line:184,0,Drémil Le Colombier,91,14641,16,stop_area:SA_811
-line:184,0,Drémil Le Colombier,91,14641,17,stop_area:SA_1703
-line:184,0,Drémil Le Colombier,91,14641,18,stop_area:SA_1199
-line:184,0,Drémil Le Colombier,91,14641,19,stop_area:SA_951
-line:184,0,Drémil Le Colombier,91,14641,20,stop_area:SA_1914
-line:184,0,Drémil Le Colombier,91,14641,21,stop_area:SA_1388
-line:184,0,Drémil Le Colombier,91,14641,22,stop_area:SA_1905
-line:184,0,Drémil Le Colombier,91,14641,23,stop_area:SA_1692
-line:184,0,Drémil Le Colombier,91,14641,24,stop_area:SA_623
-line:184,0,Drémil Le Colombier,91,14641,25,stop_area:SA_1107
-line:184,0,Drémil Le Colombier,91,14641,26,stop_area:SA_546
-line:184,0,Drémil Le Colombier,91,14641,27,stop_area:SA_1456
-line:184,0,Drémil Le Colombier,91,14641,28,stop_area:SA_404
-line:184,0,Drémil Le Colombier,91,14641,29,stop_area:SA_1761
-line:184,1,Balma-Gramont,91,14619,1,stop_area:SA_1761
-line:184,1,Balma-Gramont,91,14619,2,stop_area:SA_404
-line:184,1,Balma-Gramont,91,14619,3,stop_area:SA_1456
-line:184,1,Balma-Gramont,91,14619,4,stop_area:SA_546
-line:184,1,Balma-Gramont,91,14619,5,stop_area:SA_1107
-line:184,1,Balma-Gramont,91,14619,6,stop_area:SA_623
-line:184,1,Balma-Gramont,91,14619,7,stop_area:SA_1692
-line:184,1,Balma-Gramont,91,14619,8,stop_area:SA_1905
-line:184,1,Balma-Gramont,91,14619,9,stop_area:SA_1388
-line:184,1,Balma-Gramont,91,14619,10,stop_area:SA_1914
-line:184,1,Balma-Gramont,91,14619,11,stop_area:SA_951
-line:184,1,Balma-Gramont,91,14619,12,stop_area:SA_1199
-line:184,1,Balma-Gramont,91,14619,13,stop_area:SA_811
-line:184,1,Balma-Gramont,91,14619,14,stop_area:SA_1703
-line:184,1,Balma-Gramont,91,14619,15,stop_area:SA_528
-line:184,1,Balma-Gramont,91,14619,16,stop_area:SA_1258
-line:184,1,Balma-Gramont,91,14619,17,stop_area:SA_999
-line:184,1,Balma-Gramont,91,14619,18,stop_area:SA_1643
-line:184,1,Balma-Gramont,91,14619,19,stop_area:SA_620
-line:184,1,Balma-Gramont,91,14619,20,stop_area:SA_1232
-line:184,1,Balma-Gramont,91,14619,21,stop_area:SA_460
-line:184,1,Balma-Gramont,91,14619,22,stop_area:SA_1770
-line:184,1,Balma-Gramont,91,14619,23,stop_area:SA_817
-line:184,1,Balma-Gramont,91,14619,24,stop_area:SA_88
-line:184,1,Balma-Gramont,91,14619,25,stop_area:SA_828
-line:184,1,Balma-Gramont,91,14619,26,stop_area:SA_2589
-line:184,1,Balma-Gramont,91,14619,27,stop_area:SA_2364
-line:184,1,Balma-Gramont,91,14619,28,stop_area:SA_471
-line:184,1,Balma-Gramont,91,14619,29,stop_area:SA_1068
+line:184,0,Drémil Le Colombier,86,14641,1,stop_area:SA_1068
+line:184,0,Drémil Le Colombier,86,14641,2,stop_area:SA_471
+line:184,0,Drémil Le Colombier,86,14641,3,stop_area:SA_2364
+line:184,0,Drémil Le Colombier,86,14641,4,stop_area:SA_2589
+line:184,0,Drémil Le Colombier,86,14641,5,stop_area:SA_828
+line:184,0,Drémil Le Colombier,86,14641,6,stop_area:SA_88
+line:184,0,Drémil Le Colombier,86,14641,7,stop_area:SA_817
+line:184,0,Drémil Le Colombier,86,14641,8,stop_area:SA_1770
+line:184,0,Drémil Le Colombier,86,14641,9,stop_area:SA_460
+line:184,0,Drémil Le Colombier,86,14641,10,stop_area:SA_1232
+line:184,0,Drémil Le Colombier,86,14641,11,stop_area:SA_620
+line:184,0,Drémil Le Colombier,86,14641,12,stop_area:SA_1643
+line:184,0,Drémil Le Colombier,86,14641,13,stop_area:SA_999
+line:184,0,Drémil Le Colombier,86,14641,14,stop_area:SA_1258
+line:184,0,Drémil Le Colombier,86,14641,15,stop_area:SA_528
+line:184,0,Drémil Le Colombier,86,14641,16,stop_area:SA_811
+line:184,0,Drémil Le Colombier,86,14641,17,stop_area:SA_1703
+line:184,0,Drémil Le Colombier,86,14641,18,stop_area:SA_1199
+line:184,0,Drémil Le Colombier,86,14641,19,stop_area:SA_951
+line:184,0,Drémil Le Colombier,86,14641,20,stop_area:SA_1914
+line:184,0,Drémil Le Colombier,86,14641,21,stop_area:SA_1388
+line:184,0,Drémil Le Colombier,86,14641,22,stop_area:SA_1905
+line:184,0,Drémil Le Colombier,86,14641,23,stop_area:SA_1692
+line:184,0,Drémil Le Colombier,86,14641,24,stop_area:SA_623
+line:184,0,Drémil Le Colombier,86,14641,25,stop_area:SA_1107
+line:184,0,Drémil Le Colombier,86,14641,26,stop_area:SA_546
+line:184,0,Drémil Le Colombier,86,14641,27,stop_area:SA_1456
+line:184,0,Drémil Le Colombier,86,14641,28,stop_area:SA_404
+line:184,0,Drémil Le Colombier,86,14641,29,stop_area:SA_1761
+line:184,1,Balma-Gramont,87,14619,1,stop_area:SA_1761
+line:184,1,Balma-Gramont,87,14619,2,stop_area:SA_404
+line:184,1,Balma-Gramont,87,14619,3,stop_area:SA_1456
+line:184,1,Balma-Gramont,87,14619,4,stop_area:SA_546
+line:184,1,Balma-Gramont,87,14619,5,stop_area:SA_1107
+line:184,1,Balma-Gramont,87,14619,6,stop_area:SA_623
+line:184,1,Balma-Gramont,87,14619,7,stop_area:SA_1692
+line:184,1,Balma-Gramont,87,14619,8,stop_area:SA_1905
+line:184,1,Balma-Gramont,87,14619,9,stop_area:SA_1388
+line:184,1,Balma-Gramont,87,14619,10,stop_area:SA_1914
+line:184,1,Balma-Gramont,87,14619,11,stop_area:SA_951
+line:184,1,Balma-Gramont,87,14619,12,stop_area:SA_1199
+line:184,1,Balma-Gramont,87,14619,13,stop_area:SA_811
+line:184,1,Balma-Gramont,87,14619,14,stop_area:SA_1703
+line:184,1,Balma-Gramont,87,14619,15,stop_area:SA_528
+line:184,1,Balma-Gramont,87,14619,16,stop_area:SA_1258
+line:184,1,Balma-Gramont,87,14619,17,stop_area:SA_999
+line:184,1,Balma-Gramont,87,14619,18,stop_area:SA_1643
+line:184,1,Balma-Gramont,87,14619,19,stop_area:SA_620
+line:184,1,Balma-Gramont,87,14619,20,stop_area:SA_1232
+line:184,1,Balma-Gramont,87,14619,21,stop_area:SA_460
+line:184,1,Balma-Gramont,87,14619,22,stop_area:SA_1770
+line:184,1,Balma-Gramont,87,14619,23,stop_area:SA_817
+line:184,1,Balma-Gramont,87,14619,24,stop_area:SA_88
+line:184,1,Balma-Gramont,87,14619,25,stop_area:SA_828
+line:184,1,Balma-Gramont,87,14619,26,stop_area:SA_2589
+line:184,1,Balma-Gramont,87,14619,27,stop_area:SA_2364
+line:184,1,Balma-Gramont,87,14619,28,stop_area:SA_471
+line:184,1,Balma-Gramont,87,14619,29,stop_area:SA_1068
 line:185,0,Aigrefeuille Clos Marelle,100,7930,1,stop_area:SA_1066
 line:185,0,Aigrefeuille Clos Marelle,100,7930,2,stop_area:SA_1666
 line:185,0,Aigrefeuille Clos Marelle,100,7930,3,stop_area:SA_1457
@@ -3426,22 +3396,22 @@ line:100,1,Fenouillet Croix,100,9811,29,stop_area:SA_60
 line:100,1,Fenouillet Croix,100,9811,30,stop_area:SA_1990
 line:100,1,Fenouillet Croix,100,9811,31,stop_area:SA_845
 line:100,1,Fenouillet Croix,100,9811,32,stop_area:SA_654
-line:87,0,Borderouge,80,4671,1,stop_area:SA_1298
-line:87,0,Borderouge,80,4671,2,stop_area:SA_2333
-line:87,0,Borderouge,80,4671,3,stop_area:SA_1820
-line:87,0,Borderouge,80,4671,4,stop_area:SA_295
-line:87,0,Borderouge,80,4671,5,stop_area:SA_396
-line:87,0,Borderouge,80,4671,6,stop_area:SA_1136
-line:87,0,Borderouge,80,4671,7,stop_area:SA_1812
-line:87,0,Borderouge,80,4671,8,stop_area:SA_1485
-line:87,0,Borderouge,80,4671,9,stop_area:SA_1750
-line:87,0,Borderouge,80,4671,10,stop_area:SA_1665
-line:87,0,Borderouge,80,4671,11,stop_area:SA_318
-line:87,0,Borderouge,80,4671,12,stop_area:SA_1136
-line:87,0,Borderouge,80,4671,13,stop_area:SA_396
-line:87,0,Borderouge,80,4671,14,stop_area:SA_295
-line:87,0,Borderouge,80,4671,15,stop_area:SA_1381
-line:87,0,Borderouge,80,4671,16,stop_area:SA_1298
+line:87,0,Borderouge,87,4671,1,stop_area:SA_1298
+line:87,0,Borderouge,87,4671,2,stop_area:SA_2333
+line:87,0,Borderouge,87,4671,3,stop_area:SA_1820
+line:87,0,Borderouge,87,4671,4,stop_area:SA_295
+line:87,0,Borderouge,87,4671,5,stop_area:SA_396
+line:87,0,Borderouge,87,4671,6,stop_area:SA_1136
+line:87,0,Borderouge,87,4671,7,stop_area:SA_1812
+line:87,0,Borderouge,87,4671,8,stop_area:SA_1485
+line:87,0,Borderouge,87,4671,9,stop_area:SA_1750
+line:87,0,Borderouge,87,4671,10,stop_area:SA_1665
+line:87,0,Borderouge,87,4671,11,stop_area:SA_318
+line:87,0,Borderouge,87,4671,12,stop_area:SA_1136
+line:87,0,Borderouge,87,4671,13,stop_area:SA_396
+line:87,0,Borderouge,87,4671,14,stop_area:SA_295
+line:87,0,Borderouge,87,4671,15,stop_area:SA_1381
+line:87,0,Borderouge,87,4671,16,stop_area:SA_1298
 line:89,0,Université Paul Sabatier,100,5601,1,stop_area:SA_1045
 line:89,0,Université Paul Sabatier,100,5601,2,stop_area:SA_1166
 line:89,0,Université Paul Sabatier,100,5601,3,stop_area:SA_123
@@ -3606,39 +3576,39 @@ line:197,1,Tournefeuille Les Chênes,100,9263,21,stop_area:SA_39
 line:197,1,Tournefeuille Les Chênes,100,9263,22,stop_area:SA_1710
 line:197,1,Tournefeuille Les Chênes,100,9263,23,stop_area:SA_1410
 line:197,1,Tournefeuille Les Chênes,100,9263,24,stop_area:SA_514
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,1,stop_area:SA_636
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,2,stop_area:SA_624
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,3,stop_area:SA_646
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,4,stop_area:SA_1935
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,5,stop_area:SA_772
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,6,stop_area:SA_901
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,7,stop_area:SA_1787
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,8,stop_area:SA_959
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,9,stop_area:SA_331
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,10,stop_area:SA_79
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,11,stop_area:SA_389
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,12,stop_area:SA_1131
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,13,stop_area:SA_137
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,14,stop_area:SA_218
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,15,stop_area:SA_705
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,16,stop_area:SA_208
-line:151,0,Fenouillet Ctre Cial - Entrée Sud,80,11754,17,stop_area:SA_851
-line:151,1,Andromède-Lycée,90,11718,1,stop_area:SA_851
-line:151,1,Andromède-Lycée,90,11718,2,stop_area:SA_208
-line:151,1,Andromède-Lycée,90,11718,3,stop_area:SA_705
-line:151,1,Andromède-Lycée,90,11718,4,stop_area:SA_218
-line:151,1,Andromède-Lycée,90,11718,5,stop_area:SA_1131
-line:151,1,Andromède-Lycée,90,11718,6,stop_area:SA_389
-line:151,1,Andromède-Lycée,90,11718,7,stop_area:SA_79
-line:151,1,Andromède-Lycée,90,11718,8,stop_area:SA_331
-line:151,1,Andromède-Lycée,90,11718,9,stop_area:SA_959
-line:151,1,Andromède-Lycée,90,11718,10,stop_area:SA_1787
-line:151,1,Andromède-Lycée,90,11718,11,stop_area:SA_901
-line:151,1,Andromède-Lycée,90,11718,12,stop_area:SA_772
-line:151,1,Andromède-Lycée,90,11718,13,stop_area:SA_1935
-line:151,1,Andromède-Lycée,90,11718,14,stop_area:SA_646
-line:151,1,Andromède-Lycée,90,11718,15,stop_area:SA_624
-line:151,1,Andromède-Lycée,90,11718,16,stop_area:SA_636
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,1,stop_area:SA_636
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,2,stop_area:SA_624
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,3,stop_area:SA_646
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,4,stop_area:SA_1935
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,5,stop_area:SA_772
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,6,stop_area:SA_901
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,7,stop_area:SA_1787
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,8,stop_area:SA_959
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,9,stop_area:SA_331
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,10,stop_area:SA_79
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,11,stop_area:SA_389
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,12,stop_area:SA_1131
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,13,stop_area:SA_137
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,14,stop_area:SA_218
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,15,stop_area:SA_705
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,16,stop_area:SA_208
+line:151,0,Fenouillet Ctre Cial - Entrée Sud,89,11757,17,stop_area:SA_851
+line:151,1,Andromède-Lycée,94,11721,1,stop_area:SA_851
+line:151,1,Andromède-Lycée,94,11721,2,stop_area:SA_208
+line:151,1,Andromède-Lycée,94,11721,3,stop_area:SA_705
+line:151,1,Andromède-Lycée,94,11721,4,stop_area:SA_218
+line:151,1,Andromède-Lycée,94,11721,5,stop_area:SA_1131
+line:151,1,Andromède-Lycée,94,11721,6,stop_area:SA_389
+line:151,1,Andromède-Lycée,94,11721,7,stop_area:SA_79
+line:151,1,Andromède-Lycée,94,11721,8,stop_area:SA_331
+line:151,1,Andromède-Lycée,94,11721,9,stop_area:SA_959
+line:151,1,Andromède-Lycée,94,11721,10,stop_area:SA_1787
+line:151,1,Andromède-Lycée,94,11721,11,stop_area:SA_901
+line:151,1,Andromède-Lycée,94,11721,12,stop_area:SA_772
+line:151,1,Andromède-Lycée,94,11721,13,stop_area:SA_1935
+line:151,1,Andromède-Lycée,94,11721,14,stop_area:SA_646
+line:151,1,Andromède-Lycée,94,11721,15,stop_area:SA_624
+line:151,1,Andromède-Lycée,94,11721,16,stop_area:SA_636
 line:207,0,Bruguières Gutenberg,100,4050,1,stop_area:SA_705
 line:207,0,Bruguières Gutenberg,100,4050,2,stop_area:SA_218
 line:207,0,Bruguières Gutenberg,100,4050,3,stop_area:SA_1131
@@ -4803,34 +4773,34 @@ line:176,1,Arènes,100,11394,25,stop_area:SA_315
 line:176,1,Arènes,100,11394,26,stop_area:SA_731
 line:176,1,Arènes,100,11394,27,stop_area:SA_777
 line:176,1,Arènes,100,11394,28,stop_area:SA_364
-line:187,0,Cours Dillon,100,9298,1,stop_area:SA_206
-line:187,0,Cours Dillon,100,9298,2,stop_area:SA_2008
-line:187,0,Cours Dillon,100,9298,3,stop_area:SA_757
-line:187,0,Cours Dillon,100,9298,4,stop_area:SA_1138
-line:187,0,Cours Dillon,100,9298,5,stop_area:SA_387
-line:187,0,Cours Dillon,100,9298,6,stop_area:SA_1214
-line:187,0,Cours Dillon,100,9298,7,stop_area:SA_1051
-line:187,0,Cours Dillon,100,9298,8,stop_area:SA_1324
-line:187,0,Cours Dillon,100,9298,9,stop_area:SA_1226
-line:187,0,Cours Dillon,100,9298,10,stop_area:SA_1762
-line:187,0,Cours Dillon,100,9298,11,stop_area:SA_1398
-line:187,0,Cours Dillon,100,9298,12,stop_area:SA_1825
-line:187,0,Cours Dillon,100,9298,13,stop_area:SA_1179
-line:187,0,Cours Dillon,100,9298,14,stop_area:SA_832
-line:187,0,Cours Dillon,100,9298,15,stop_area:SA_941
-line:187,0,Cours Dillon,100,9298,16,stop_area:SA_128
-line:187,0,Cours Dillon,100,9298,17,stop_area:SA_1078
-line:187,0,Cours Dillon,100,9298,18,stop_area:SA_650
-line:187,0,Cours Dillon,100,9298,19,stop_area:SA_978
-line:187,0,Cours Dillon,100,9298,20,stop_area:SA_746
-line:187,0,Cours Dillon,100,9298,21,stop_area:SA_593
-line:187,0,Cours Dillon,100,9298,22,stop_area:SA_80
-line:187,0,Cours Dillon,100,9298,23,stop_area:SA_774
-line:187,0,Cours Dillon,100,9298,24,stop_area:SA_938
-line:187,0,Cours Dillon,100,9298,25,stop_area:SA_1621
-line:187,0,Cours Dillon,100,9298,26,stop_area:SA_1033
-line:187,0,Cours Dillon,100,9298,27,stop_area:SA_1430
-line:187,0,Cours Dillon,100,9298,28,stop_area:SA_867
+line:187,0,Cours Dillon,100,9306,1,stop_area:SA_206
+line:187,0,Cours Dillon,100,9306,2,stop_area:SA_2008
+line:187,0,Cours Dillon,100,9306,3,stop_area:SA_757
+line:187,0,Cours Dillon,100,9306,4,stop_area:SA_1138
+line:187,0,Cours Dillon,100,9306,5,stop_area:SA_387
+line:187,0,Cours Dillon,100,9306,6,stop_area:SA_1214
+line:187,0,Cours Dillon,100,9306,7,stop_area:SA_1051
+line:187,0,Cours Dillon,100,9306,8,stop_area:SA_1324
+line:187,0,Cours Dillon,100,9306,9,stop_area:SA_1226
+line:187,0,Cours Dillon,100,9306,10,stop_area:SA_1762
+line:187,0,Cours Dillon,100,9306,11,stop_area:SA_1398
+line:187,0,Cours Dillon,100,9306,12,stop_area:SA_1825
+line:187,0,Cours Dillon,100,9306,13,stop_area:SA_1179
+line:187,0,Cours Dillon,100,9306,14,stop_area:SA_832
+line:187,0,Cours Dillon,100,9306,15,stop_area:SA_941
+line:187,0,Cours Dillon,100,9306,16,stop_area:SA_128
+line:187,0,Cours Dillon,100,9306,17,stop_area:SA_1078
+line:187,0,Cours Dillon,100,9306,18,stop_area:SA_650
+line:187,0,Cours Dillon,100,9306,19,stop_area:SA_978
+line:187,0,Cours Dillon,100,9306,20,stop_area:SA_746
+line:187,0,Cours Dillon,100,9306,21,stop_area:SA_593
+line:187,0,Cours Dillon,100,9306,22,stop_area:SA_80
+line:187,0,Cours Dillon,100,9306,23,stop_area:SA_774
+line:187,0,Cours Dillon,100,9306,24,stop_area:SA_938
+line:187,0,Cours Dillon,100,9306,25,stop_area:SA_1621
+line:187,0,Cours Dillon,100,9306,26,stop_area:SA_1033
+line:187,0,Cours Dillon,100,9306,27,stop_area:SA_1430
+line:187,0,Cours Dillon,100,9306,28,stop_area:SA_867
 line:187,1,Basso Cambo,100,8765,1,stop_area:SA_867
 line:187,1,Basso Cambo,100,8765,2,stop_area:SA_1430
 line:187,1,Basso Cambo,100,8765,3,stop_area:SA_1033
@@ -4858,77 +4828,77 @@ line:187,1,Basso Cambo,100,8765,24,stop_area:SA_1138
 line:187,1,Basso Cambo,100,8765,25,stop_area:SA_757
 line:187,1,Basso Cambo,100,8765,26,stop_area:SA_2008
 line:187,1,Basso Cambo,100,8765,27,stop_area:SA_206
-line:193,0,Portet Gare SNCF,88,11944,1,stop_area:SA_1099
-line:193,0,Portet Gare SNCF,88,11944,2,stop_area:SA_2521
-line:193,0,Portet Gare SNCF,88,11944,3,stop_area:SA_1854
-line:193,0,Portet Gare SNCF,88,11944,4,stop_area:SA_978
-line:193,0,Portet Gare SNCF,88,11944,5,stop_area:SA_650
-line:193,0,Portet Gare SNCF,88,11944,6,stop_area:SA_1078
-line:193,0,Portet Gare SNCF,88,11944,7,stop_area:SA_128
-line:193,0,Portet Gare SNCF,88,11944,8,stop_area:SA_941
-line:193,0,Portet Gare SNCF,88,11944,9,stop_area:SA_579
-line:193,0,Portet Gare SNCF,88,11944,10,stop_area:SA_1667
-line:193,0,Portet Gare SNCF,88,11944,11,stop_area:SA_490
-line:193,0,Portet Gare SNCF,88,11944,12,stop_area:SA_1479
-line:193,0,Portet Gare SNCF,88,11944,13,stop_area:SA_1898
-line:193,0,Portet Gare SNCF,88,11944,14,stop_area:SA_834
-line:193,0,Portet Gare SNCF,88,11944,15,stop_area:SA_2018
-line:193,0,Portet Gare SNCF,88,11944,16,stop_area:SA_300
-line:193,0,Portet Gare SNCF,88,11944,17,stop_area:SA_1951
-line:193,0,Portet Gare SNCF,88,11944,18,stop_area:SA_2437
-line:193,0,Portet Gare SNCF,88,11944,19,stop_area:SA_1377
-line:193,0,Portet Gare SNCF,88,11944,20,stop_area:SA_466
-line:193,0,Portet Gare SNCF,88,11944,21,stop_area:SA_2362
-line:193,0,Portet Gare SNCF,88,11944,22,stop_area:SA_973
-line:193,0,Portet Gare SNCF,88,11944,23,stop_area:SA_1362
-line:193,0,Portet Gare SNCF,88,11944,24,stop_area:SA_2
-line:193,0,Portet Gare SNCF,88,11944,25,stop_area:SA_1055
-line:193,0,Portet Gare SNCF,88,11944,26,stop_area:SA_2006
-line:193,0,Portet Gare SNCF,88,11944,27,stop_area:SA_1971
-line:193,0,Portet Gare SNCF,88,11944,28,stop_area:SA_1942
-line:193,0,Portet Gare SNCF,88,11944,29,stop_area:SA_793
-line:193,0,Portet Gare SNCF,88,11944,30,stop_area:SA_98
-line:193,0,Portet Gare SNCF,88,11944,31,stop_area:SA_381
-line:193,0,Portet Gare SNCF,88,11944,32,stop_area:SA_220
-line:193,0,Portet Gare SNCF,88,11944,33,stop_area:SA_41
-line:193,0,Portet Gare SNCF,88,11944,34,stop_area:SA_1433
-line:193,0,Portet Gare SNCF,88,11944,35,stop_area:SA_2224
-line:193,0,Portet Gare SNCF,88,11944,36,stop_area:SA_647
-line:193,1,Empalot,87,11830,1,stop_area:SA_647
-line:193,1,Empalot,87,11830,2,stop_area:SA_2224
-line:193,1,Empalot,87,11830,3,stop_area:SA_307
-line:193,1,Empalot,87,11830,4,stop_area:SA_1449
-line:193,1,Empalot,87,11830,5,stop_area:SA_41
-line:193,1,Empalot,87,11830,6,stop_area:SA_220
-line:193,1,Empalot,87,11830,7,stop_area:SA_381
-line:193,1,Empalot,87,11830,8,stop_area:SA_98
-line:193,1,Empalot,87,11830,9,stop_area:SA_793
-line:193,1,Empalot,87,11830,10,stop_area:SA_1942
-line:193,1,Empalot,87,11830,11,stop_area:SA_1971
-line:193,1,Empalot,87,11830,12,stop_area:SA_2006
-line:193,1,Empalot,87,11830,13,stop_area:SA_1055
-line:193,1,Empalot,87,11830,14,stop_area:SA_2
-line:193,1,Empalot,87,11830,15,stop_area:SA_1362
-line:193,1,Empalot,87,11830,16,stop_area:SA_973
-line:193,1,Empalot,87,11830,17,stop_area:SA_2362
-line:193,1,Empalot,87,11830,18,stop_area:SA_466
-line:193,1,Empalot,87,11830,19,stop_area:SA_1377
-line:193,1,Empalot,87,11830,20,stop_area:SA_2437
-line:193,1,Empalot,87,11830,21,stop_area:SA_1951
-line:193,1,Empalot,87,11830,22,stop_area:SA_300
-line:193,1,Empalot,87,11830,23,stop_area:SA_2018
-line:193,1,Empalot,87,11830,24,stop_area:SA_834
-line:193,1,Empalot,87,11830,25,stop_area:SA_1898
-line:193,1,Empalot,87,11830,26,stop_area:SA_1479
-line:193,1,Empalot,87,11830,27,stop_area:SA_490
-line:193,1,Empalot,87,11830,28,stop_area:SA_1667
-line:193,1,Empalot,87,11830,29,stop_area:SA_579
-line:193,1,Empalot,87,11830,30,stop_area:SA_941
-line:193,1,Empalot,87,11830,31,stop_area:SA_128
-line:193,1,Empalot,87,11830,32,stop_area:SA_1078
-line:193,1,Empalot,87,11830,33,stop_area:SA_650
-line:193,1,Empalot,87,11830,34,stop_area:SA_978
-line:193,1,Empalot,87,11830,35,stop_area:SA_1099
+line:193,0,Portet Gare SNCF,46,11944,1,stop_area:SA_1099
+line:193,0,Portet Gare SNCF,46,11944,2,stop_area:SA_2521
+line:193,0,Portet Gare SNCF,46,11944,3,stop_area:SA_1854
+line:193,0,Portet Gare SNCF,46,11944,4,stop_area:SA_978
+line:193,0,Portet Gare SNCF,46,11944,5,stop_area:SA_650
+line:193,0,Portet Gare SNCF,46,11944,6,stop_area:SA_1078
+line:193,0,Portet Gare SNCF,46,11944,7,stop_area:SA_128
+line:193,0,Portet Gare SNCF,46,11944,8,stop_area:SA_941
+line:193,0,Portet Gare SNCF,46,11944,9,stop_area:SA_579
+line:193,0,Portet Gare SNCF,46,11944,10,stop_area:SA_1667
+line:193,0,Portet Gare SNCF,46,11944,11,stop_area:SA_490
+line:193,0,Portet Gare SNCF,46,11944,12,stop_area:SA_1479
+line:193,0,Portet Gare SNCF,46,11944,13,stop_area:SA_1898
+line:193,0,Portet Gare SNCF,46,11944,14,stop_area:SA_834
+line:193,0,Portet Gare SNCF,46,11944,15,stop_area:SA_2018
+line:193,0,Portet Gare SNCF,46,11944,16,stop_area:SA_300
+line:193,0,Portet Gare SNCF,46,11944,17,stop_area:SA_1951
+line:193,0,Portet Gare SNCF,46,11944,18,stop_area:SA_2437
+line:193,0,Portet Gare SNCF,46,11944,19,stop_area:SA_1377
+line:193,0,Portet Gare SNCF,46,11944,20,stop_area:SA_466
+line:193,0,Portet Gare SNCF,46,11944,21,stop_area:SA_2362
+line:193,0,Portet Gare SNCF,46,11944,22,stop_area:SA_973
+line:193,0,Portet Gare SNCF,46,11944,23,stop_area:SA_1362
+line:193,0,Portet Gare SNCF,46,11944,24,stop_area:SA_2
+line:193,0,Portet Gare SNCF,46,11944,25,stop_area:SA_1055
+line:193,0,Portet Gare SNCF,46,11944,26,stop_area:SA_2006
+line:193,0,Portet Gare SNCF,46,11944,27,stop_area:SA_1971
+line:193,0,Portet Gare SNCF,46,11944,28,stop_area:SA_1942
+line:193,0,Portet Gare SNCF,46,11944,29,stop_area:SA_793
+line:193,0,Portet Gare SNCF,46,11944,30,stop_area:SA_98
+line:193,0,Portet Gare SNCF,46,11944,31,stop_area:SA_381
+line:193,0,Portet Gare SNCF,46,11944,32,stop_area:SA_220
+line:193,0,Portet Gare SNCF,46,11944,33,stop_area:SA_41
+line:193,0,Portet Gare SNCF,46,11944,34,stop_area:SA_1433
+line:193,0,Portet Gare SNCF,46,11944,35,stop_area:SA_2224
+line:193,0,Portet Gare SNCF,46,11944,36,stop_area:SA_647
+line:193,1,Empalot,46,11830,1,stop_area:SA_647
+line:193,1,Empalot,46,11830,2,stop_area:SA_2224
+line:193,1,Empalot,46,11830,3,stop_area:SA_307
+line:193,1,Empalot,46,11830,4,stop_area:SA_1449
+line:193,1,Empalot,46,11830,5,stop_area:SA_41
+line:193,1,Empalot,46,11830,6,stop_area:SA_220
+line:193,1,Empalot,46,11830,7,stop_area:SA_381
+line:193,1,Empalot,46,11830,8,stop_area:SA_98
+line:193,1,Empalot,46,11830,9,stop_area:SA_793
+line:193,1,Empalot,46,11830,10,stop_area:SA_1942
+line:193,1,Empalot,46,11830,11,stop_area:SA_1971
+line:193,1,Empalot,46,11830,12,stop_area:SA_2006
+line:193,1,Empalot,46,11830,13,stop_area:SA_1055
+line:193,1,Empalot,46,11830,14,stop_area:SA_2
+line:193,1,Empalot,46,11830,15,stop_area:SA_1362
+line:193,1,Empalot,46,11830,16,stop_area:SA_973
+line:193,1,Empalot,46,11830,17,stop_area:SA_2362
+line:193,1,Empalot,46,11830,18,stop_area:SA_466
+line:193,1,Empalot,46,11830,19,stop_area:SA_1377
+line:193,1,Empalot,46,11830,20,stop_area:SA_2437
+line:193,1,Empalot,46,11830,21,stop_area:SA_1951
+line:193,1,Empalot,46,11830,22,stop_area:SA_300
+line:193,1,Empalot,46,11830,23,stop_area:SA_2018
+line:193,1,Empalot,46,11830,24,stop_area:SA_834
+line:193,1,Empalot,46,11830,25,stop_area:SA_1898
+line:193,1,Empalot,46,11830,26,stop_area:SA_1479
+line:193,1,Empalot,46,11830,27,stop_area:SA_490
+line:193,1,Empalot,46,11830,28,stop_area:SA_1667
+line:193,1,Empalot,46,11830,29,stop_area:SA_579
+line:193,1,Empalot,46,11830,30,stop_area:SA_941
+line:193,1,Empalot,46,11830,31,stop_area:SA_128
+line:193,1,Empalot,46,11830,32,stop_area:SA_1078
+line:193,1,Empalot,46,11830,33,stop_area:SA_650
+line:193,1,Empalot,46,11830,34,stop_area:SA_978
+line:193,1,Empalot,46,11830,35,stop_area:SA_1099
 line:170,0,Castanet-Tolosan,100,6941,1,stop_area:SA_213
 line:170,0,Castanet-Tolosan,100,6941,2,stop_area:SA_1897
 line:170,0,Castanet-Tolosan,100,6941,3,stop_area:SA_1849
@@ -4963,71 +4933,71 @@ line:170,1,Ramonville,100,6941,14,stop_area:SA_1813
 line:170,1,Ramonville,100,6941,15,stop_area:SA_1849
 line:170,1,Ramonville,100,6941,16,stop_area:SA_1897
 line:170,1,Ramonville,100,6941,17,stop_area:SA_213
-line:171,0,Saint-Orens Piscine,77,11735,1,stop_area:SA_130
-line:171,0,Saint-Orens Piscine,77,11735,2,stop_area:SA_269
-line:171,0,Saint-Orens Piscine,77,11735,3,stop_area:SA_977
-line:171,0,Saint-Orens Piscine,77,11735,4,stop_area:SA_896
-line:171,0,Saint-Orens Piscine,77,11735,5,stop_area:SA_1163
-line:171,0,Saint-Orens Piscine,77,11735,6,stop_area:SA_802
-line:171,0,Saint-Orens Piscine,77,11735,7,stop_area:SA_931
-line:171,0,Saint-Orens Piscine,77,11735,8,stop_area:SA_176
-line:171,0,Saint-Orens Piscine,77,11735,9,stop_area:SA_18
-line:171,0,Saint-Orens Piscine,77,11735,10,stop_area:SA_438
-line:171,0,Saint-Orens Piscine,77,11735,11,stop_area:SA_215
-line:171,0,Saint-Orens Piscine,77,11735,12,stop_area:SA_1988
-line:171,0,Saint-Orens Piscine,77,11735,13,stop_area:SA_1176
-line:171,0,Saint-Orens Piscine,77,11735,14,stop_area:SA_65
-line:171,0,Saint-Orens Piscine,77,11735,15,stop_area:SA_1960
-line:171,0,Saint-Orens Piscine,77,11735,16,stop_area:SA_1047
-line:171,0,Saint-Orens Piscine,77,11735,17,stop_area:SA_1195
-line:171,0,Saint-Orens Piscine,77,11735,18,stop_area:SA_118
-line:171,0,Saint-Orens Piscine,77,11735,19,stop_area:SA_73
-line:171,0,Saint-Orens Piscine,77,11735,20,stop_area:SA_1366
-line:171,0,Saint-Orens Piscine,77,11735,21,stop_area:SA_1149
-line:171,0,Saint-Orens Piscine,77,11735,22,stop_area:SA_597
-line:171,0,Saint-Orens Piscine,77,11735,23,stop_area:SA_1396
-line:171,0,Saint-Orens Piscine,77,11735,24,stop_area:SA_280
-line:171,0,Saint-Orens Piscine,77,11735,25,stop_area:SA_1029
-line:171,0,Saint-Orens Piscine,77,11735,26,stop_area:SA_1314
-line:171,0,Saint-Orens Piscine,77,11735,27,stop_area:SA_497
-line:171,0,Saint-Orens Piscine,77,11735,28,stop_area:SA_473
-line:171,0,Saint-Orens Piscine,77,11735,29,stop_area:SA_197
-line:171,0,Saint-Orens Piscine,77,11735,30,stop_area:SA_1244
-line:171,0,Saint-Orens Piscine,77,11735,31,stop_area:SA_462
-line:171,0,Saint-Orens Piscine,77,11735,32,stop_area:SA_822
-line:171,1,Université Paul Sabatier,77,11792,1,stop_area:SA_822
-line:171,1,Université Paul Sabatier,77,11792,2,stop_area:SA_462
-line:171,1,Université Paul Sabatier,77,11792,3,stop_area:SA_1244
-line:171,1,Université Paul Sabatier,77,11792,4,stop_area:SA_197
-line:171,1,Université Paul Sabatier,77,11792,5,stop_area:SA_473
-line:171,1,Université Paul Sabatier,77,11792,6,stop_area:SA_497
-line:171,1,Université Paul Sabatier,77,11792,7,stop_area:SA_1314
-line:171,1,Université Paul Sabatier,77,11792,8,stop_area:SA_1029
-line:171,1,Université Paul Sabatier,77,11792,9,stop_area:SA_280
-line:171,1,Université Paul Sabatier,77,11792,10,stop_area:SA_1396
-line:171,1,Université Paul Sabatier,77,11792,11,stop_area:SA_597
-line:171,1,Université Paul Sabatier,77,11792,12,stop_area:SA_1149
-line:171,1,Université Paul Sabatier,77,11792,13,stop_area:SA_1366
-line:171,1,Université Paul Sabatier,77,11792,14,stop_area:SA_73
-line:171,1,Université Paul Sabatier,77,11792,15,stop_area:SA_118
-line:171,1,Université Paul Sabatier,77,11792,16,stop_area:SA_1195
-line:171,1,Université Paul Sabatier,77,11792,17,stop_area:SA_1047
-line:171,1,Université Paul Sabatier,77,11792,18,stop_area:SA_1960
-line:171,1,Université Paul Sabatier,77,11792,19,stop_area:SA_65
-line:171,1,Université Paul Sabatier,77,11792,20,stop_area:SA_1176
-line:171,1,Université Paul Sabatier,77,11792,21,stop_area:SA_1988
-line:171,1,Université Paul Sabatier,77,11792,22,stop_area:SA_215
-line:171,1,Université Paul Sabatier,77,11792,23,stop_area:SA_438
-line:171,1,Université Paul Sabatier,77,11792,24,stop_area:SA_18
-line:171,1,Université Paul Sabatier,77,11792,25,stop_area:SA_176
-line:171,1,Université Paul Sabatier,77,11792,26,stop_area:SA_931
-line:171,1,Université Paul Sabatier,77,11792,27,stop_area:SA_802
-line:171,1,Université Paul Sabatier,77,11792,28,stop_area:SA_1163
-line:171,1,Université Paul Sabatier,77,11792,29,stop_area:SA_896
-line:171,1,Université Paul Sabatier,77,11792,30,stop_area:SA_977
-line:171,1,Université Paul Sabatier,77,11792,31,stop_area:SA_269
-line:171,1,Université Paul Sabatier,77,11792,32,stop_area:SA_311
-line:171,1,Université Paul Sabatier,77,11792,33,stop_area:SA_130
+line:171,0,St-Orens Piscine,86,11735,1,stop_area:SA_130
+line:171,0,St-Orens Piscine,86,11735,2,stop_area:SA_269
+line:171,0,St-Orens Piscine,86,11735,3,stop_area:SA_977
+line:171,0,St-Orens Piscine,86,11735,4,stop_area:SA_896
+line:171,0,St-Orens Piscine,86,11735,5,stop_area:SA_1163
+line:171,0,St-Orens Piscine,86,11735,6,stop_area:SA_802
+line:171,0,St-Orens Piscine,86,11735,7,stop_area:SA_931
+line:171,0,St-Orens Piscine,86,11735,8,stop_area:SA_176
+line:171,0,St-Orens Piscine,86,11735,9,stop_area:SA_18
+line:171,0,St-Orens Piscine,86,11735,10,stop_area:SA_438
+line:171,0,St-Orens Piscine,86,11735,11,stop_area:SA_215
+line:171,0,St-Orens Piscine,86,11735,12,stop_area:SA_1988
+line:171,0,St-Orens Piscine,86,11735,13,stop_area:SA_1176
+line:171,0,St-Orens Piscine,86,11735,14,stop_area:SA_65
+line:171,0,St-Orens Piscine,86,11735,15,stop_area:SA_1960
+line:171,0,St-Orens Piscine,86,11735,16,stop_area:SA_1047
+line:171,0,St-Orens Piscine,86,11735,17,stop_area:SA_1195
+line:171,0,St-Orens Piscine,86,11735,18,stop_area:SA_118
+line:171,0,St-Orens Piscine,86,11735,19,stop_area:SA_73
+line:171,0,St-Orens Piscine,86,11735,20,stop_area:SA_1366
+line:171,0,St-Orens Piscine,86,11735,21,stop_area:SA_1149
+line:171,0,St-Orens Piscine,86,11735,22,stop_area:SA_597
+line:171,0,St-Orens Piscine,86,11735,23,stop_area:SA_1396
+line:171,0,St-Orens Piscine,86,11735,24,stop_area:SA_280
+line:171,0,St-Orens Piscine,86,11735,25,stop_area:SA_1029
+line:171,0,St-Orens Piscine,86,11735,26,stop_area:SA_1314
+line:171,0,St-Orens Piscine,86,11735,27,stop_area:SA_497
+line:171,0,St-Orens Piscine,86,11735,28,stop_area:SA_473
+line:171,0,St-Orens Piscine,86,11735,29,stop_area:SA_197
+line:171,0,St-Orens Piscine,86,11735,30,stop_area:SA_1244
+line:171,0,St-Orens Piscine,86,11735,31,stop_area:SA_462
+line:171,0,St-Orens Piscine,86,11735,32,stop_area:SA_822
+line:171,1,Université Paul Sabatier,86,11792,1,stop_area:SA_822
+line:171,1,Université Paul Sabatier,86,11792,2,stop_area:SA_462
+line:171,1,Université Paul Sabatier,86,11792,3,stop_area:SA_1244
+line:171,1,Université Paul Sabatier,86,11792,4,stop_area:SA_197
+line:171,1,Université Paul Sabatier,86,11792,5,stop_area:SA_473
+line:171,1,Université Paul Sabatier,86,11792,6,stop_area:SA_497
+line:171,1,Université Paul Sabatier,86,11792,7,stop_area:SA_1314
+line:171,1,Université Paul Sabatier,86,11792,8,stop_area:SA_1029
+line:171,1,Université Paul Sabatier,86,11792,9,stop_area:SA_280
+line:171,1,Université Paul Sabatier,86,11792,10,stop_area:SA_1396
+line:171,1,Université Paul Sabatier,86,11792,11,stop_area:SA_597
+line:171,1,Université Paul Sabatier,86,11792,12,stop_area:SA_1149
+line:171,1,Université Paul Sabatier,86,11792,13,stop_area:SA_1366
+line:171,1,Université Paul Sabatier,86,11792,14,stop_area:SA_73
+line:171,1,Université Paul Sabatier,86,11792,15,stop_area:SA_118
+line:171,1,Université Paul Sabatier,86,11792,16,stop_area:SA_1195
+line:171,1,Université Paul Sabatier,86,11792,17,stop_area:SA_1047
+line:171,1,Université Paul Sabatier,86,11792,18,stop_area:SA_1960
+line:171,1,Université Paul Sabatier,86,11792,19,stop_area:SA_65
+line:171,1,Université Paul Sabatier,86,11792,20,stop_area:SA_1176
+line:171,1,Université Paul Sabatier,86,11792,21,stop_area:SA_1988
+line:171,1,Université Paul Sabatier,86,11792,22,stop_area:SA_215
+line:171,1,Université Paul Sabatier,86,11792,23,stop_area:SA_438
+line:171,1,Université Paul Sabatier,86,11792,24,stop_area:SA_18
+line:171,1,Université Paul Sabatier,86,11792,25,stop_area:SA_176
+line:171,1,Université Paul Sabatier,86,11792,26,stop_area:SA_931
+line:171,1,Université Paul Sabatier,86,11792,27,stop_area:SA_802
+line:171,1,Université Paul Sabatier,86,11792,28,stop_area:SA_1163
+line:171,1,Université Paul Sabatier,86,11792,29,stop_area:SA_896
+line:171,1,Université Paul Sabatier,86,11792,30,stop_area:SA_977
+line:171,1,Université Paul Sabatier,86,11792,31,stop_area:SA_269
+line:171,1,Université Paul Sabatier,86,11792,32,stop_area:SA_311
+line:171,1,Université Paul Sabatier,86,11792,33,stop_area:SA_130
 line:172,0,Gonin,100,6425,1,stop_area:SA_1357
 line:172,0,Gonin,100,6425,2,stop_area:SA_425
 line:172,0,Gonin,100,6425,3,stop_area:SA_42
@@ -5187,32 +5157,32 @@ line:209,0,Fenouillet Ctre Cial - Entrée Nord,100,9381,23,stop_area:SA_969
 line:209,0,Fenouillet Ctre Cial - Entrée Nord,100,9381,24,stop_area:SA_705
 line:209,0,Fenouillet Ctre Cial - Entrée Nord,100,9381,25,stop_area:SA_851
 line:209,0,Fenouillet Ctre Cial - Entrée Nord,100,9381,26,stop_area:SA_2491
-line:209,1,La Vache,97,9381,1,stop_area:SA_2491
-line:209,1,La Vache,97,9381,2,stop_area:SA_851
-line:209,1,La Vache,97,9381,3,stop_area:SA_705
-line:209,1,La Vache,97,9381,4,stop_area:SA_969
-line:209,1,La Vache,97,9381,5,stop_area:SA_742
-line:209,1,La Vache,97,9381,6,stop_area:SA_1404
-line:209,1,La Vache,97,9381,7,stop_area:SA_1728
-line:209,1,La Vache,97,9381,8,stop_area:SA_406
-line:209,1,La Vache,97,9381,9,stop_area:SA_111
-line:209,1,La Vache,97,9381,10,stop_area:SA_334
-line:209,1,La Vache,97,9381,11,stop_area:SA_1016
-line:209,1,La Vache,97,9381,12,stop_area:SA_956
-line:209,1,La Vache,97,9381,13,stop_area:SA_1887
-line:209,1,La Vache,97,9381,14,stop_area:SA_709
-line:209,1,La Vache,97,9381,15,stop_area:SA_1425
-line:209,1,La Vache,97,9381,16,stop_area:SA_1224
-line:209,1,La Vache,97,9381,17,stop_area:SA_1499
-line:209,1,La Vache,97,9381,18,stop_area:SA_963
-line:209,1,La Vache,97,9381,19,stop_area:SA_1970
-line:209,1,La Vache,97,9381,20,stop_area:SA_1795
-line:209,1,La Vache,97,9381,21,stop_area:SA_168
-line:209,1,La Vache,97,9381,22,stop_area:SA_492
-line:209,1,La Vache,97,9381,23,stop_area:SA_763
-line:209,1,La Vache,97,9381,24,stop_area:SA_1080
-line:209,1,La Vache,97,9381,25,stop_area:SA_1802
-line:209,1,La Vache,97,9381,26,stop_area:SA_332
+line:209,1,La Vache,98,9381,1,stop_area:SA_2491
+line:209,1,La Vache,98,9381,2,stop_area:SA_851
+line:209,1,La Vache,98,9381,3,stop_area:SA_705
+line:209,1,La Vache,98,9381,4,stop_area:SA_969
+line:209,1,La Vache,98,9381,5,stop_area:SA_742
+line:209,1,La Vache,98,9381,6,stop_area:SA_1404
+line:209,1,La Vache,98,9381,7,stop_area:SA_1728
+line:209,1,La Vache,98,9381,8,stop_area:SA_406
+line:209,1,La Vache,98,9381,9,stop_area:SA_111
+line:209,1,La Vache,98,9381,10,stop_area:SA_334
+line:209,1,La Vache,98,9381,11,stop_area:SA_1016
+line:209,1,La Vache,98,9381,12,stop_area:SA_956
+line:209,1,La Vache,98,9381,13,stop_area:SA_1887
+line:209,1,La Vache,98,9381,14,stop_area:SA_709
+line:209,1,La Vache,98,9381,15,stop_area:SA_1425
+line:209,1,La Vache,98,9381,16,stop_area:SA_1224
+line:209,1,La Vache,98,9381,17,stop_area:SA_1499
+line:209,1,La Vache,98,9381,18,stop_area:SA_963
+line:209,1,La Vache,98,9381,19,stop_area:SA_1970
+line:209,1,La Vache,98,9381,20,stop_area:SA_1795
+line:209,1,La Vache,98,9381,21,stop_area:SA_168
+line:209,1,La Vache,98,9381,22,stop_area:SA_492
+line:209,1,La Vache,98,9381,23,stop_area:SA_763
+line:209,1,La Vache,98,9381,24,stop_area:SA_1080
+line:209,1,La Vache,98,9381,25,stop_area:SA_1802
+line:209,1,La Vache,98,9381,26,stop_area:SA_332
 line:216,0,Frouzins Complexe Sportif,100,10909,1,stop_area:SA_206
 line:216,0,Frouzins Complexe Sportif,100,10909,2,stop_area:SA_557
 line:216,0,Frouzins Complexe Sportif,100,10909,3,stop_area:SA_1369
@@ -5411,6 +5381,58 @@ line:264,1,Basso Cambo,100,11114,30,stop_area:SA_10
 line:264,1,Basso Cambo,100,11114,31,stop_area:SA_1011
 line:264,1,Basso Cambo,100,11114,32,stop_area:SA_2008
 line:264,1,Basso Cambo,100,11114,33,stop_area:SA_206
+line:213,0,MEETT,100,14347,1,stop_area:SA_830
+line:213,0,MEETT,100,14347,2,stop_area:SA_774
+line:213,0,MEETT,100,14347,3,stop_area:SA_998
+line:213,0,MEETT,100,14347,4,stop_area:SA_189
+line:213,0,MEETT,100,14347,5,stop_area:SA_667
+line:213,0,MEETT,100,14347,6,stop_area:SA_1078
+line:213,0,MEETT,100,14347,7,stop_area:SA_1311
+line:213,0,MEETT,100,14347,8,stop_area:SA_364
+line:213,0,MEETT,100,14347,9,stop_area:SA_987
+line:213,0,MEETT,100,14347,10,stop_area:SA_653
+line:213,0,MEETT,100,14347,11,stop_area:SA_1938
+line:213,0,MEETT,100,14347,12,stop_area:SA_1742
+line:213,0,MEETT,100,14347,13,stop_area:SA_95
+line:213,0,MEETT,100,14347,14,stop_area:SA_730
+line:213,0,MEETT,100,14347,15,stop_area:SA_1531
+line:213,0,MEETT,100,14347,16,stop_area:SA_1229
+line:213,0,MEETT,100,14347,17,stop_area:SA_1370
+line:213,0,MEETT,100,14347,18,stop_area:SA_447
+line:213,0,MEETT,100,14347,19,stop_area:SA_1329
+line:213,0,MEETT,100,14347,20,stop_area:SA_567
+line:213,0,MEETT,100,14347,21,stop_area:SA_1816
+line:213,0,MEETT,100,14347,22,stop_area:SA_138
+line:213,0,MEETT,100,14347,23,stop_area:SA_636
+line:213,0,MEETT,100,14347,24,stop_area:SA_2525
+line:213,0,MEETT,100,14347,25,stop_area:SA_624
+line:213,0,MEETT,100,14347,26,stop_area:SA_2334
+line:213,1,Grand Rond,100,14447,1,stop_area:SA_2334
+line:213,1,Grand Rond,100,14447,2,stop_area:SA_624
+line:213,1,Grand Rond,100,14447,3,stop_area:SA_2525
+line:213,1,Grand Rond,100,14447,4,stop_area:SA_636
+line:213,1,Grand Rond,100,14447,5,stop_area:SA_138
+line:213,1,Grand Rond,100,14447,6,stop_area:SA_1816
+line:213,1,Grand Rond,100,14447,7,stop_area:SA_567
+line:213,1,Grand Rond,100,14447,8,stop_area:SA_1329
+line:213,1,Grand Rond,100,14447,9,stop_area:SA_447
+line:213,1,Grand Rond,100,14447,10,stop_area:SA_1370
+line:213,1,Grand Rond,100,14447,11,stop_area:SA_1229
+line:213,1,Grand Rond,100,14447,12,stop_area:SA_1531
+line:213,1,Grand Rond,100,14447,13,stop_area:SA_1401
+line:213,1,Grand Rond,100,14447,14,stop_area:SA_95
+line:213,1,Grand Rond,100,14447,15,stop_area:SA_1742
+line:213,1,Grand Rond,100,14447,16,stop_area:SA_1938
+line:213,1,Grand Rond,100,14447,17,stop_area:SA_653
+line:213,1,Grand Rond,100,14447,18,stop_area:SA_987
+line:213,1,Grand Rond,100,14447,19,stop_area:SA_364
+line:213,1,Grand Rond,100,14447,20,stop_area:SA_1311
+line:213,1,Grand Rond,100,14447,21,stop_area:SA_1078
+line:213,1,Grand Rond,100,14447,22,stop_area:SA_667
+line:213,1,Grand Rond,100,14447,23,stop_area:SA_189
+line:213,1,Grand Rond,100,14447,24,stop_area:SA_998
+line:213,1,Grand Rond,100,14447,25,stop_area:SA_774
+line:213,1,Grand Rond,100,14447,26,stop_area:SA_830
 line:107,0,St Cyprien - République,100,6307,1,stop_area:SA_275
 line:107,0,St Cyprien - République,100,6307,2,stop_area:SA_867
 line:107,0,St Cyprien - République,100,6307,3,stop_area:SA_1430

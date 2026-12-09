@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau TaM (Mon
 - **Source** : TaM / Montpellier Méditerranée Métropole, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/offre-de-transport-tam-en-temps-reel-gtfs-rt-urbain-et-suburbain
 - **Licence de la source** : ODbL (Open Database License) — https://opendatacommons.org/licenses/odbl/
-- **Extraction** : 2026-11-17
-- **Contenu** : 39 lignes de bus, 601 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 40 lignes de bus, 609 arrêts regroupés
 
 ## Licence de cette base
 

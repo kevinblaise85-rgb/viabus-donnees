@@ -5,8 +5,8 @@ Base de données **dérivée** des horaires officiels (GTFS) du réseau STAR (Re
 - **Source** : STAR / Rennes Métropole, via transport.data.gouv.fr
 - **Jeu de données d'origine** : https://transport.data.gouv.fr/datasets/versions-des-horaires-theoriques-des-lignes-de-bus-et-de-metro-du-reseau-star-dans-les-formats-gtfs-et-netex-ainsi-que-les-urls-dacces-au-gtfs-rt-1
 - **Licence de la source** : ODbL (Open Database License) — https://opendatacommons.org/licenses/odbl/
-- **Extraction** : 2026-11-17
-- **Contenu** : 153 lignes de bus, 829 arrêts regroupés
+- **Extraction** : 2026-12-08
+- **Contenu** : 151 lignes de bus, 828 arrêts regroupés
 
 ## Licence de cette base
 
